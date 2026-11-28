@@ -2151,16 +2151,6 @@
    "sub": "Centre docent"
   },
   {
-   "address": "",
-   "cat": "Universitats",
-   "cp": "08193",
-   "lat": "41.5024",
-   "lon": "2.10388",
-   "name": "Universitat Autònoma de Barcelona (UAB)",
-   "phone": "",
-   "sub": "Seu central"
-  },
-  {
    "address": "Campus de Bellaterra de la UAB. Edifici C",
    "cat": "",
    "cp": "08193",
@@ -2241,5 +2231,5 @@
    "sub": ""
   }
  ],
- "fetched": "2026-11-27T16:09:33+01:00"
+ "fetched": "2026-11-28T15:15:39+01:00"
 }

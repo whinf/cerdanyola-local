@@ -7,7 +7,7 @@
     "published": "2026-04-09",
     "short": true,
     "title": "El KEBAB ORIGINAL: ¿qué lleva? #kebab #original #recetas #podcast",
-    "views": 37840
+    "views": 37841
    },
    {
     "channel": "propera-parada",
@@ -39,7 +39,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2273
+    "views": 2275
    },
    {
     "channel": "propera-parada",
@@ -95,7 +95,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 540
+    "views": 543
    },
    {
     "channel": "propera-parada",
@@ -106,20 +106,20 @@
     "views": 417
    },
    {
-    "channel": "uab",
-    "id": "DBbKEqIVuSo",
-    "published": "2026-11-03",
-    "short": false,
-    "title": "2a Jornada de Ciència Oberta",
-    "views": 335
-   },
-   {
     "channel": "ajuntament",
     "id": "EvSP924EHXw",
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 330
+    "views": 338
+   },
+   {
+    "channel": "uab",
+    "id": "DBbKEqIVuSo",
+    "published": "2026-11-03",
+    "short": false,
+    "title": "2a Jornada de Ciència Oberta",
+    "views": 336
    },
    {
     "channel": "alba",
@@ -154,20 +154,20 @@
     "views": 172
    },
    {
+    "channel": "ajuntament",
+    "id": "HU2fKwO9934",
+    "published": "2026-11-26",
+    "short": false,
+    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 26- Novembre- 2026",
+    "views": 169
+   },
+   {
     "channel": "uab",
     "id": "MIB8KGp69IE",
     "published": "2026-11-09",
     "short": false,
     "title": "La vida secreta d’una bossa de sang - Veus UAB",
     "views": 165
-   },
-   {
-    "channel": "ajuntament",
-    "id": "HU2fKwO9934",
-    "published": "2026-11-26",
-    "short": false,
-    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 26- Novembre- 2026",
-    "views": 151
    },
    {
     "channel": "uab",
@@ -183,7 +183,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Promoure la pau en un món amb més guerres - Veus UAB",
-    "views": 140
+    "views": 141
    },
    {
     "channel": "alba",
@@ -231,7 +231,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 100
+    "views": 102
    },
    {
     "channel": "propera-parada",
@@ -247,7 +247,7 @@
     "published": "2026-06-29",
     "short": false,
     "title": "THE LAST SHOW: Se acabó | 4x16 | Propera Parada",
-    "views": 83
+    "views": 84
    },
    {
     "channel": "propera-parada",
@@ -255,7 +255,7 @@
     "published": "2026-04-09",
     "short": false,
     "title": "Todos hemos visto Torrente | 4x11 | Propera Parada",
-    "views": 74
+    "views": 75
    },
    {
     "channel": "uab",
@@ -303,7 +303,7 @@
     "published": "2026-11-04",
     "short": false,
     "title": "TVC26 - ESPORTS I TONI ALVARO_NOMES AIXO",
-    "views": 52
+    "views": 54
    },
    {
     "channel": "propera-parada",
@@ -319,7 +319,7 @@
     "published": "2026-11-24",
     "short": false,
     "title": "TVC28 - ESPORTS I ANUNCIS",
-    "views": 36
+    "views": 37
    },
    {
     "channel": "uab",
@@ -331,19 +331,19 @@
    },
    {
     "channel": "ajuntament",
+    "id": "XfQO7imjwlw",
+    "published": "2026-11-24",
+    "short": false,
+    "title": "TVC34 - ESPORTS SALILLAS FRAGMENTS TEATRE",
+    "views": 27
+   },
+   {
+    "channel": "ajuntament",
     "id": "5zbmAusWJvw",
     "published": "2026-11-04",
     "short": false,
     "title": "TVC21 - 2 programas PLENO MUNICIPAL MUY BUENO, MONTFLORIT...",
     "views": 26
-   },
-   {
-    "channel": "ajuntament",
-    "id": "XfQO7imjwlw",
-    "published": "2026-11-24",
-    "short": false,
-    "title": "TVC34 - ESPORTS SALILLAS FRAGMENTS TEATRE",
-    "views": 25
    },
    {
     "channel": "ajuntament",
@@ -399,7 +399,7 @@
     "published": "2026-11-04",
     "short": false,
     "title": "TVC23 - DEPORTES",
-    "views": 8
+    "views": 10
    },
    {
     "channel": "ajuntament",
@@ -419,5 +419,5 @@
    }
   ]
  },
- "fetched": "2026-11-28T00:29:17+01:00"
+ "fetched": "2026-11-28T15:15:39+01:00"
 }

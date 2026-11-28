@@ -1,6 +1,144 @@
 {
  "data": [
   {
+   "amount": 75000.0,
+   "date": "2026-11-27",
+   "deadline": "2026-11-20T23:59",
+   "id": "29827823/242/2026",
+   "lots": 0,
+   "organ": "Centre de Recerca Agrigenòmica (CRAG)",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament d’actualizació de la maquinaria de tres cambres climàtiques de creixement de plantes del centre de recerca en agrigenòmica csic-irta-uab-ub (crag)",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d9ba9c3c-fdb2-4ee7-9fdd-23f924f14efb/300953475",
+   "winners": []
+  },
+  {
+   "amount": 172750.49,
+   "date": "2026-11-27",
+   "deadline": "2026-09-14T12:00",
+   "id": "29827823/234/2026",
+   "lots": 0,
+   "organ": "Centre de Recerca Agrigenòmica (CRAG)",
+   "phase": "Formalització",
+   "title": "Servei de Neteja Integral Expedient 234/2026",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c5f1bc95-9145-41bc-a751-040f3975e96c/300951355",
+   "winners": [
+    "CLANSER, S.A"
+   ]
+  },
+  {
+   "amount": 21251.05,
+   "date": "2026-11-27",
+   "deadline": "2026-09-18T14:00",
+   "id": "28027859/905477/26",
+   "lots": 0,
+   "organ": "Àrea Metropolitana de Barcelona",
+   "phase": "Expedient en avaluació",
+   "title": "Servei consistent en la direcció de les obres del projecte de descontaminació del passeig de la Riera i urbanització. Fase 1: Millora del clavegueram i asfaltat a Cerdanyola del Vallès.",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/bbd58b75-28af-4c4c-90f0-68ebe97e2837/300953800",
+   "winners": []
+  },
+  {
+   "amount": 30000.0,
+   "date": "2026-11-27",
+   "deadline": "2026-12-15T12:00",
+   "id": "208043/IFAE-2026/22",
+   "lots": 0,
+   "organ": "Consorci Institut de Física d'Altes Energies",
+   "phase": "Anunci de licitació",
+   "title": "Contractació d’un compressor d’heli per criogenia per l'institut de física d'altes energies (ifae).",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/140455b1-41b9-48e2-9a10-c56cd7eda507/300953318",
+   "winners": []
+  },
+  {
+   "amount": 60000.0,
+   "date": "2026-11-27",
+   "deadline": "2026-11-17T12:00",
+   "id": "208043/IFAE-2026/17",
+   "lots": 0,
+   "organ": "Consorci Institut de Física d'Altes Energies",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament de 5 servidors de gestió de tiering de dades del port d’informació científica (pic) de l’institut de física d’altes energies (ifae)",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/19ef0d9d-83c9-4fb2-b6ea-69aa3197143e/300953500",
+   "winners": []
+  },
+  {
+   "amount": 884192.4,
+   "date": "2026-11-27",
+   "deadline": "2026-06-15T20:00",
+   "id": "202184/ED-2026-128",
+   "lots": 1,
+   "organ": "Departament d'Educació i Formació Professional",
+   "phase": "Expedient en avaluació",
+   "title": "La prestació del servei de les unitats d'escolarització compartida (UEC) per als cursos escolars 2026-2027 i 2027-2028",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/95b088a0-c1df-40ae-b33e-3f1478fe9859/300846504",
+   "winners": []
+  },
+  {
+   "amount": 76820.0,
+   "date": "2026-11-27",
+   "deadline": "",
+   "id": "11061850/CONTR-68/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Adjudicació",
+   "title": "Adquisció de cinc discos addicionals compatibles amb el sistema d'emmagatzematge secundari de la Universitat",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2d93cbdf-ca45-49d7-86b9-7da54ff1be4c/300953641",
+   "winners": [
+    "SPECIALIST COMPUTER CENTRES, SL"
+   ]
+  },
+  {
+   "amount": 92001.68,
+   "date": "2026-11-27",
+   "deadline": "2026-07-20T13:00",
+   "id": "11061850/CONTR-26/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Formalització",
+   "title": "Obres de substitució de la coberta de fibrociment per xapa aïllada a la granja nº3 del Servei de Granges al campus de Bellaterra de la Universitat Autònoma de Barcelona",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/ffb0fa64-506c-4ee1-910d-187cdef7c432/300953039",
+   "winners": [
+    "DESACOMPLET, S.L."
+   ]
+  },
+  {
+   "amount": 15200.0,
+   "date": "2026-11-27",
+   "deadline": "2026-12-14T14:00",
+   "id": "100000101/08031757/2026/02",
+   "lots": 0,
+   "organ": "Centres educatius - Serveis Territorials al Vallès Occidental",
+   "phase": "Anunci de licitació",
+   "title": "Servei de Bar-Cantina de l’Institut Forat del Vent",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c3a98f8c-451b-463e-bc0b-e6f6d5eae779/300953944",
+   "winners": []
+  },
+  {
+   "amount": 68894.4,
+   "date": "2026-11-27",
+   "deadline": "2026-10-20T14:00",
+   "id": "100000101/08031757/2026/01",
+   "lots": 0,
+   "organ": "Centres educatius - Serveis Territorials al Vallès Occidental",
+   "phase": "Adjudicació",
+   "title": "Servei de neteja de l’Institut Forat del Vent",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f805df22-3a3a-40e8-959b-e41e4ae8a14f/300953530",
+   "winners": [
+    "La Bruixa. Neteges generals i manteniments S.L."
+   ]
+  },
+  {
    "amount": 10130.0,
    "date": "2026-11-26",
    "deadline": "2026-11-25T23:59",
@@ -139,19 +277,6 @@
    "winners": [
     "PKF ATTEST ITC, S.L."
    ]
-  },
-  {
-   "amount": 75000.0,
-   "date": "2026-11-24",
-   "deadline": "2026-11-20T23:59",
-   "id": "29827823/242/2026",
-   "lots": 0,
-   "organ": "Centre de Recerca Agrigenòmica (CRAG)",
-   "phase": "Expedient en avaluació",
-   "title": "Subministrament d’actualizació de la maquinaria de tres cambres climàtiques de creixement de plantes del centre de recerca en agrigenòmica csic-irta-uab-ub (crag)",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d9ba9c3c-fdb2-4ee7-9fdd-23f924f14efb/300948293",
-   "winners": []
   },
   {
    "amount": 828219.25,
@@ -301,21 +426,6 @@
    "type": "Subministraments",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/d45e6bd8-9c88-4ae3-8f38-bf23745172f3/300941943",
    "winners": []
-  },
-  {
-   "amount": 92001.68,
-   "date": "2026-11-20",
-   "deadline": "2026-07-20T13:00",
-   "id": "11061850/CONTR-26/2026",
-   "lots": 0,
-   "organ": "Universitat Autònoma de Barcelona",
-   "phase": "Adjudicació",
-   "title": "Obres de substitució de la coberta de fibrociment per xapa aïllada a la granja nº3 del Servei de Granges al campus de Bellaterra de la Universitat Autònoma de Barcelona",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/ffb0fa64-506c-4ee1-910d-187cdef7c432/300945083",
-   "winners": [
-    "DESACOMPLET, S.L."
-   ]
   },
   {
    "amount": 12000.0,
@@ -478,19 +588,6 @@
    "winners": []
   },
   {
-   "amount": 73990.8,
-   "date": "2026-11-17",
-   "deadline": "2026-10-20T14:00",
-   "id": "100000101/08031757/2026/01",
-   "lots": 0,
-   "organ": "Centres educatius - Serveis Territorials al Vallès Occidental",
-   "phase": "Expedient en avaluació",
-   "title": "Servei de neteja de l’Institut Forat del Vent",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f805df22-3a3a-40e8-959b-e41e4ae8a14f/300941275",
-   "winners": []
-  },
-  {
    "amount": 22900.0,
    "date": "2026-11-16",
    "deadline": "2026-11-12T14:00",
@@ -504,19 +601,6 @@
    "winners": [
     "Prisma Electronics SA"
    ]
-  },
-  {
-   "amount": 21251.05,
-   "date": "2026-11-16",
-   "deadline": "2026-09-18T14:00",
-   "id": "28027859/905477/26",
-   "lots": 0,
-   "organ": "Àrea Metropolitana de Barcelona",
-   "phase": "Expedient en avaluació",
-   "title": "Servei consistent en la direcció de les obres del projecte de descontaminació del passeig de la Riera i urbanització. Fase 1: Millora del clavegueram i asfaltat a Cerdanyola del Vallès.",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/bbd58b75-28af-4c4c-90f0-68ebe97e2837/300939165",
-   "winners": []
   },
   {
    "amount": 87350.0,
@@ -771,8 +855,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/153bf142-cdaa-45fc-b3ba-f0c908a9f1e8/300929299",
    "winners": [
-    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8",
-    "GRUP CARLES, GESTIÓ I PROJECTES, SL"
+    "GRUP CARLES, GESTIÓ I PROJECTES, SL",
+    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8"
    ]
   },
   {
@@ -916,8 +1000,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/35176519-81f9-460d-bfeb-2c3ca22972c2/300927023",
    "winners": [
-    "FUNBRAIN, SL",
-    "ASSOCIACIO PLASTICFREEWARE"
+    "ASSOCIACIO PLASTICFREEWARE",
+    "FUNBRAIN, SL"
    ]
   },
   {
@@ -934,19 +1018,6 @@
    "winners": [
     "FUNDACIÓ LAFACT FACTORIA SOCIAL DE TERRASSA"
    ]
-  },
-  {
-   "amount": 60000.0,
-   "date": "2026-11-02",
-   "deadline": "2026-11-17T12:00",
-   "id": "208043/IFAE-2026/17",
-   "lots": 0,
-   "organ": "Consorci Institut de Física d'Altes Energies",
-   "phase": "Anunci de licitació",
-   "title": "Subministrament de 5 servidors de gestió de tiering de dades del port d’informació científica (pic) de l’institut de física d’altes energies (ifae)",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/19ef0d9d-83c9-4fb2-b6ea-69aa3197143e/300925548",
-   "winners": []
   },
   {
    "amount": 46914.56,
@@ -1003,19 +1074,6 @@
    "winners": []
   },
   {
-   "amount": 884192.4,
-   "date": "2026-10-29",
-   "deadline": "2026-06-15T20:00",
-   "id": "202184/ED-2026-128",
-   "lots": 1,
-   "organ": "Departament d'Educació i Formació Professional",
-   "phase": "Expedient en avaluació",
-   "title": "La prestació del servei de les unitats d'escolarització compartida (UEC) per als cursos escolars 2026-2027 i 2027-2028",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/95b088a0-c1df-40ae-b33e-3f1478fe9859/300846504",
-   "winners": []
-  },
-  {
    "amount": 45383.42,
    "date": "2026-10-29",
    "deadline": "2026-01-29T14:00",
@@ -1054,21 +1112,6 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/2797bf07-e29c-4d5b-8467-66fcac476383/300923253",
    "winners": [
     "HEUROP S.L"
-   ]
-  },
-  {
-   "amount": 172750.49,
-   "date": "2026-10-28",
-   "deadline": "2026-09-14T12:00",
-   "id": "29827823/234/2026",
-   "lots": 0,
-   "organ": "Centre de Recerca Agrigenòmica (CRAG)",
-   "phase": "Adjudicació",
-   "title": "Servei de Neteja Integral Expedient 234/2026",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c5f1bc95-9145-41bc-a751-040f3975e96c/300921513",
-   "winners": [
-    "CLANSER, S.A"
    ]
   },
   {
@@ -5553,5 +5596,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-11-28T00:29:17+01:00"
+ "fetched": "2026-11-28T15:15:39+01:00"
 }
