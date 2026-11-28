@@ -2,26 +2,14 @@
  "data": {
   "stations": [
    {
-    "address": "Calle Can Jeroni Marti/Ctra Sabadell, 197,5",
-    "hours": "L-D: 06:00-22:00",
-    "lat": "41.508583",
-    "lon": "2.090472",
-    "name": "REPSOL",
+    "address": "Avenida Can Fatjó dels Aurons, Sn",
+    "hours": "L-D: 24H",
+    "lat": "41.489167",
+    "lon": "2.084000",
+    "name": "PETROPRIX",
     "prices": {
-     "diesel": 1.759,
-     "g95": 1.605
-    },
-    "town": "Cerdanyola del Vallès"
-   },
-   {
-    "address": "Ronda Cerdanyola, S/N",
-    "hours": "L-D: 06:00-22:00",
-    "lat": "41.489194",
-    "lon": "2.151500",
-    "name": "MOEVE",
-    "prices": {
-     "diesel": 1.809,
-     "g95": 1.604
+     "diesel": 1.499,
+     "g95": 1.299
     },
     "town": "Cerdanyola del Vallès"
    },
@@ -30,6 +18,18 @@
     "hours": "L-D: 06:00-22:00",
     "lat": "41.485306",
     "lon": "2.131139",
+    "name": "MOEVE",
+    "prices": {
+     "diesel": 1.809,
+     "g95": 1.604
+    },
+    "town": "Cerdanyola del Vallès"
+   },
+   {
+    "address": "Ronda Cerdanyola, S/N",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.489194",
+    "lon": "2.151500",
     "name": "MOEVE",
     "prices": {
      "diesel": 1.809,
@@ -86,18 +86,6 @@
     "town": "Cerdanyola del Vallès"
    },
    {
-    "address": "Avenida Can Fatjó dels Aurons, Sn",
-    "hours": "L-D: 24H",
-    "lat": "41.489167",
-    "lon": "2.084000",
-    "name": "PETROPRIX",
-    "prices": {
-     "diesel": 1.499,
-     "g95": 1.299
-    },
-    "town": "Cerdanyola del Vallès"
-   },
-   {
     "address": "Calle San Ramon, 259",
     "hours": "L-D: 24H",
     "lat": "41.488167",
@@ -106,6 +94,18 @@
     "prices": {
      "diesel": 1.509,
      "g95": 1.229
+    },
+    "town": "Cerdanyola del Vallès"
+   },
+   {
+    "address": "Calle Can Jeroni Marti/Ctra Sabadell, 197,5",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.508583",
+    "lon": "2.090472",
+    "name": "REPSOL",
+    "prices": {
+     "diesel": 1.759,
+     "g95": 1.605
     },
     "town": "Cerdanyola del Vallès"
    },
@@ -120,6 +120,18 @@
      "g95": 1.249
     },
     "town": "Cerdanyola del Vallès"
+   },
+   {
+    "address": "Calle Pablo Picasso, 11",
+    "hours": "L-D: 24H",
+    "lat": "41.498722",
+    "lon": "2.141750",
+    "name": "PETROPRIX",
+    "prices": {
+     "diesel": 1.499,
+     "g95": 1.249
+    },
+    "town": "Ripollet"
    },
    {
     "address": "Carretera Santiga Km. 0,430",
@@ -154,18 +166,6 @@
     "prices": {
      "diesel": 1.729,
      "g95": 1.549
-    },
-    "town": "Ripollet"
-   },
-   {
-    "address": "Calle Pablo Picasso, 11",
-    "hours": "L-D: 24H",
-    "lat": "41.498722",
-    "lon": "2.141750",
-    "name": "PETROPRIX",
-    "prices": {
-     "diesel": 1.499,
-     "g95": 1.249
     },
     "town": "Ripollet"
    },
@@ -218,13 +218,14 @@
     "town": "Ripollet"
    },
    {
-    "address": "Calle Torrent de Can Payàs, 17",
-    "hours": "L-D: 07:00-21:00",
-    "lat": "41.498028",
-    "lon": "2.189944",
-    "name": "COUSO",
+    "address": "Autovia a-17 Km. 5,2",
+    "hours": "L-D: 07:00-23:00",
+    "lat": "41.496611",
+    "lon": "2.190639",
+    "name": "REPSOL",
     "prices": {
-     "diesel": 1.559
+     "diesel": 1.815,
+     "g95": 1.639
     },
     "town": "Montcada i Reixac"
    },
@@ -253,26 +254,13 @@
     "town": "Montcada i Reixac"
    },
    {
-    "address": "Autovia a-17 Km. 5,2",
-    "hours": "L-D: 07:00-23:00",
-    "lat": "41.496611",
-    "lon": "2.190639",
-    "name": "REPSOL",
+    "address": "Calle Torrent de Can Payàs, 17",
+    "hours": "L-D: 07:00-21:00",
+    "lat": "41.498028",
+    "lon": "2.189944",
+    "name": "COUSO",
     "prices": {
-     "diesel": 1.815,
-     "g95": 1.639
-    },
-    "town": "Montcada i Reixac"
-   },
-   {
-    "address": "Carretera C-17 Km. 1,5",
-    "hours": "L-D: 24H",
-    "lat": "41.466861",
-    "lon": "2.177833",
-    "name": "REPSOL",
-    "prices": {
-     "diesel": 1.825,
-     "g95": 1.639
+     "diesel": 1.559
     },
     "town": "Montcada i Reixac"
    },
@@ -321,6 +309,18 @@
     "prices": {
      "diesel": 1.569,
      "g95": 1.339
+    },
+    "town": "Montcada i Reixac"
+   },
+   {
+    "address": "Carretera C-17 Km. 1,5",
+    "hours": "L-D: 24H",
+    "lat": "41.466861",
+    "lon": "2.177833",
+    "name": "REPSOL",
+    "prices": {
+     "diesel": 1.825,
+     "g95": 1.639
     },
     "town": "Montcada i Reixac"
    },
@@ -409,18 +409,6 @@
     "town": "Barberà del Vallès"
    },
    {
-    "address": "Cl Ronda Santa Maria ,202-210 (Esq.",
-    "hours": "L-D: 06:00-22:00",
-    "lat": "41.521139",
-    "lon": "2.129750",
-    "name": "REPSOL",
-    "prices": {
-     "diesel": 1.799,
-     "g95": 1.619
-    },
-    "town": "Barberà del Vallès"
-   },
-   {
     "address": "Carretera N-150 Km. 8,6",
     "hours": "L-D: 07:00-00:00",
     "lat": "41.521083",
@@ -429,6 +417,18 @@
     "prices": {
      "diesel": 1.789,
      "g95": 1.609
+    },
+    "town": "Barberà del Vallès"
+   },
+   {
+    "address": "Cl Ronda Santa Maria ,202-210 (Esq.",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.521139",
+    "lon": "2.129750",
+    "name": "REPSOL",
+    "prices": {
+     "diesel": 1.799,
+     "g95": 1.619
     },
     "town": "Barberà del Vallès"
    },
@@ -565,7 +565,7 @@
     "town": "Sant Cugat del Vallès"
    }
   ],
-  "updated": "28/11/2026 15:23:21"
+  "updated": "28/11/2026 23:11:35"
  },
- "fetched": "2026-11-28T15:15:39+01:00"
+ "fetched": "2026-11-28T23:09:23+01:00"
 }
