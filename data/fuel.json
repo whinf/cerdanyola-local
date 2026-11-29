@@ -2,10 +2,10 @@
  "data": {
   "stations": [
    {
-    "address": "Ronda Cerdanyola, S/N",
+    "address": "Calle Santa Rosa, 49",
     "hours": "L-D: 06:00-22:00",
-    "lat": "41.489194",
-    "lon": "2.151500",
+    "lat": "41.485306",
+    "lon": "2.131139",
     "name": "MOEVE",
     "prices": {
      "diesel": 1.779,
@@ -14,10 +14,10 @@
     "town": "Cerdanyola del Vallès"
    },
    {
-    "address": "Calle Santa Rosa, 49",
+    "address": "Ronda Cerdanyola, S/N",
     "hours": "L-D: 06:00-22:00",
-    "lat": "41.485306",
-    "lon": "2.131139",
+    "lat": "41.489194",
+    "lon": "2.151500",
     "name": "MOEVE",
     "prices": {
      "diesel": 1.779,
@@ -74,18 +74,6 @@
     "town": "Cerdanyola del Vallès"
    },
    {
-    "address": "Calle Can Jeroni Marti/Ctra Sabadell, 197,5",
-    "hours": "L-D: 06:00-22:00",
-    "lat": "41.508583",
-    "lon": "2.090472",
-    "name": "REPSOL",
-    "prices": {
-     "diesel": 1.755,
-     "g95": 1.605
-    },
-    "town": "Cerdanyola del Vallès"
-   },
-   {
     "address": "Calle San Ramon, 259",
     "hours": "L-D: 24H",
     "lat": "41.488167",
@@ -94,6 +82,18 @@
     "prices": {
      "diesel": 1.509,
      "g95": 1.229
+    },
+    "town": "Cerdanyola del Vallès"
+   },
+   {
+    "address": "Calle Can Jeroni Marti/Ctra Sabadell, 197,5",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.508583",
+    "lon": "2.090472",
+    "name": "REPSOL",
+    "prices": {
+     "diesel": 1.755,
+     "g95": 1.605
     },
     "town": "Cerdanyola del Vallès"
    },
@@ -218,26 +218,14 @@
     "town": "Ripollet"
    },
    {
-    "address": "Calle Can Milans, 1",
+    "address": "Avenida la Ferreria, S/N",
     "hours": "L-D: 24H",
-    "lat": "41.507556",
-    "lon": "2.187806",
-    "name": "PETROLOWCOST",
+    "lat": "41.486028",
+    "lon": "2.166639",
+    "name": "GM OIL",
     "prices": {
-     "diesel": 1.569,
-     "g95": 1.339
-    },
-    "town": "Montcada i Reixac"
-   },
-   {
-    "address": "Carretera C-17 Km. 1,5",
-    "hours": "L-D: 24H",
-    "lat": "41.466861",
-    "lon": "2.177833",
-    "name": "REPSOL",
-    "prices": {
-     "diesel": 1.815,
-     "g95": 1.609
+     "diesel": 1.499,
+     "g95": 1.209
     },
     "town": "Montcada i Reixac"
    },
@@ -250,18 +238,6 @@
     "prices": {
      "diesel": 1.815,
      "g95": 1.619
-    },
-    "town": "Montcada i Reixac"
-   },
-   {
-    "address": "Avenida la Ferreria, S/N",
-    "hours": "L-D: 24H",
-    "lat": "41.486028",
-    "lon": "2.166639",
-    "name": "GM OIL",
-    "prices": {
-     "diesel": 1.499,
-     "g95": 1.209
     },
     "town": "Montcada i Reixac"
    },
@@ -325,6 +301,42 @@
     "town": "Montcada i Reixac"
    },
    {
+    "address": "Carretera C-17 Km. 1,5",
+    "hours": "L-D: 24H",
+    "lat": "41.466861",
+    "lon": "2.177833",
+    "name": "REPSOL",
+    "prices": {
+     "diesel": 1.805,
+     "g95": 1.609
+    },
+    "town": "Montcada i Reixac"
+   },
+   {
+    "address": "Calle Can Milans, 1",
+    "hours": "L-D: 24H",
+    "lat": "41.507556",
+    "lon": "2.187806",
+    "name": "PETROLOWCOST",
+    "prices": {
+     "diesel": 1.569,
+     "g95": 1.339
+    },
+    "town": "Montcada i Reixac"
+   },
+   {
+    "address": "Autopista C- 33 Km. 82,5",
+    "hours": "L-D: 24H",
+    "lat": "41.495222",
+    "lon": "2.191417",
+    "name": "REPSOL",
+    "prices": {
+     "diesel": 1.815,
+     "g95": 1.619
+    },
+    "town": "Montcada i Reixac"
+   },
+   {
     "address": "Cr a-18 Barc.-Tarr.Dcha. Km  2,8",
     "hours": "L-D: 24H",
     "lat": "41.470639",
@@ -345,18 +357,6 @@
     "prices": {
      "diesel": 1.769,
      "g95": 1.569
-    },
-    "town": "Montcada i Reixac"
-   },
-   {
-    "address": "Autopista C- 33 Km. 82,5",
-    "hours": "L-D: 24H",
-    "lat": "41.495222",
-    "lon": "2.191417",
-    "name": "REPSOL",
-    "prices": {
-     "diesel": 1.815,
-     "g95": 1.619
     },
     "town": "Montcada i Reixac"
    },
@@ -565,7 +565,7 @@
     "town": "Sant Cugat del Vallès"
    }
   ],
-  "updated": "29/11/2026 15:19:38"
+  "updated": "29/11/2026 23:18:31"
  },
- "fetched": "2026-11-29T15:18:27+01:00"
+ "fetched": "2026-11-29T23:10:44+01:00"
 }

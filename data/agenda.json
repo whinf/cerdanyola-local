@@ -52,16 +52,6 @@
     "url": "https://www.cerdanyola.cat/agenda/inscripcions-curs-de-monitors-i-monitores-de-lleure"
    },
    {
-    "category": "",
-    "end": "2026-11-29",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-11-27",
-    "time": "17:00",
-    "title": "Trenet de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-3"
-   },
-   {
     "category": "Infància",
     "end": "2026-11-29",
     "place": "",
@@ -650,5 +640,5 @@
    }
   ]
  },
- "fetched": "2026-11-29T15:18:27+01:00"
+ "fetched": "2026-11-29T23:10:44+01:00"
 }
