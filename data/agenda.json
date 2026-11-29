@@ -62,67 +62,6 @@
     "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-3"
    },
    {
-    "category": "Exposicions",
-    "end": "2027-01-29",
-    "place": "Ateneu de Cerdanyola",
-    "source": "afocer",
-    "start": "2026-11-28",
-    "time": "",
-    "title": "Exposició Retrats: vides en trànsit i records d’un pati de Sevilla de Vicenç Semper al local social",
-    "url": "https://afocer.cat/event/exposicio-retrats-vides-en-transit-i-records-dun-pati-de-sevilla-de-vicenc-semper-al-local-social/"
-   },
-   {
-    "category": "",
-    "end": "2026-11-29",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-11-28",
-    "time": "10:00",
-    "title": "Activitats de Promoció de la Ciclomobilitat",
-    "url": "https://www.cerdanyola.cat/agenda/activitats-de-promocio-de-la-ciclomobilitat"
-   },
-   {
-    "category": "",
-    "end": "2026-11-28",
-    "place": "Ateneu de Cerdanyola",
-    "source": "afocer",
-    "start": "2026-11-28",
-    "time": "17:30",
-    "title": "Veredicte concurs social color i monocrom de novembre",
-    "url": "https://afocer.cat/event/veredicte-concurs-social-color-i-monocrom-de-novembre-4/"
-   },
-   {
-    "category": "Exposicions",
-    "end": "2026-11-28",
-    "place": "Ateneu de Cerdanyola",
-    "source": "afocer",
-    "start": "2026-11-28",
-    "time": "19:00",
-    "title": "Inauguració exposició Retrats: vides en trànsit i records d’un pati de Sevilla de Vicenç Semper al local social",
-    "url": "https://afocer.cat/event/inauguracio-exposicio-retrats-vides-en-transit-i-records-dun-pati-de-sevilla-de-vicenc-semper-al-local-social/"
-   },
-   {
-    "category": "Teatre i dansa",
-    "end": "2026-11-28",
-    "free": false,
-    "place": "Ateneu de Cerdanyola",
-    "source": "gencat",
-    "start": "2026-11-28",
-    "time": "20 h",
-    "title": "Federico García",
-    "url": ""
-   },
-   {
-    "category": "Teatre i dansa",
-    "end": "2026-11-28",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-11-28",
-    "time": "20:00",
-    "title": "Teatre 'Federico García'",
-    "url": "https://www.cerdanyola.cat/agenda/teatre-federico-garcia-0"
-   },
-   {
     "category": "Infància",
     "end": "2026-11-29",
     "place": "",
@@ -711,5 +650,5 @@
    }
   ]
  },
- "fetched": "2026-11-28T23:09:23+01:00"
+ "fetched": "2026-11-29T15:18:27+01:00"
 }
