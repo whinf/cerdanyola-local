@@ -2830,7 +2830,7 @@
    },
    "943899": {
     "budget": 1000000,
-    "checked": "2026-11-23",
+    "checked": "2026-11-30",
     "end": "",
     "id": "943899",
     "level": "ESTADO",
@@ -2848,7 +2848,7 @@
    },
    "944127": {
     "budget": 5878800,
-    "checked": "2026-11-23",
+    "checked": "2026-11-30",
     "end": "2027-01-26",
     "id": "944127",
     "level": "AUTONOMICA",
@@ -2856,7 +2856,7 @@
     "purpose": "Investigación, desarrollo e innovación",
     "received": "2026-11-23",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-01",
     "term": "",
     "title": "Convocatoria de doctorados industriales (DI) 2026",
     "title_ca": "Convocatòria de doctorats industrials (DI) 2026",
@@ -3479,6 +3479,26 @@
     "title_ca": "Subvencions per al finanament de plans de formació de l'àmbit de Catalunya adreats a la capacitació per al desenvolupament de les funcions relacionades amb el diàleg social i la negociació collectiva",
     "who": [
      "entities"
+    ]
+   },
+   "945551": {
+    "budget": 150000,
+    "checked": "2026-11-30",
+    "end": "2027-01-26",
+    "id": "945551",
+    "level": "AUTONOMICA",
+    "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+    "purpose": "Cultura",
+    "received": "2026-11-30",
+    "region": "CATALUÑA",
+    "start": "2026-12-09",
+    "term": "",
+    "title": "Convocatoria de subvenciones para la creación y la producción de espectáculos literarios",
+    "title_ca": "Convocatòria de subvencions per a la creació i la producció d'espectacles literaris",
+    "who": [
+     "business",
+     "entities",
+     "people"
     ]
    }
   },
@@ -5451,8 +5471,38 @@
    "945086",
    "945255",
    "945392",
-   "945397"
+   "945397",
+   "945513",
+   "945515",
+   "945517",
+   "945518",
+   "945519",
+   "945614",
+   "945621",
+   "945623",
+   "945624",
+   "945640",
+   "945642",
+   "945643",
+   "945645",
+   "945648",
+   "945649",
+   "945650",
+   "945651",
+   "945652",
+   "945654",
+   "945655",
+   "945656",
+   "945657",
+   "945658",
+   "945659",
+   "945660",
+   "945661",
+   "945662",
+   "945665",
+   "945666",
+   "945667"
   ]
  },
- "fetched": "2026-11-29T23:10:44+01:00"
+ "fetched": "2026-11-30T17:58:51+01:00"
 }

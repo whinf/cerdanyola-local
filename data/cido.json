@@ -1,61 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-11-29",
-   "group": "C2",
-   "kind": "Laboral temporal",
-   "km": 3.0,
-   "org": "Centre de Visió per Computador (CVC)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Personal de suport per al servei de tractament d'imatges",
-   "url": "https://cido.diba.cat/oposicions/22547331"
-  },
-  {
-   "end": "2026-11-29",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Postdoctoral researcher position for the ERC-STG-STOIKOS Project",
-   "url": "https://cido.diba.cat/oposicions/22539468"
-  },
-  {
-   "end": "2026-11-29",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Research support technician for emeta-rare and emining projects",
-   "url": "https://cido.diba.cat/oposicions/22539612"
-  },
-  {
-   "end": "2026-11-29",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Neuropsicòleg",
-   "url": "https://cido.diba.cat/oposicions/22484533"
-  },
-  {
-   "end": "2026-11-29",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Biologia Animal, Biologia Vegetal i d'Ecologia (BABVE)",
-   "url": "https://cido.diba.cat/oposicions/22428979"
-  },
-  {
    "end": "2026-11-30",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -716,6 +661,17 @@
    "url": "https://cido.diba.cat/oposicions/22450185"
   },
   {
+   "end": "2026-12-04",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic mitjà de suport a la recerca amb destinació al Departament de Medicina i Cirurgia Animals",
+   "url": "https://cido.diba.cat/oposicions/22577558"
+  },
+  {
    "end": "2026-12-05",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -939,6 +895,17 @@
    "end": "2026-12-11",
    "group": "A1",
    "kind": "Laboral temporal",
+   "km": 7.8,
+   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Metge especialista en Cirurgia Maxil·lofacial",
+   "url": "https://cido.diba.cat/oposicions/22577538"
+  },
+  {
+   "end": "2026-12-11",
+   "group": "A1",
+   "kind": "Laboral temporal",
    "km": 7.4,
    "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
    "places": 1,
@@ -1037,6 +1004,17 @@
   {
    "end": "2026-12-15",
    "group": "A2",
+   "kind": "Laboral",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Responsable tècnic de zona de la Vicegerència d'Infraestructures i Serveis (L00083)",
+   "url": "https://cido.diba.cat/oposicions/22548503"
+  },
+  {
+   "end": "2026-12-15",
+   "group": "A2",
    "kind": "Funcionari",
    "km": 3.3,
    "org": "Universitat Autònoma de Barcelona (UAB)",
@@ -1055,17 +1033,6 @@
    "pool": false,
    "title": "2 places de Responsable tècnic d'obres de la Vicegerència d'Infraestructures i Serveis (L04255 - L07034)",
    "url": "https://cido.diba.cat/oposicions/22548499"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A2",
-   "kind": "Laboral",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 2,
-   "pool": false,
-   "title": "2 places de Responsable tècnic de zona de la Vicegerència d'Infraestructures i Serveis (L00083)",
-   "url": "https://cido.diba.cat/oposicions/22548503"
   },
   {
    "end": "2026-12-16",
@@ -1592,9 +1559,20 @@
    "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
    "places": 0,
    "pool": true,
+   "title": "Borsa de treball de places de Gerocultor per a Sabadell Gent Gran Centre de Serveis",
+   "url": "https://cido.diba.cat/oposicions/15631361"
+  },
+  {
+   "end": "",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 7.8,
+   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "places": 0,
+   "pool": true,
    "title": "Borsa de treball de places de Personal de serveis generals de neteja",
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-11-29T23:10:44+01:00"
+ "fetched": "2026-11-30T17:58:51+01:00"
 }

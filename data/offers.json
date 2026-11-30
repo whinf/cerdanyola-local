@@ -1,6 +1,45 @@
 {
  "data": [
   {
+   "company": "EMPRESA DE MANTENIMENT",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada completa",
+   "salary": [
+    2300,
+    2600
+   ],
+   "title": "OFICIAL/OFICIALA DE 1.ª DE MANTENIMIENTO INDUSTRIAL | CERDANYOLA DEL VALLÈS",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329884"
+  },
+  {
+   "company": "Empresa de limpieza",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada parcial (15 hores - jornada setmanal)",
+   "salary": [
+    500,
+    600
+   ],
+   "title": "Operario/a de limpieza – ruta de oficinas | vallès occidental – 15h semanales",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329901"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada completa",
+   "salary": [
+    1781,
+    1781
+   ],
+   "title": "Encarregat/ada de fabricació de productes tèxtils (ref:33562)",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633562"
+  },
+  {
    "company": "Radan Desinfecciones Técnicas SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-26",
@@ -53,32 +92,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329367"
   },
   {
-   "company": "Mimmng Mantenimiento Sl.",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-23",
-   "hours": "Jornada completa",
-   "salary": [
-    2300,
-    2600
-   ],
-   "title": "OFICIAL/OFICIALA DE 1.ª DE MANTENIMIENTO INDUSTRIAL | CERDANYOLA DEL VALLÈS",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329374"
-  },
-  {
-   "company": "EMPRESA DE MANTENIMENT",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-23",
-   "hours": "Jornada completa",
-   "salary": [
-    1400,
-    1500
-   ],
-   "title": "Operario/a de limpieza industrial – brigada móvil | 39h semanales",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329379"
-  },
-  {
    "company": "GESTORIA",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-23",
@@ -116,19 +129,6 @@
    "title": "Empleat/ada de la llar (ref. 32445)",
    "town": "CERDANYOLA DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329240"
-  },
-  {
-   "company": "Empresa de neteja",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-18",
-   "hours": "Jornada parcial matí (15 hores - jornada setmanal)",
-   "salary": [
-    500,
-    600
-   ],
-   "title": "Operario/a de limpieza – ruta de oficinas | vallès occidental – 15h semanales",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329093"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -385,32 +385,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325987"
   },
   {
-   "company": "Radan Desinfecciones Técnicas SL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-09-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1480,
-    1480
-   ],
-   "title": "Auxiliar administratiu/iva",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325845"
-  },
-  {
-   "company": "Applus+ Laboratories",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-09-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1630,
-    1830
-   ],
-   "title": "Técnico/a junior de calidad",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325909"
-  },
-  {
    "company": "Pollería Román",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-25",
@@ -528,32 +502,6 @@
   {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
-   "date": "2026-11-12",
-   "hours": "Jornada completa",
-   "salary": [
-    1650,
-    1650
-   ],
-   "title": "Conserge",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632056"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-02",
-   "hours": "Jornada completa",
-   "salary": [
-    2000,
-    2000
-   ],
-   "title": "Conductor/a de camió banyera",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631264"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
    "date": "2026-11-02",
    "hours": "Jornada completa",
    "salary": [
@@ -602,6 +550,45 @@
    "title": "Administratiu/iva comptable",
    "town": "RIPOLLET",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327233"
+  },
+  {
+   "company": "EMPRESA DE MANTENIMENT",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada parcial (16 hores - jornada setmanal)",
+   "salary": [
+    900,
+    1100
+   ],
+   "title": "OFICIAL/OFICIALA DE 1.ª DE MANTENIMIENTO ELECTROMECÁNICO INDUSTRIAL – FINES DE SEMANA (16H)",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329876"
+  },
+  {
+   "company": "EMPRESA DE MANTENIMENT",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada parcial (32 hores - jornada setmanal)",
+   "salary": [
+    2300,
+    2500
+   ],
+   "title": "Electromecánico/a industrial – 32h",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329877"
+  },
+  {
+   "company": "EMPRESA DE MANTENIMENT",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada completa",
+   "salary": [
+    1400,
+    1500
+   ],
+   "title": "Operario/a de limpieza industrial – brigada móvil | 39h semanales",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329878"
   },
   {
    "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
@@ -695,19 +682,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633109"
   },
   {
-   "company": "Empresa de mantenimiento y reparación",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-24",
-   "hours": "Jornada parcial (16 hores - jornada setmanal)",
-   "salary": [
-    900,
-    1100
-   ],
-   "title": "OFICIAL/A DE 1.ª DE MANTENIMIENTO ELECTROMECÁNICO INDUSTRIAL – FINES DE SEMANA (16H)",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329474"
-  },
-  {
    "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-24",
@@ -719,19 +693,6 @@
    "title": "Operario/a de producción y control de calidad",
    "town": "MONTCADA I REIXAC",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329514"
-  },
-  {
-   "company": "EMPRESA DE MANTENIMIENTO",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-23",
-   "hours": "Jornada parcial (32 hores - jornada setmanal)",
-   "salary": [
-    2300,
-    2500
-   ],
-   "title": "Electromecánico/a industrial – 32h",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329383"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -1031,19 +992,6 @@
    "title": "Arquitecte\\a tècnic\\a",
    "town": "MONTCADA I REIXAC",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326470"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-08",
-   "hours": "Jornada completa",
-   "salary": [
-    2500,
-    2500
-   ],
-   "title": "Encarregat/da d'obra pública",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202629660"
   },
   {
    "company": "RESIDENCIAL VIELLA, S.A.",
@@ -1358,6 +1306,58 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326114"
   },
   {
+   "company": "Empresa de telecomunicacions",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada parcial (16 hores - jornada setmanal)",
+   "salary": [
+    488,
+    488
+   ],
+   "title": "Telefonista d'atenció al client – caps de setmana",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329873"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada completa",
+   "salary": [
+    2000,
+    2000
+   ],
+   "title": "Restaurador/a d'obres d'art, tèxtil_33407",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633407"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada completa",
+   "salary": [
+    3642,
+    3642
+   ],
+   "title": "Enginyer/a de producte_33512",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633512"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (5 mesos)",
+   "date": "2026-11-30",
+   "hours": "Jornada parcial (20 hores - jornada setmanal)",
+   "salary": [
+    1167,
+    1167
+   ],
+   "title": "Sales manager_33525",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633525"
+  },
+  {
    "company": "Gi Group Spain",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-27",
@@ -1602,19 +1602,6 @@
    "title": "Mantenidor/a d'edificis_32044",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632044"
-  },
-  {
-   "company": "Empresa de telecomunicacions",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-10",
-   "hours": "Jornada parcial (16 hores - jornada setmanal)",
-   "salary": [
-    488,
-    488
-   ],
-   "title": "Telefonista d'atenció al client – caps de setmana",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328641"
   },
   {
    "company": "ramcon empresa de servicios, sa",
@@ -1944,17 +1931,7 @@
    "title": "Cap de projecte e-learning (h/d)",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325969"
-  },
-  {
-   "company": "Animua, S.A.",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-09-30",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Operario/a de mantenimiento hotel - sant cugat",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325911"
   }
  ],
- "fetched": "2026-11-29T15:18:27+01:00"
+ "fetched": "2026-11-30T17:58:51+01:00"
 }
