@@ -372,17 +372,17 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326428"
   },
   {
-   "company": "Empresa de finances i comptabilitat",
-   "contract": "Contracte mercantil (només ofertes)",
-   "date": "2026-10-01",
-   "hours": "Jornada parcial (8 hores - jornada setmanal)",
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
    "salary": [
-    1221,
-    1500
+    1250,
+    1250
    ],
-   "title": "Consultor/a operacions i finances",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325987"
+   "title": "Cuidadors/es de persones amb discapacitat i/o dependència, en institucio social",
+   "town": "RIPOLLET",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633464"
   },
   {
    "company": "Pollería Román",
@@ -994,19 +994,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326470"
   },
   {
-   "company": "RESIDENCIAL VIELLA, S.A.",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-01",
-   "hours": "Jornada intensiva",
-   "salary": [
-    1800,
-    2000
-   ],
-   "title": "Cap de cuina -montcada",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326029"
-  },
-  {
    "company": "",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-04",
@@ -1018,6 +1005,19 @@
    "title": "Enfermero/a centro de día (gent gran) - badia y terrassa",
    "town": "BADIA DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328256"
+  },
+  {
+   "company": "ramcon empresa de servicios, sa",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada parcial (20 hores - jornada setmanal)",
+   "salary": [
+    650,
+    659
+   ],
+   "title": "Operario/operaria de limpieza (barberá del vallés)",
+   "town": "BARBERÀ DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329978"
   },
   {
    "company": "FUNDACIÓ BARBERÀ PROMOCIÓ",
@@ -1304,6 +1304,19 @@
    "title": "Infermer/a a jornada completa estable a onacare barberà del vallés.",
    "town": "BARBERÀ DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326114"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
+   "salary": [
+    2000,
+    2000
+   ],
+   "title": "Especialista en gestió d'instal·lacions_33747",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633747"
   },
   {
    "company": "Empresa de telecomunicacions",
@@ -1905,33 +1918,7 @@
    "title": "Cocinero/a – restaurante hotel el sant cugat",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326067"
-  },
-  {
-   "company": "OrientaPro",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-01",
-   "hours": "Jornada parcial (5 hores - jornada diaria)",
-   "salary": [
-    2500,
-    2992
-   ],
-   "title": "Tècnic/a multimedia",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325953"
-  },
-  {
-   "company": "OrientaPro",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-01",
-   "hours": "Jornada completa",
-   "salary": [
-    2500,
-    3000
-   ],
-   "title": "Cap de projecte e-learning (h/d)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325969"
   }
  ],
- "fetched": "2026-11-30T17:58:51+01:00"
+ "fetched": "2026-12-01T09:58:58+01:00"
 }

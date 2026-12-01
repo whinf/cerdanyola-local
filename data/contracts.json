@@ -1,6 +1,75 @@
 {
  "data": [
   {
+   "amount": 14657.2,
+   "date": "2026-11-30",
+   "deadline": "2026-11-26T14:11",
+   "id": "23584847/CUCDCV-2026-19",
+   "lots": 0,
+   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Ampliació xarxa de gas del projecte H1 Àmbit de Can Costa",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/40bd1fe5-1627-4eb9-8d29-341e8384e528/300955169",
+   "winners": [
+    "Oferta Nedgia"
+   ]
+  },
+  {
+   "amount": 12038.4,
+   "date": "2026-11-30",
+   "deadline": "2026-12-15T14:00",
+   "id": "16138154/154/2026/0038",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Servei verificació calibradors.",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/4231432e-61d3-433d-b1a6-185fc396b05d/300954857",
+   "winners": []
+  },
+  {
+   "amount": 145894.36,
+   "date": "2026-11-30",
+   "deadline": "",
+   "id": "11712677/1/2026",
+   "lots": 0,
+   "organ": "Fundació Hospital Clínic Veterinari MP",
+   "phase": "Anunci previ",
+   "title": "Contracte de serveis de manteniment multitècnic de l'Hospital Clínic Veterinari",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2bdf18a0-615f-4578-bd9d-be9c320c1d60/300952622",
+   "winners": []
+  },
+  {
+   "amount": 31550.0,
+   "date": "2026-11-30",
+   "deadline": "2026-06-12T14:00",
+   "id": "11712474/6/2026",
+   "lots": 0,
+   "organ": "Fundació Universitat Autònoma de Barcelona MP",
+   "phase": "Formalització",
+   "title": "Contracte de serveis per a l'obtenció de resultats de les enquestes per als estudis d'anàlisi de la Fundació Universitat Autònoma de Barcelona MP",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/520f2325-c860-427f-8a12-7c8e159b9685/300952790",
+   "winners": [
+    "DEP INSTITUT, SL"
+   ]
+  },
+  {
+   "amount": 441694.2,
+   "date": "2026-11-30",
+   "deadline": "2027-01-11T13:00",
+   "id": "11061850/CONTR-30/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Anunci de licitació",
+   "title": "Contracte mixt de servei de manteniment i conservació i subministrament dels sistemes de seguretat i dispositius de control de la Universitat Autònoma de Barcelona",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/7833229f-c3c2-4fdf-a978-b660a51c5960/300953073",
+   "winners": []
+  },
+  {
    "amount": 75000.0,
    "date": "2026-11-27",
    "deadline": "2026-11-20T23:59",
@@ -855,8 +924,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/153bf142-cdaa-45fc-b3ba-f0c908a9f1e8/300929299",
    "winners": [
-    "GRUP CARLES, GESTIÓ I PROJECTES, SL",
-    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8"
+    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8",
+    "GRUP CARLES, GESTIÓ I PROJECTES, SL"
    ]
   },
   {
@@ -1000,8 +1069,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/35176519-81f9-460d-bfeb-2c3ca22972c2/300927023",
    "winners": [
-    "ASSOCIACIO PLASTICFREEWARE",
-    "FUNBRAIN, SL"
+    "FUNBRAIN, SL",
+    "ASSOCIACIO PLASTICFREEWARE"
    ]
   },
   {
@@ -1491,21 +1560,6 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/69e55960-ac0d-44fd-8397-4c23c54ed17c/300909255",
    "winners": [
     "UTE CONSORCI EGARA VALLES OCCIDENTAL, CCDL"
-   ]
-  },
-  {
-   "amount": 31550.0,
-   "date": "2026-10-16",
-   "deadline": "2026-06-12T14:00",
-   "id": "11712474/6/2026",
-   "lots": 0,
-   "organ": "Fundació Universitat Autònoma de Barcelona MP",
-   "phase": "Adjudicació",
-   "title": "Contracte de serveis per a l'obtenció de resultats de les enquestes per als estudis d'anàlisi de la Fundació Universitat Autònoma de Barcelona MP",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/520f2325-c860-427f-8a12-7c8e159b9685/300911034",
-   "winners": [
-    "DEP INSTITUT, SL"
    ]
   },
   {
@@ -4767,19 +4821,6 @@
    "winners": []
   },
   {
-   "amount": 149258.0,
-   "date": "2026-01-13",
-   "deadline": "",
-   "id": "11712677/1/2026",
-   "lots": 0,
-   "organ": "Fundació Hospital Clínic Veterinari MP",
-   "phase": "Anunci previ",
-   "title": "Contracte de serveis de manteniment multitècnic de l'Hospital Clínic Veterinari",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2bdf18a0-615f-4578-bd9d-be9c320c1d60/300646124",
-   "winners": []
-  },
-  {
    "amount": 98500.0,
    "date": "2026-01-13",
    "deadline": "2025-10-28T09:53",
@@ -5581,5 +5622,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-11-30T17:58:51+01:00"
+ "fetched": "2026-12-01T09:58:58+01:00"
 }
