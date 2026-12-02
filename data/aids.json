@@ -1707,24 +1707,6 @@
      "business"
     ]
    },
-   "938573": {
-    "budget": 12000,
-    "checked": "2026-11-27",
-    "end": "2026-12-01",
-    "id": "938573",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-10-28",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-10-28",
-    "term": "",
-    "title": "Resolución de 27 de octubre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la FA SPORT ACHAT HIVER Grenoble del 25 de enero de 2027 al 27 de enero de 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "938586": {
     "budget": 35000,
     "checked": "2026-11-27",
@@ -2214,7 +2196,7 @@
    },
    "941551": {
     "budget": 1750000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "941551",
     "level": "AUTONOMICA",
@@ -2612,7 +2594,7 @@
    },
    "942856": {
     "budget": 2520000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "942856",
     "level": "AUTONOMICA",
@@ -2630,7 +2612,7 @@
    },
    "942860": {
     "budget": 1785000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "942860",
     "level": "AUTONOMICA",
@@ -2648,7 +2630,7 @@
    },
    "942880": {
     "budget": 1000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "",
     "id": "942880",
     "level": "AUTONOMICA",
@@ -2666,7 +2648,7 @@
    },
    "943016": {
     "budget": 1750000,
-    "checked": "2026-11-25",
+    "checked": "2026-12-02",
     "end": "2026-12-17",
     "id": "943016",
     "level": "AUTONOMICA",
@@ -3410,29 +3392,82 @@
      "entities",
      "people"
     ]
+   },
+   "945741": {
+    "budget": 49740,
+    "checked": "2026-12-02",
+    "end": "",
+    "id": "945741",
+    "level": "ESTADO",
+    "organ": "DIRECCIÓN GENERAL DE EVALUACIÓN Y COOPERACIÓN TERRITORIAL",
+    "purpose": "Educación",
+    "received": "2026-12-01",
+    "region": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+    "start": "",
+    "term": "15 días naturales a partir del primer día hábil siguiente a la publicación en el BOE",
+    "title": "Resolución de la Secretaría de Estado de Educación de 13 de noviembre de 2026, por la que se convocan los Premios Nacionales eTwinning 2027 dirigidos a profesorado de enseñanzas oficiales no universitarias",
+    "title_ca": "",
+    "who": [
+     "people"
+    ]
+   },
+   "945863": {
+    "budget": 2600000,
+    "checked": "2026-12-02",
+    "end": "",
+    "id": "945863",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+    "purpose": "Agricultura, Pesca y Alimentación",
+    "received": "2026-12-01",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "01 Mesos",
+    "title": "Ayudas para el sector agrícola en materia de sanidad vegetal 2027",
+    "title_ca": "Ajuts per al sector agrícola en matèria de sanitat vegetal 2027",
+    "who": [
+     "business"
+    ]
+   },
+   "945966": {
+    "budget": 700000,
+    "checked": "2026-12-02",
+    "end": "2027-12-09",
+    "id": "945966",
+    "level": "AUTONOMICA",
+    "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+    "purpose": "Cultura",
+    "received": "2026-12-01",
+    "region": "CATALUÑA",
+    "start": "2026-12-09",
+    "term": "",
+    "title": "subvenciones para contribuir a la reducci?n del precio de las entradas adquiridas por los j?venes de 18 a 30 a?os para eventos culturales realizados en Catalunya que se hayan puesto a disposici?n del p?blico a trav?s de la plataforma Cultura Joven",
+    "title_ca": "subvencions per contribuir a la reducci? del preu de les entrades adquirides pels joves de 18 a 30 anys per a esdeveniments culturals realitzats a Catalunya que s'hagin posat a disposici? del p?blic a trav?s de la plataforma Cultura Jove",
+    "who": [
+     "business",
+     "entities"
+    ]
+   },
+   "945996": {
+    "budget": 480000,
+    "checked": "2026-12-02",
+    "end": "",
+    "id": "945996",
+    "level": "ESTADO",
+    "organ": "SECRETARÍA GENERAL DE FORMACIÓN PROFESIONAL",
+    "purpose": "Educación",
+    "received": "2026-12-01",
+    "region": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+    "start": "",
+    "term": "Diez días (10) hábiles desde el día siguiente al de su publicación en el Boletín Oficial del Estado",
+    "title": "RESOLUCIÓN DE CONCESIÓN DE SUBVENCIÓN A LA CORPORACIÓN DE RADIO Y TELEVISIÓN ESPAÑOLA, SA (RTVE) PARA LA PRODUCCIÓN Y DIFUSIÓN DEL PROGRAMA «YO SOY DE FORMACIÓN PROFESIONAL», al amparo de lo dispuesto en el Real Decreto 829/2026, de 14 de octubre",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
    }
   },
   "closed": [
-   "871847",
-   "871859",
-   "871860",
-   "871869",
-   "871874",
-   "871886",
-   "871891",
-   "871892",
-   "871924",
-   "871925",
-   "871929",
-   "871933",
-   "871978",
-   "872039",
-   "872102",
-   "872115",
-   "872116",
-   "872118",
-   "872155",
-   "872158",
    "872218",
    "872226",
    "872229",
@@ -5225,6 +5260,7 @@
    "938518",
    "938522",
    "938528",
+   "938573",
    "938576",
    "938580",
    "938582",
@@ -5416,8 +5452,36 @@
    "945662",
    "945665",
    "945666",
-   "945667"
+   "945667",
+   "945700",
+   "945711",
+   "945713",
+   "945748",
+   "945754",
+   "945755",
+   "945759",
+   "945770",
+   "945772",
+   "945781",
+   "945785",
+   "945787",
+   "945796",
+   "945798",
+   "945857",
+   "945884",
+   "945901",
+   "945905",
+   "945917",
+   "945918",
+   "945943",
+   "945951",
+   "945956",
+   "945961",
+   "945963",
+   "945993",
+   "946004",
+   "946007"
   ]
  },
- "fetched": "2026-12-01T09:58:58+01:00"
+ "fetched": "2026-12-02T10:04:23+01:00"
 }

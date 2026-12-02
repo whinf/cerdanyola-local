@@ -43,16 +43,6 @@
    },
    {
     "category": "",
-    "end": "2026-12-01",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-11-23",
-    "time": "19:00",
-    "title": "Inscripcions Curs de Monitors i Monitores de Lleure",
-    "url": "https://www.cerdanyola.cat/agenda/inscripcions-curs-de-monitors-i-monitores-de-lleure"
-   },
-   {
-    "category": "",
     "end": "2027-01-05",
     "place": "",
     "source": "ajuntament",
@@ -92,34 +82,14 @@
     "url": "https://www.cerdanyola.cat/agenda/3a-exposicio-de-pessebres-de-cerdanyola"
    },
    {
-    "category": "Altres activitats",
-    "end": "2026-12-01",
+    "category": "",
+    "end": "2026-12-31",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-01",
-    "time": "17:00",
-    "title": "Dia Mundial contra la Sida",
-    "url": "https://www.cerdanyola.cat/agenda/dia-mundial-contra-la-sida-1"
-   },
-   {
-    "category": "Cinema",
-    "end": "2026-12-01",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-01",
-    "time": "17:30",
-    "title": "Cinefòrum de Vespres Literaris 'El dilema de las redes sociales'",
-    "url": "https://www.cerdanyola.cat/agenda/cineforum-de-vespres-literaris-el-dilema-de-las-redes-sociales"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-01",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-01",
-    "time": "18:30",
-    "title": "Grup de conversa en anglès",
-    "url": "https://www.cerdanyola.cat/agenda/grup-de-conversa-en-angles-7"
+    "time": "11:49",
+    "title": "Campanya Nit d'Il·lusió per a Tothom",
+    "url": "https://www.cerdanyola.cat/agenda/campanya-nit-dillusio-tothom"
    },
    {
     "category": "Altres activitats",
@@ -150,6 +120,16 @@
     "time": "09:45",
     "title": "La democràcia en acció: com podem enfortir la democràcia i la participació ciutadana?",
     "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/la-democracia-en-accio-com-podem-enfortir-la-democracia-i-la-participacio-ciutadana-1345828727816.html?detid=1346004174469"
+   },
+   {
+    "category": "Activitats del Servei de Patrimoni",
+    "end": "2026-12-03",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-03",
+    "time": "10:30",
+    "title": "XXII Camí de Justícia",
+    "url": "https://www.cerdanyola.cat/agenda/xxii-cami-de-justicia"
    },
    {
     "category": "Altres activitats",
@@ -352,6 +332,16 @@
     "url": "https://www.cerdanyola.cat/agenda/gran-espectacle-de-nadal-concert-pica-pica"
    },
    {
+    "category": "Cursos i tallers",
+    "end": "2026-12-14",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-14",
+    "time": "18:00",
+    "title": "Xerrada de l'Escola de famílies 'Fins on he de témer les pantalles?'",
+    "url": "https://www.cerdanyola.cat/agenda/xerrada-de-lescola-de-families-fins-he-de-temer-les-pantalles"
+   },
+   {
     "category": "",
     "end": "2026-12-15",
     "place": "Sala Cinema UAB",
@@ -380,6 +370,16 @@
     "time": "13:45",
     "title": "Concert d'Hivern 2026",
     "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/concert-d-hivern-2026-1345828727816.html?detid=1346006982596"
+   },
+   {
+    "category": "",
+    "end": "2026-12-17",
+    "place": "Ateneu de Cerdanyola",
+    "source": "afocer",
+    "start": "2026-12-17",
+    "time": "18:30",
+    "title": "Trobada de Nadal",
+    "url": "https://afocer.cat/event/trobada-de-nadal-2/"
    },
    {
     "category": "",
@@ -438,7 +438,7 @@
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-19",
-    "time": "18:00",
+    "time": "17:00",
     "title": "Espectacle de Dansa i Gimnàstica Rítmica",
     "url": "https://www.cerdanyola.cat/agenda/espectacle-de-dansa-i-gimnastica-ritmica"
    },
@@ -461,6 +461,26 @@
     "time": "10:00",
     "title": "Nadal al mercat de Serraparera",
     "url": "https://www.cerdanyola.cat/agenda/nadal-al-mercat-de-serraparera-2"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-23",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-23",
+    "time": "11:00",
+    "title": "Activitats de Nadal al Parc del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/activitats-de-nadal-al-parc-del-turonet-0"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-23",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-23",
+    "time": "11:00",
+    "title": "Caga Tió gegant",
+    "url": "https://www.cerdanyola.cat/agenda/caga-tio-gegant"
    },
    {
     "category": "Infància",
@@ -710,5 +730,5 @@
    }
   ]
  },
- "fetched": "2026-12-01T09:58:58+01:00"
+ "fetched": "2026-12-02T10:04:23+01:00"
 }

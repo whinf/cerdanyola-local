@@ -1,83 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-01",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 7.9,
-   "org": "Ajuntament de Palau-solità i Plegamans",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Responsable de Serveis Jurídics de Territori",
-   "url": "https://cido.diba.cat/oposicions/22024541"
-  },
-  {
-   "end": "2026-12-01",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.8,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Metge especialista en aparell digestiu",
-   "url": "https://cido.diba.cat/oposicions/22512944"
-  },
-  {
-   "end": "2026-12-01",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.8,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Metge especialista en sistema digestiu",
-   "url": "https://cido.diba.cat/oposicions/22512977"
-  },
-  {
-   "end": "2026-12-01",
-   "group": "C2",
-   "kind": "Laboral temporal",
-   "km": 7.8,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Personal de Neteja, rober i quiròfan",
-   "url": "https://cido.diba.cat/oposicions/22506556"
-  },
-  {
-   "end": "2026-12-01",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.1,
-   "org": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciències Espacials (ICE)",
-   "places": 2,
-   "pool": false,
-   "title": "2 places de Postdoctoral Positions in Simulation-Based Inference for Cosmology",
-   "url": "https://cido.diba.cat/oposicions/22358180"
-  },
-  {
-   "end": "2026-12-01",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de Suport a la Recerca amb destinació al Departament de Bioquímica i Biologia Molecular",
-   "url": "https://cido.diba.cat/oposicions/22556053"
-  },
-  {
-   "end": "2026-12-01",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de Suport a la Recerca amb destinació al Departament de Genètica i Microbiologia",
-   "url": "https://cido.diba.cat/oposicions/22556045"
-  },
-  {
    "end": "2026-12-02",
    "group": "A2",
    "kind": "Funcionari",
@@ -783,6 +706,28 @@
   },
   {
    "end": "2026-12-16",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 7.8,
+   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic especialista sanitari en diagnòstic per la Imatge",
+   "url": "https://cido.diba.cat/oposicions/22593208"
+  },
+  {
+   "end": "2026-12-16",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 7.8,
+   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic especialista sanitari en laboratori",
+   "url": "https://cido.diba.cat/oposicions/22593253"
+  },
+  {
+   "end": "2026-12-16",
    "group": "A1",
    "kind": "Laboral temporal",
    "km": 3.3,
@@ -892,6 +837,39 @@
    "url": "https://cido.diba.cat/oposicions/22329273"
   },
   {
+   "end": "2026-12-30",
+   "group": "C2",
+   "kind": "Laboral",
+   "km": 6.1,
+   "org": "Ajuntament de Sabadell - Promoció Econòmica de Sabadell, SL",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Encarregat de neteja",
+   "url": "https://cido.diba.cat/oposicions/22594706"
+  },
+  {
+   "end": "2026-12-31",
+   "group": "Agrupacions professionals",
+   "kind": "Laboral temporal",
+   "km": 22.2,
+   "org": "Ajuntament de Sant Llorenç Savall",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Peó de la brigada municipal",
+   "url": "https://cido.diba.cat/oposicions/22588813"
+  },
+  {
+   "end": "2026-12-31",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 10.2,
+   "org": "Consorci Sanitari de Terrassa",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Personal mèdic especialista en Digestologia (suplències)",
+   "url": "https://cido.diba.cat/oposicions/22588974"
+  },
+  {
    "end": "2026-12-31",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -901,6 +879,50 @@
    "pool": false,
    "title": "2 places de Postdoctoral Junior Researcher position in Theory Group",
    "url": "https://cido.diba.cat/oposicions/22491711"
+  },
+  {
+   "end": "2027-01-04",
+   "group": "A",
+   "kind": "Laboral",
+   "km": 0.0,
+   "org": "Ajuntament de Cerdanyola del Vallès - Cerdanyola Promocions Municipals, SLU",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Responsable de Serveis Financers",
+   "url": "https://cido.diba.cat/oposicions/22580179"
+  },
+  {
+   "end": "2027-01-04",
+   "group": "A",
+   "kind": "Laboral",
+   "km": 0.0,
+   "org": "Ajuntament de Cerdanyola del Vallès - Cerdanyola Promocions Municipals, SLU",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic mitjà en Recursos Humans",
+   "url": "https://cido.diba.cat/oposicions/22580242"
+  },
+  {
+   "end": "2027-01-04",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 0.0,
+   "org": "Ajuntament de Cerdanyola del Vallès - Cerdanyola Promocions Municipals, SLU",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places d'Administratiu per a les escoles bressol municipals",
+   "url": "https://cido.diba.cat/oposicions/22580059"
+  },
+  {
+   "end": "2027-01-04",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 0.0,
+   "org": "Ajuntament de Cerdanyola del Vallès - Cerdanyola Promocions Municipals, SLU",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places d'Administratiu per a les oficines i per al dipòsit",
+   "url": "https://cido.diba.cat/oposicions/22580108"
   },
   {
    "end": "2027-01-31",
@@ -1310,5 +1332,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-01T09:58:58+01:00"
+ "fetched": "2026-12-02T10:04:23+01:00"
 }

@@ -2,6 +2,13 @@
  "data": {
   "events": [
    {
+    "date": "2026-12-02",
+    "id": "2026-12-02-544747-moved_in",
+    "kind": "moved_in",
+    "name": "HORMITRANS DEL VALLES S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-231-08"
+   },
+   {
     "activity": "La promocion inmobiliaria; las actividades de los agentes de la propiedad inmobiliaria; la compraventa de bienes…",
     "capital": 3000.0,
     "date": "2026-11-26",
@@ -587,6 +594,7 @@
    "B 643888": "PSK DESARROLLOS S.L.",
    "B 644017": "HUND GLOBAL S.L.",
    "B 644775": "IMCODISPROL S.L.",
+   "B 644831": "HORMITRANS DEL VALLES S.L.",
    "B 644989": "ZAFIR NOVA S.L.",
    "B 645027": "EL CAMPANAR DEL GRAU S.L.",
    "B 645035": "ACTIVA GUISSONA S.L.",
@@ -729,8 +737,8 @@
    "B 9475": "ESTRUCTURAS Y OBRAS CERDANYOLA SA",
    "B 96163": "OLIMPIC CHUS SL"
   },
-  "last": "2026-12-01",
+  "last": "2026-12-02",
   "since": "2025-10-25"
  },
- "fetched": "2026-12-01T09:58:58+01:00"
+ "fetched": "2026-12-02T10:04:23+01:00"
 }

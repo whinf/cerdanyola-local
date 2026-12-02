@@ -2,6 +2,15 @@
  "data": [
   {
    "lines": [
+    "R4"
+   ],
+   "text": {
+    "ca": "Circulació amb una demora que poden superar els 15 minuts a causa d'una incidència operativa, podent incrementar el seu temps de recorregut.",
+    "es": "Circulación con demora que pueden superar los 15 minutos a causa de una incidencia operativa, pudiendo incrementar su tiempo de recorrido."
+   }
+  },
+  {
+   "lines": [
     "R7"
    ],
    "text": {
@@ -10,5 +19,5 @@
    }
   }
  ],
- "fetched": "2026-12-01T09:58:58+01:00"
+ "fetched": "2026-12-02T10:04:23+01:00"
 }

@@ -1,6 +1,60 @@
 {
  "data": [
   {
+   "amount": 49950920.77,
+   "date": "2026-12-01",
+   "deadline": "2026-07-24T14:00",
+   "id": "23584847/CUCDCV-2027-1",
+   "lots": 0,
+   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Obres del Projecte d'Urbanització E1: Passeig dels Gorgs",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2e76e93c-aec0-4465-bfcf-2000c6f9f5b6/300955718",
+   "winners": []
+  },
+  {
+   "amount": 59365.0,
+   "date": "2026-12-01",
+   "deadline": "2026-05-18T14:00",
+   "id": "16138154/154/2026/0016",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Anul·lació",
+   "title": "Gestió ambulàncies i serveis sanitaris",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f5580613-bd2e-436c-a63c-9754803896e7/300956613",
+   "winners": []
+  },
+  {
+   "amount": 40000.0,
+   "date": "2026-12-01",
+   "deadline": "2025-09-30T14:00",
+   "id": "16138154/154/2025/0003",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Redacció projecte obres millora connectivitat del carrer Frederic Puig",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/1607dc09-a376-43ae-af7b-c420ebffc3ee/300956752",
+   "winners": [
+    "PAYMACOTAS ENGINEERING, SA"
+   ]
+  },
+  {
+   "amount": 1308814.65,
+   "date": "2026-12-01",
+   "deadline": "2027-01-12T13:00",
+   "id": "11061850/CONTR-45/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Anunci de licitació",
+   "title": "Servei de prevenció aliè en l’especialitat de medicina del treball de la Universitat Autònoma de Barcelona",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/02e72e97-c561-4a3f-826f-880da96f7b43/300954038",
+   "winners": []
+  },
+  {
    "amount": 14657.2,
    "date": "2026-11-30",
    "deadline": "2026-11-26T14:11",
@@ -575,19 +629,6 @@
    "winners": []
   },
   {
-   "amount": 49950920.77,
-   "date": "2026-11-18",
-   "deadline": "2026-07-24T14:00",
-   "id": "23584847/CUCDCV-2027-1",
-   "lots": 0,
-   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Obres del Projecte d'Urbanització E1: Passeig dels Gorgs",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2e76e93c-aec0-4465-bfcf-2000c6f9f5b6/300942438",
-   "winners": []
-  },
-  {
    "amount": 282479.34,
    "date": "2026-11-18",
    "deadline": "2026-12-11T14:00",
@@ -924,8 +965,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/153bf142-cdaa-45fc-b3ba-f0c908a9f1e8/300929299",
    "winners": [
-    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8",
-    "GRUP CARLES, GESTIÓ I PROJECTES, SL"
+    "GRUP CARLES, GESTIÓ I PROJECTES, SL",
+    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8"
    ]
   },
   {
@@ -1069,8 +1110,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/35176519-81f9-460d-bfeb-2c3ca22972c2/300927023",
    "winners": [
-    "FUNBRAIN, SL",
-    "ASSOCIACIO PLASTICFREEWARE"
+    "ASSOCIACIO PLASTICFREEWARE",
+    "FUNBRAIN, SL"
    ]
   },
   {
@@ -3748,19 +3789,6 @@
    ]
   },
   {
-   "amount": 59365.0,
-   "date": "2026-04-30",
-   "deadline": "2026-05-18T14:00",
-   "id": "16138154/154/2026/0016",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Gestió ambulàncies i serveis sanitaris",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f5580613-bd2e-436c-a63c-9754803896e7/300762197",
-   "winners": []
-  },
-  {
    "amount": 27000.0,
    "date": "2026-04-27",
    "deadline": "2026-02-02T13:00",
@@ -4392,19 +4420,6 @@
    "title": "servei per a la gestió i explotació del bar del Centre Cívic Les Fontetes",
    "type": "Administratiu especial",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/9bed3d15-a3a2-40ed-aa2b-7d08a654adcd/300697444",
-   "winners": []
-  },
-  {
-   "amount": 42136.08,
-   "date": "2026-02-17",
-   "deadline": "2025-09-30T14:00",
-   "id": "16138154/154/2025/0003",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Redacció projecte obres millora connectivitat del carrer Frederic Puig",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/1607dc09-a376-43ae-af7b-c420ebffc3ee/300696639",
    "winners": []
   },
   {
@@ -5581,21 +5596,6 @@
    ]
   },
   {
-   "amount": 25686.01,
-   "date": "2025-10-27",
-   "deadline": "2025-10-21T12:00",
-   "id": "208043/IFAE-2025/17",
-   "lots": 0,
-   "organ": "Consorci Institut de Física d'Altes Energies",
-   "phase": "Adjudicació",
-   "title": "Subministrament de mobiliari d'oficina per a l'institut de física d'altes energies (ifae)",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/293ef3e3-a5a4-4116-9243-065bdb7fa5fb/300598877",
-   "winners": [
-    "EXPERT LINE, S.L."
-   ]
-  },
-  {
    "amount": 3000000.0,
    "date": "2025-09-02",
    "deadline": "2029-10-01T17:00",
@@ -5622,5 +5622,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-01T09:58:58+01:00"
+ "fetched": "2026-12-02T10:04:23+01:00"
 }

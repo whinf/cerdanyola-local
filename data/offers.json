@@ -1,6 +1,31 @@
 {
  "data": [
   {
+   "company": "LA PANERA DEL PA SLU",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada parcial (12 hores - jornada setmanal)",
+   "salary": [
+    500
+   ],
+   "title": "Dependiente/a cerdanyola fin de semana",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329958"
+  },
+  {
+   "company": "UTE 90Fundació Mercé Fontanilles-Fundació Resilis",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
+   "salary": [
+    1500,
+    1800
+   ],
+   "title": "Integrador/a social",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330001"
+  },
+  {
    "company": "EMPRESA DE MANTENIMENT",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-30",
@@ -129,19 +154,6 @@
    "title": "Empleat/ada de la llar (ref. 32445)",
    "town": "CERDANYOLA DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329240"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-17",
-   "hours": "Jornada completa",
-   "salary": [
-    1221,
-    1221
-   ],
-   "title": "Atenció al client",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632359"
   },
   {
    "company": "Personal",
@@ -397,18 +409,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329561"
   },
   {
-   "company": "Emocional Technologies 22 S.L",
-   "contract": "Contracte laboral temporal (8 mesos)",
-   "date": "2026-11-25",
-   "hours": "Jornada parcial (35 hores - jornada setmanal)",
-   "salary": [
-    1466
-   ],
-   "title": "Técnico/a de acogida- sustitución temporal por navidad",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329566"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-20",
@@ -550,6 +550,19 @@
    "title": "Administratiu/iva comptable",
    "town": "RIPOLLET",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327233"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
+   "salary": [
+    2299,
+    2299
+   ],
+   "title": "Conductor/a maquinista d'excavadora",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633697"
   },
   {
    "company": "EMPRESA DE MANTENIMENT",
@@ -1020,6 +1033,32 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329978"
   },
   {
+   "company": "360RECURSOS HUMANOS ETT SL",
+   "contract": "Contracte laboral temporal (5 mesos)",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
+   "salary": [
+    2000,
+    2300
+   ],
+   "title": "Auxiliar repartidor-a",
+   "town": "BARBERÀ DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329983"
+  },
+  {
+   "company": "RHEA Human Solutions SL",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
+   "salary": [
+    1900,
+    2000
+   ],
+   "title": "Jefe/a de cocina",
+   "town": "BARBERÀ DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329992"
+  },
+  {
    "company": "FUNDACIÓ BARBERÀ PROMOCIÓ",
    "contract": "Contracte laboral temporal (9 mesos)",
    "date": "2026-11-27",
@@ -1293,17 +1332,30 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326336"
   },
   {
-   "company": "ONACARE GLOBAL S.L",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-02",
+   "company": "CORPORACIÓN RADIO TELEVISIÓN ESPAÑOLA, S.A.",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-02",
    "hours": "Jornada completa",
    "salary": [
-    1979,
-    2309
+    2290,
+    2290
    ],
-   "title": "Infermer/a a jornada completa estable a onacare barberà del vallés.",
-   "town": "BARBERÀ DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326114"
+   "title": "Diseñador/a gráfico",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330031"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
+   "salary": [
+    1571,
+    1571
+   ],
+   "title": "Auxiliar administratiu/va comercial_33712",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633712"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -1708,19 +1760,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631382"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1400,
-    1400
-   ],
-   "title": "Empleat/ada administratiu/iva amb tasques d'atenció al públic",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631270"
-  },
-  {
    "company": "CRIT INTERIM ESPAÑA ETT,SL",
    "contract": "Contracte laboral temporal (3 mesos)",
    "date": "2026-10-29",
@@ -1905,20 +1944,7 @@
    "title": "Tècnic/a de relacions laborals",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326175"
-  },
-  {
-   "company": "Animua, S.A.",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-02",
-   "hours": "Jornada completa",
-   "salary": [
-    1800,
-    2000
-   ],
-   "title": "Cocinero/a – restaurante hotel el sant cugat",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326067"
   }
  ],
- "fetched": "2026-12-01T09:58:58+01:00"
+ "fetched": "2026-12-02T10:04:23+01:00"
 }

@@ -2,64 +2,64 @@
  "data": {
   "Barberà del Vallès": {
    "NO2": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "hour": 4,
-    "value": 18.0
+    "value": 17.0
    }
   },
   "Montcada i Reixac": {
    "NO2": {
-    "date": "2026-11-30",
-    "hour": 4,
-    "value": 11.0
+    "date": "2026-12-01",
+    "hour": 3,
+    "value": 14.0
    },
    "O3": {
-    "date": "2026-11-30",
-    "hour": 4,
+    "date": "2026-12-01",
+    "hour": 3,
     "value": 1.0
    },
    "PM10": {
-    "date": "2026-11-30",
-    "hour": 4,
-    "value": 48.0
+    "date": "2026-12-01",
+    "hour": 3,
+    "value": 49.0
    }
   },
   "Montcada i Reixac (Can Sant Joan)": {
    "PM10": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "hour": 3,
     "value": 36.0
    }
   },
   "Sabadell": {
    "NO2": {
-    "date": "2026-11-29",
-    "hour": 11,
-    "value": 26.0
+    "date": "2026-12-01",
+    "hour": 4,
+    "value": 7.0
    },
    "PM10": {
-    "date": "2026-11-29",
-    "hour": 11,
-    "value": 27.0
+    "date": "2026-12-01",
+    "hour": 4,
+    "value": 16.0
    },
    "PM2.5": {
-    "date": "2026-11-29",
-    "hour": 11,
-    "value": 23.0
+    "date": "2026-12-01",
+    "hour": 4,
+    "value": 14.0
    }
   },
   "Sant Cugat del Vallès": {
    "NO2": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "hour": 4,
-    "value": 12.0
+    "value": 16.0
    },
    "O3": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "hour": 4,
     "value": 4.0
    }
   }
  },
- "fetched": "2026-12-01T09:58:58+01:00"
+ "fetched": "2026-12-02T10:04:23+01:00"
 }
