@@ -39,7 +39,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2298
+    "views": 2312
    },
    {
     "channel": "propera-parada",
@@ -63,7 +63,7 @@
     "published": "2026-07-09",
     "short": true,
     "title": "La canción para NO PAGAR a medias 🎤🎶",
-    "views": 1368
+    "views": 1369
    },
    {
     "channel": "uab",
@@ -103,7 +103,7 @@
     "published": "2026-04-16",
     "short": false,
     "title": "Jaume Torres: Autor de 'Julio y el Cubo' | 4x12 | Propera Parada",
-    "views": 418
+    "views": 419
    },
    {
     "channel": "ajuntament",
@@ -111,7 +111,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 368
+    "views": 379
    },
    {
     "channel": "uab",
@@ -119,7 +119,7 @@
     "published": "2026-11-03",
     "short": false,
     "title": "2a Jornada de Ciència Oberta",
-    "views": 361
+    "views": 367
    },
    {
     "channel": "alba",
@@ -138,20 +138,20 @@
     "views": 233
    },
    {
+    "channel": "ajuntament",
+    "id": "HU2fKwO9934",
+    "published": "2026-11-26",
+    "short": false,
+    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 26- Novembre- 2026",
+    "views": 190
+   },
+   {
     "channel": "uab",
     "id": "AmNjsILyKOc",
     "published": "2026-11-09",
     "short": false,
     "title": "Tots els camins portaven a Roma? La xarxa que va transformar un imperi - Veus UAB",
     "views": 189
-   },
-   {
-    "channel": "ajuntament",
-    "id": "HU2fKwO9934",
-    "published": "2026-11-26",
-    "short": false,
-    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 26- Novembre- 2026",
-    "views": 187
    },
    {
     "channel": "uab",
@@ -175,7 +175,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
-    "views": 152
+    "views": 153
    },
    {
     "channel": "uab",
@@ -191,7 +191,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Treballar amb les màquines: té alguna conseqüència l’ús de la IA en el nostre cervell? - Veus UAB",
-    "views": 143
+    "views": 145
    },
    {
     "channel": "alba",
@@ -207,15 +207,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Més enllà del primer esbós. Art, economia i el viatge d’una recerca - Veus UAB",
-    "views": 134
-   },
-   {
-    "channel": "alba",
-    "id": "2CSWFN9W6iY",
-    "published": "2026-04-17",
-    "short": true,
-    "title": "Convocatòria de pràctiques per estudiants de Grau i Màster 2026",
-    "views": 128
+    "views": 135
    },
    {
     "channel": "uab",
@@ -223,6 +215,14 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
+    "views": 130
+   },
+   {
+    "channel": "alba",
+    "id": "2CSWFN9W6iY",
+    "published": "2026-04-17",
+    "short": true,
+    "title": "Convocatòria de pràctiques per estudiants de Grau i Màster 2026",
     "views": 128
    },
    {
@@ -239,7 +239,7 @@
     "published": "2026-06-29",
     "short": false,
     "title": "THE LAST SHOW: Se acabó | 4x16 | Propera Parada",
-    "views": 86
+    "views": 87
    },
    {
     "channel": "propera-parada",
@@ -263,7 +263,15 @@
     "published": "2026-11-04",
     "short": true,
     "title": "Mercat de pagès de la UAB!🧑‍🌾",
-    "views": 70
+    "views": 72
+   },
+   {
+    "channel": "uab",
+    "id": "7itq-hEWZ-0",
+    "published": "2026-11-09",
+    "short": false,
+    "title": "Bacteris adormits sobre el metall. Per què algunes infeccions són tan difícils de curar? - Veus UAB",
+    "views": 56
    },
    {
     "channel": "alba",
@@ -288,14 +296,6 @@
     "short": false,
     "title": "Especial Sant Jordi a la Cervesería 134 | 4x13 | Propera Parada",
     "views": 56
-   },
-   {
-    "channel": "uab",
-    "id": "7itq-hEWZ-0",
-    "published": "2026-11-09",
-    "short": false,
-    "title": "Bacteris adormits sobre el metall. Per què algunes infeccions són tan difícils de curar? - Veus UAB",
-    "views": 55
    },
    {
     "channel": "ajuntament",
@@ -419,5 +419,5 @@
    }
   ]
  },
- "fetched": "2026-12-02T10:04:23+01:00"
+ "fetched": "2026-12-03T14:31:19+01:00"
 }

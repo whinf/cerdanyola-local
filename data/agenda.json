@@ -53,7 +53,7 @@
    },
    {
     "category": "",
-    "end": "2027-01-06",
+    "end": "2027-01-10",
     "place": "",
     "source": "ajuntament",
     "start": "2026-11-27",
@@ -92,26 +92,6 @@
     "url": "https://www.cerdanyola.cat/agenda/campanya-nit-dillusio-tothom"
    },
    {
-    "category": "Altres activitats",
-    "end": "2026-12-02",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-02",
-    "time": "10:30",
-    "title": "Tallers Aula de Cuina del Mercat de Les Fontetes",
-    "url": "https://www.cerdanyola.cat/agenda/tallers-aula-de-cuina-del-mercat-de-les-fontetes-1"
-   },
-   {
-    "category": "Conferències",
-    "end": "2026-12-02",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-02",
-    "time": "17:30",
-    "title": "Escola de Salut. Arriba el Nadal i hi ha una cadira buida",
-    "url": "https://www.cerdanyola.cat/agenda/escola-de-salut-arriba-el-nadal-i-hi-ha-una-cadira-buida"
-   },
-   {
     "category": "",
     "end": "2026-12-03",
     "place": "Aula Magna de la Facultat de Dret",
@@ -120,16 +100,6 @@
     "time": "09:45",
     "title": "La democràcia en acció: com podem enfortir la democràcia i la participació ciutadana?",
     "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/la-democracia-en-accio-com-podem-enfortir-la-democracia-i-la-participacio-ciutadana-1345828727816.html?detid=1346004174469"
-   },
-   {
-    "category": "Activitats del Servei de Patrimoni",
-    "end": "2026-12-03",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-03",
-    "time": "10:30",
-    "title": "XXII Camí de Justícia",
-    "url": "https://www.cerdanyola.cat/agenda/xxii-cami-de-justicia"
    },
    {
     "category": "Altres activitats",
@@ -150,6 +120,16 @@
     "time": "18:00",
     "title": "Taller de cuina nadalenca i vegana",
     "url": "https://www.cerdanyola.cat/agenda/taller-de-cuina-nadalenca-i-vegana"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2026-12-03",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-03",
+    "time": "19:00",
+    "title": "Empíric Festival. Presentació llibre 'La cultura científica de la Transición. Museos, ciencia y política en la Barcelona preolímpica'",
+    "url": "https://www.cerdanyola.cat/agenda/empiric-festival-presentacio-llibre-la-cultura-cientifica-de-la-transicion-museos-ciencia-y"
    },
    {
     "category": "",
@@ -202,6 +182,16 @@
     "url": "https://www.cerdanyola.cat/agenda/inauguracio-del-pessebre-de-lajuntament-0"
    },
    {
+    "category": "Teatre i dansa",
+    "end": "2026-12-04",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-04",
+    "time": "17:30",
+    "title": "L'arbre de les Il·lusions al Domo del Parc de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/larbre-de-les-illusions-al-domo-del-parc-de-nadal"
+   },
+   {
     "category": "Altres activitats",
     "end": "2026-12-04",
     "place": "",
@@ -210,6 +200,16 @@
     "time": "18:00",
     "title": "Tallers Aula de Cuina del Mercat de Les Fontetes",
     "url": "https://www.cerdanyola.cat/agenda/tallers-aula-de-cuina-del-mercat-de-les-fontetes-3"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-05",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-05",
+    "time": "11:00",
+    "title": "Tallers infantils al Domo de Nadal - Parc del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/tallers-infantils-al-domo-de-nadal-parc-del-turonet-0"
    },
    {
     "category": "Exposicions",
@@ -243,13 +243,23 @@
    },
    {
     "category": "Infància",
+    "end": "2026-12-07",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-07",
+    "time": "17:00",
+    "title": "Tallers decoració de magdalenes al Domo de Nadal - Parc del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/tallers-decoracio-de-magdalenes-al-domo-de-nadal-parc-del-turonet"
+   },
+   {
+    "category": "Infància",
     "end": "2026-12-08",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-08",
     "time": "10:00",
-    "title": "Activitats de Nadal al Parc del Turonet",
-    "url": "https://www.cerdanyola.cat/agenda/activitats-de-nadal-al-parc-del-turonet"
+    "title": "Contacontes al Domo de Nadal - Parc del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/contacontes-al-domo-de-nadal-parc-del-turonet"
    },
    {
     "category": "Infància",
@@ -262,6 +272,16 @@
     "url": "https://www.cerdanyola.cat/agenda/gran-espectacle-de-nadal-coco-el-musical"
    },
    {
+    "category": "Infància",
+    "end": "2026-12-08",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-08",
+    "time": "17:00",
+    "title": "Espectacle familiar al Domo de Nadal - Parc del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-al-domo-de-nadal-parc-del-turonet"
+   },
+   {
     "category": "",
     "end": "2026-12-09",
     "place": "Sala Cinema UAB",
@@ -270,6 +290,16 @@
     "time": "11:00",
     "title": "Projecció del film \"Yo soy la Juani\", de Bigas Luna",
     "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/projeccio-del-film-yo-soy-la-juani-de-bigas-luna-1345828727816.html?detid=1346006687691"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2026-12-09",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-09",
+    "time": "19:00",
+    "title": "Inauguració del Pessebre de l'Escola d'Arts Plàstiques de l'Ateneu",
+    "url": "https://www.cerdanyola.cat/agenda/inauguracio-del-pessebre-de-lescola-darts-plastiques-de-lateneu-1"
    },
    {
     "category": "Altres activitats",
@@ -469,8 +499,8 @@
     "source": "ajuntament",
     "start": "2026-12-23",
     "time": "11:00",
-    "title": "Activitats de Nadal al Parc del Turonet",
-    "url": "https://www.cerdanyola.cat/agenda/activitats-de-nadal-al-parc-del-turonet-0"
+    "title": "Caga Tió gegant",
+    "url": "https://www.cerdanyola.cat/agenda/caga-tio-gegant"
    },
    {
     "category": "Infància",
@@ -479,8 +509,38 @@
     "source": "ajuntament",
     "start": "2026-12-23",
     "time": "11:00",
-    "title": "Caga Tió gegant",
-    "url": "https://www.cerdanyola.cat/agenda/caga-tio-gegant"
+    "title": "Tallers infantils al Domo de Nadal - Parc del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/tallers-infantils-al-domo-de-nadal-parc-del-turonet"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-27",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-27",
+    "time": "10:30",
+    "title": "Contacontes al Domo de Nadal - Parc del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/contacontes-al-domo-de-nadal-parc-del-turonet-0"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-28",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-28",
+    "time": "10:00",
+    "title": "Tallers infantils al Domo de Nadal - Parc del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/tallers-infantils-al-domo-de-nadal-parc-del-turonet-1"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-30",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-30",
+    "time": "10:45",
+    "title": "Espectacle familiar al Domo de Nadal - Parc del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-al-domo-de-nadal-parc-del-turonet-0"
    },
    {
     "category": "Infància",
@@ -499,7 +559,7 @@
     "source": "ajuntament",
     "start": "2026-12-31",
     "time": "11:30",
-    "title": "Cap d'Any infantil, amb Els Atrapasomnis",
+    "title": "Cap d'Any infantil amb Els Atrapasomnis",
     "url": "https://www.cerdanyola.cat/agenda/cap-dany-infantil-amb-els-atrapasomnis"
    },
    {
@@ -730,5 +790,5 @@
    }
   ]
  },
- "fetched": "2026-12-02T10:04:23+01:00"
+ "fetched": "2026-12-03T14:31:19+01:00"
 }

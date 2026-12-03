@@ -1,116 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-02",
-   "group": "A2",
-   "kind": "Funcionari",
-   "km": 9.1,
-   "org": "Ajuntament de Rubí",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic mitjà - Inspector d'activitats",
-   "url": "https://cido.diba.cat/oposicions/22449413"
-  },
-  {
-   "end": "2026-12-02",
-   "group": "A2",
-   "kind": "Interí o temporal",
-   "km": 9.1,
-   "org": "Ajuntament de Rubí",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Tècnic mitjà de serveis econòmics",
-   "url": "https://cido.diba.cat/oposicions/22483874"
-  },
-  {
-   "end": "2026-12-02",
-   "group": "A2",
-   "kind": "Interí o temporal",
-   "km": 6.0,
-   "org": "Ajuntament de Santa Perpètua de Mogoda",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places d'Enginyer tècnic",
-   "url": "https://cido.diba.cat/oposicions/22484011"
-  },
-  {
-   "end": "2026-12-02",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 13.5,
-   "org": "Ajuntament de Terrassa",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Fisioterapeuta per a les escoles d'educació especial del servei d'educació",
-   "url": "https://cido.diba.cat/oposicions/22516286"
-  },
-  {
-   "end": "2026-12-02",
-   "group": "A1",
-   "kind": "Laboral",
-   "km": 7.8,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Metge especialista en Medicina Interna",
-   "url": "https://cido.diba.cat/oposicions/22523775"
-  },
-  {
-   "end": "2026-12-02",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.8,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Metge especialista en Radiologia Vascular Intervencionista",
-   "url": "https://cido.diba.cat/oposicions/22523759"
-  },
-  {
-   "end": "2026-12-02",
-   "group": "C2",
-   "kind": "Laboral temporal",
-   "km": 7.8,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places d'Ajudant de cuina",
-   "url": "https://cido.diba.cat/oposicions/22512782"
-  },
-  {
-   "end": "2026-12-02",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 5.6,
-   "org": "Fundació Institut Català de Paleontologia Miquel Crusafont (ICP Miquel Crusafont)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic Preparació - Quadriennals",
-   "url": "https://cido.diba.cat/oposicions/22522138"
-  },
-  {
-   "end": "2026-12-02",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador postdoctoral amb destinació a l'Institut de Neurociències",
-   "url": "https://cido.diba.cat/oposicions/22565623"
-  },
-  {
-   "end": "2026-12-02",
-   "group": "C2",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de Suport a la Recerca al Departament de Filologia Anglesa i Germanística",
-   "url": "https://cido.diba.cat/oposicions/22566126"
-  },
-  {
    "end": "2026-12-03",
    "group": "A2",
    "kind": "Funcionari interí",
@@ -463,6 +353,17 @@
    "url": "https://cido.diba.cat/oposicions/22496150"
   },
   {
+   "end": "2026-12-08",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Traducció, Interpretació i d'Estudis d'Àsia Oriental",
+   "url": "https://cido.diba.cat/oposicions/22604404"
+  },
+  {
    "end": "2026-12-09",
    "group": "A1",
    "kind": "Funcionari",
@@ -505,6 +406,17 @@
    "pool": false,
    "title": "1 plaça de Research Support Technician for 2D-based optoelectronic device fabrication",
    "url": "https://cido.diba.cat/oposicions/22553519"
+  },
+  {
+   "end": "2026-12-09",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Biologia Cel·lular, Fisiologia i Immunologia",
+   "url": "https://cido.diba.cat/oposicions/22604378"
   },
   {
    "end": "2026-12-09",
@@ -582,6 +494,50 @@
    "pool": false,
    "title": "1 plaça de Digital Channels and Science Communication Officer",
    "url": "https://cido.diba.cat/oposicions/22572565"
+  },
+  {
+   "end": "2026-12-12",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Ciència Política i Dret Públic",
+   "url": "https://cido.diba.cat/oposicions/22602001"
+  },
+  {
+   "end": "2026-12-12",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Govern i Polítiques Públiques",
+   "url": "https://cido.diba.cat/oposicions/22602058"
+  },
+  {
+   "end": "2026-12-12",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Govern i Polítiques Públiques",
+   "url": "https://cido.diba.cat/oposicions/22602158"
+  },
+  {
+   "end": "2026-12-12",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Govern i Polítiques Públiques",
+   "url": "https://cido.diba.cat/oposicions/22602201"
   },
   {
    "end": "2026-12-13",
@@ -728,6 +684,28 @@
   },
   {
    "end": "2026-12-16",
+   "group": "C1",
+   "kind": "Laboral",
+   "km": 4.6,
+   "org": "Generalitat de Catalunya - Centre de la Propietat Forestal (CPF)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Administratiu",
+   "url": "https://cido.diba.cat/oposicions/22597344"
+  },
+  {
+   "end": "2026-12-16",
+   "group": "A1",
+   "kind": "Laboral",
+   "km": 4.6,
+   "org": "Generalitat de Catalunya - Centre de la Propietat Forestal (CPF)",
+   "places": 2,
+   "pool": false,
+   "title": "2 places d'Enginyer forestal (Santa Perpètua de Mogoda)",
+   "url": "https://cido.diba.cat/oposicions/22597382"
+  },
+  {
+   "end": "2026-12-16",
    "group": "A1",
    "kind": "Laboral temporal",
    "km": 3.3,
@@ -747,6 +725,72 @@
    "pool": false,
    "title": "1 plaça de Personal mèdic Unitat Hospitalització a Domicili",
    "url": "https://cido.diba.cat/oposicions/22337467"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Pràctiques a l'Àrea de Comunicació i mitjans (Barcelona)",
+   "url": "https://cido.diba.cat/oposicions/22597113"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Pràctiques a l'Àrea de Polítiques públiques (Barcelona)",
+   "url": "https://cido.diba.cat/oposicions/22597117"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Pràctiques a l'Àrea de Relacions institucionals i protocol (Barcelona)",
+   "url": "https://cido.diba.cat/oposicions/22597109"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Pràctiques a l'Àrea de Relacions internacionals (Delegacions del Govern a l'exterior)",
+   "url": "https://cido.diba.cat/oposicions/22597105"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Pràctiques a l'Àrea de Relacions internacionals i cooperació al desenvolupament (Barcelona)",
+   "url": "https://cido.diba.cat/oposicions/22596920"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Pràctiques a l'Àrea de Relacions internacionals i àmbit jurídic (Barcelona)",
+   "url": "https://cido.diba.cat/oposicions/22597121"
   },
   {
    "end": "2026-12-19",
@@ -875,6 +919,17 @@
    "kind": "Laboral temporal",
    "km": 3.1,
    "org": "Institut de Física d'Altes Energies (IFAE)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'EU Research Project Manager",
+   "url": "https://cido.diba.cat/oposicions/22601926"
+  },
+  {
+   "end": "2026-12-31",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.1,
+   "org": "Institut de Física d'Altes Energies (IFAE)",
    "places": 2,
    "pool": false,
    "title": "2 places de Postdoctoral Junior Researcher position in Theory Group",
@@ -956,6 +1011,17 @@
    "pool": false,
    "title": "1 plaça de Predoctoral researcher interested in applying for a FPU or FI fellowship's for the Dryland Project",
    "url": "https://cido.diba.cat/oposicions/22282539"
+  },
+  {
+   "end": "2027-02-28",
+   "group": "A1",
+   "kind": "Alta direcció",
+   "km": 3.1,
+   "org": "Institut de Física d'Altes Energies (IFAE)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Head of Technical Infrastructure Laboratory (Technical Coordinator)",
+   "url": "https://cido.diba.cat/oposicions/22601911"
   },
   {
    "end": "",
@@ -1332,5 +1398,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-02T10:04:23+01:00"
+ "fetched": "2026-12-03T14:31:19+01:00"
 }

@@ -1,6 +1,60 @@
 {
  "data": [
   {
+   "amount": 49900.0,
+   "date": "2026-12-02",
+   "deadline": "2026-11-03T11:00",
+   "id": "208087/CELL2026-001 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Adjudicació",
+   "title": "Contractació específica dels SERVEIS D’IMPLANTACIÓ DE LA PLATAFORMA DE TRAMITACIÓ INTERNA I LA PLATAFORMA DE SEGUIMENT DE CONTRACTES PER A L'INSTITUT CATALÀ DE NANOCIÈNCIA I NANOTECNOLOGIA (ICN2), que engloba la categoria 2 de l’SDA E2218 d",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/8fdf0ada-a238-47b2-97b3-65a4b5872dc5/300958327",
+   "winners": [
+    "PIXELWARE, S.A."
+   ]
+  },
+  {
+   "amount": 50967.36,
+   "date": "2026-12-02",
+   "deadline": "2026-12-17T14:00",
+   "id": "16138154/153/2026/0014",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Arrendament, trasllat i manteniment pianos",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/60ac56d4-fa78-437b-a4e8-f44c07ef95c1/300956699",
+   "winners": []
+  },
+  {
+   "amount": 108804.83,
+   "date": "2026-12-02",
+   "deadline": "2026-12-22T14:00",
+   "id": "16138154/151/2026/0012",
+   "lots": 2,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Reforma habitatges carrer sant Daniel i Escoles",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/e36087d1-b634-46f7-856b-fe2be24dba32/300957406",
+   "winners": []
+  },
+  {
+   "amount": 145894.36,
+   "date": "2026-12-02",
+   "deadline": "",
+   "id": "11712677/1/2026",
+   "lots": 0,
+   "organ": "Fundació Hospital Clínic Veterinari MP",
+   "phase": "Anunci previ",
+   "title": "Contracte de serveis de manteniment multitècnic de l'Hospital Clínic Veterinari",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2bdf18a0-615f-4578-bd9d-be9c320c1d60/300955690",
+   "winners": []
+  },
+  {
    "amount": 49950920.77,
    "date": "2026-12-01",
    "deadline": "2026-07-24T14:00",
@@ -80,19 +134,6 @@
    "title": "Servei verificació calibradors.",
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/4231432e-61d3-433d-b1a6-185fc396b05d/300954857",
-   "winners": []
-  },
-  {
-   "amount": 145894.36,
-   "date": "2026-11-30",
-   "deadline": "",
-   "id": "11712677/1/2026",
-   "lots": 0,
-   "organ": "Fundació Hospital Clínic Veterinari MP",
-   "phase": "Anunci previ",
-   "title": "Contracte de serveis de manteniment multitècnic de l'Hospital Clínic Veterinari",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2bdf18a0-615f-4578-bd9d-be9c320c1d60/300952622",
    "winners": []
   },
   {
@@ -5622,5 +5663,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-02T10:04:23+01:00"
+ "fetched": "2026-12-03T14:31:19+01:00"
 }
