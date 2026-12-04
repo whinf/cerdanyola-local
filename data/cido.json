@@ -343,6 +343,17 @@
   },
   {
    "end": "2026-12-11",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador ordinari amb destinació al Departament de Geografia",
+   "url": "https://cido.diba.cat/oposicions/22614427"
+  },
+  {
+   "end": "2026-12-11",
    "group": "C1",
    "kind": "Laboral temporal",
    "km": 3.3,
@@ -1321,5 +1332,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-04T09:44:56+01:00"
+ "fetched": "2026-12-04T20:43:57+01:00"
 }

@@ -95,7 +95,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 546
+    "views": 547
    },
    {
     "channel": "propera-parada",
@@ -111,7 +111,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 386
+    "views": 387
    },
    {
     "channel": "uab",
@@ -135,7 +135,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Entendre l’univers mitjançant els neutrins - Veus UAB",
-    "views": 233
+    "views": 234
    },
    {
     "channel": "uab",
@@ -143,7 +143,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Tots els camins portaven a Roma? La xarxa que va transformar un imperi - Veus UAB",
-    "views": 192
+    "views": 193
    },
    {
     "channel": "ajuntament",
@@ -159,7 +159,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Noves formes de radioteràpia: més enllà de la dosi - Veus UAB",
-    "views": 178
+    "views": 179
    },
    {
     "channel": "uab",
@@ -167,7 +167,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "La vida secreta d’una bossa de sang - Veus UAB",
-    "views": 166
+    "views": 167
    },
    {
     "channel": "uab",
@@ -183,7 +183,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Promoure la pau en un món amb més guerres - Veus UAB",
-    "views": 146
+    "views": 147
    },
    {
     "channel": "uab",
@@ -195,19 +195,19 @@
    },
    {
     "channel": "uab",
-    "id": "speX2MSE-04",
-    "published": "2026-11-09",
-    "short": false,
-    "title": "Més enllà del primer esbós. Art, economia i el viatge d’una recerca - Veus UAB",
-    "views": 138
-   },
-   {
-    "channel": "uab",
     "id": "5GWHT7uI0dY",
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 137
+    "views": 140
+   },
+   {
+    "channel": "uab",
+    "id": "speX2MSE-04",
+    "published": "2026-11-09",
+    "short": false,
+    "title": "Més enllà del primer esbós. Art, economia i el viatge d’una recerca - Veus UAB",
+    "views": 140
    },
    {
     "channel": "alba",
@@ -231,7 +231,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "De l’euro al joule. Alfabetització energètica - Veus UAB",
-    "views": 118
+    "views": 119
    },
    {
     "channel": "propera-parada",
@@ -271,7 +271,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Bacteris adormits sobre el metall. Per què algunes infeccions són tan difícils de curar? - Veus UAB",
-    "views": 56
+    "views": 57
    },
    {
     "channel": "alba",
@@ -419,5 +419,5 @@
    }
   ]
  },
- "fetched": "2026-12-04T09:44:56+01:00"
+ "fetched": "2026-12-04T20:43:57+01:00"
 }

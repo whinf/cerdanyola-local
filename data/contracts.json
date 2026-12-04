@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "amount": 75000.0,
+   "date": "2026-12-03",
+   "deadline": "2026-11-20T23:59",
+   "id": "29827823/242/2026",
+   "lots": 0,
+   "organ": "Centre de Recerca Agrigenòmica (CRAG)",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament d’actualizació de la maquinaria de tres cambres climàtiques de creixement de plantes del centre de recerca en agrigenòmica csic-irta-uab-ub (crag)",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d9ba9c3c-fdb2-4ee7-9fdd-23f924f14efb/300959471",
+   "winners": []
+  },
+  {
    "amount": 49900.0,
    "date": "2026-12-02",
    "deadline": "2026-11-03T11:00",
@@ -162,19 +175,6 @@
    "title": "Contracte mixt de servei de manteniment i conservació i subministrament dels sistemes de seguretat i dispositius de control de la Universitat Autònoma de Barcelona",
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/7833229f-c3c2-4fdf-a978-b660a51c5960/300953073",
-   "winners": []
-  },
-  {
-   "amount": 75000.0,
-   "date": "2026-11-27",
-   "deadline": "2026-11-20T23:59",
-   "id": "29827823/242/2026",
-   "lots": 0,
-   "organ": "Centre de Recerca Agrigenòmica (CRAG)",
-   "phase": "Expedient en avaluació",
-   "title": "Subministrament d’actualizació de la maquinaria de tres cambres climàtiques de creixement de plantes del centre de recerca en agrigenòmica csic-irta-uab-ub (crag)",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d9ba9c3c-fdb2-4ee7-9fdd-23f924f14efb/300953475",
    "winners": []
   },
   {
@@ -5663,5 +5663,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-04T09:44:56+01:00"
+ "fetched": "2026-12-04T20:43:57+01:00"
 }

@@ -3,16 +3,6 @@
   "events": [
    {
     "category": "",
-    "end": "2026-12-20",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-09-18",
-    "time": "18:00",
-    "title": "Programació tardor-hivern Teatre Ateneu",
-    "url": "https://www.cerdanyola.cat/agenda/programacio-tardor-hivern-teatre-ateneu"
-   },
-   {
-    "category": "",
     "end": "2026-12-30",
     "place": "",
     "source": "ajuntament",
@@ -117,6 +107,26 @@
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-04",
+    "time": "10:00",
+    "title": "Una Nit d'Il·lusió per Tothom als mercats municipals",
+    "url": "https://www.cerdanyola.cat/agenda/una-nit-dillusio-tothom-als-mercats-municipals-6"
+   },
+   {
+    "category": "Activitats del Servei de Patrimoni",
+    "end": "2026-12-04",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-04",
+    "time": "10:30",
+    "title": "Inscripcions al XXII Camí de Justícia",
+    "url": "https://www.cerdanyola.cat/agenda/inscripcions-al-xxii-cami-de-justicia"
+   },
+   {
+    "category": "",
+    "end": "2026-12-06",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-04",
     "time": "17:00",
     "title": "El Laboratori de la Fada Alba",
     "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-3"
@@ -178,8 +188,8 @@
     "source": "ajuntament",
     "start": "2026-12-06",
     "time": "18:00",
-    "title": "Inauguració del Parc de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/inauguracio-del-parc-de-nadal-0"
+    "title": "Inauguració del Parc de Nadal amb Gisela",
+    "url": "https://www.cerdanyola.cat/agenda/inauguracio-del-parc-de-nadal-amb-gisela"
    },
    {
     "category": "Altres activitats",
@@ -190,6 +200,16 @@
     "time": "09:30",
     "title": "Donació de sang i plasma",
     "url": "https://www.cerdanyola.cat/agenda/donacio-de-sang-i-plasma-38"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-07",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-07",
+    "time": "11:00",
+    "title": "Tallers infantils al Domo del Parc de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/tallers-infantils-al-domo-del-parc-de-nadal-0"
    },
    {
     "category": "Infància",
@@ -228,8 +248,8 @@
     "source": "ajuntament",
     "start": "2026-12-08",
     "time": "17:00",
-    "title": "Espectacle familiar al Domo del Parc de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-al-domo-del-parc-de-nadal"
+    "title": "Espectacle familiar 'Neu de Nadal'",
+    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-neu-de-nadal"
    },
    {
     "category": "",
@@ -270,6 +290,16 @@
     "time": "20:30",
     "title": "Cinema: Un mundo frágil y maravilloso",
     "url": "https://www.cerdanyola.cat/agenda/cinema-un-mundo-fragil-y-maravilloso"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-11",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-11",
+    "time": "17:30",
+    "title": "Xocolatada solidària 'Una Nit d'Il·lusió per a Tothom'",
+    "url": "https://www.cerdanyola.cat/agenda/xocolatada-solidaria-una-nit-dillusio-tothom-0"
    },
    {
     "category": "Infància",
@@ -440,6 +470,16 @@
     "time": "09:30",
     "title": "Donació de sang i plasma",
     "url": "https://www.cerdanyola.cat/agenda/donacio-de-sang-i-plasma-39"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-18",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-18",
+    "time": "10:00",
+    "title": "Una Nit d'Il·lusió per Tothom als mercats municipals",
+    "url": "https://www.cerdanyola.cat/agenda/una-nit-dillusio-tothom-als-mercats-municipals-7"
    },
    {
     "category": "Teatre i dansa",
@@ -790,5 +830,5 @@
    }
   ]
  },
- "fetched": "2026-12-04T09:44:56+01:00"
+ "fetched": "2026-12-04T20:43:57+01:00"
 }
