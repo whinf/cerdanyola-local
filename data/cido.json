@@ -1,182 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-03",
-   "group": "A2",
-   "kind": "Funcionari interí",
-   "km": 2.8,
-   "org": "Ajuntament de Badia del Vallès",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Tècnic mitjà del Servei de Promoció Econòmica i Ocupació",
-   "url": "https://cido.diba.cat/oposicions/22544995"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 7.8,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Infermer especialista en Geriatria",
-   "url": "https://cido.diba.cat/oposicions/22523789"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador distingit R4 per a l'àrea de coneixement: Geografia Humana (AID00005)",
-   "url": "https://cido.diba.cat/oposicions/22452101"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador ordinari amb destinació a l'Institut de Ciència Ambiental i Tecnologia Ambientals",
-   "url": "https://cido.diba.cat/oposicions/22573991"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador ordinari amb destinació al Departament de Biologia Cel·lular, Fisiologia e Immunologia",
-   "url": "https://cido.diba.cat/oposicions/22573995"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor agregat per a l'àrea de coneixement: Fonaments de l'Anàlisi Econòmica (AAG00772)",
-   "url": "https://cido.diba.cat/oposicions/22452003"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor lector per a l'àrea de coneixement: Comunicació Audiovisual i Publicitat (ALE00830)",
-   "url": "https://cido.diba.cat/oposicions/22451539"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor lector per a l'àrea de coneixement: Dret Civil (ALE00820)",
-   "url": "https://cido.diba.cat/oposicions/22451766"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor lector per a l'àrea de coneixement: Dret Internacional Privat (ALE00822)",
-   "url": "https://cido.diba.cat/oposicions/22451534"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor lector per a l'àrea de coneixement: Economia Aplicada (ALE00883)",
-   "url": "https://cido.diba.cat/oposicions/22451771"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor lector per a l'àrea de coneixement: Economia financera i comptabilitat (ALE00728)",
-   "url": "https://cido.diba.cat/oposicions/22451586"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor lector per a l'àrea de coneixement: Estudis d'Àsia Oriental (ALE00854)",
-   "url": "https://cido.diba.cat/oposicions/22451491"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor lector per a l'àrea de coneixement: Física Atòmica, Molecular i Nuclear (ALE00870)",
-   "url": "https://cido.diba.cat/oposicions/22451761"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor lector per a l'àrea de coneixement: Física de la Matèria Condensada (ALE00884)",
-   "url": "https://cido.diba.cat/oposicions/22451756"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor lector per a l'àrea de coneixement: Zoologia (ALE00813)",
-   "url": "https://cido.diba.cat/oposicions/22451739"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor lector per a l'àrea de coneixement: Òptica (ALE00888)",
-   "url": "https://cido.diba.cat/oposicions/22451751"
-  },
-  {
    "end": "2026-12-04",
    "group": "Agrupacions professionals",
    "kind": "Funcionari",
@@ -496,6 +320,72 @@
    "url": "https://cido.diba.cat/oposicions/22572565"
   },
   {
+   "end": "2026-12-11",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador distingit a l'Institut de Biotecnologia i de Biomedicina",
+   "url": "https://cido.diba.cat/oposicions/22605790"
+  },
+  {
+   "end": "2026-12-11",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador ordinari amb destinació al Departament de Geografia",
+   "url": "https://cido.diba.cat/oposicions/22609619"
+  },
+  {
+   "end": "2026-12-11",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Ciència i Tecnologia Ambientals",
+   "url": "https://cido.diba.cat/oposicions/22609760"
+  },
+  {
+   "end": "2026-12-11",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Física",
+   "url": "https://cido.diba.cat/oposicions/22609783"
+  },
+  {
+   "end": "2026-12-11",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Prehistòria",
+   "url": "https://cido.diba.cat/oposicions/22609817"
+  },
+  {
+   "end": "2026-12-12",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic de suport del projecte ciència ciutadana",
+   "url": "https://cido.diba.cat/oposicions/22609602"
+  },
+  {
    "end": "2026-12-12",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -549,6 +439,17 @@
    "pool": false,
    "title": "1 plaça de Postdoctoral Research position in Observational Cosmology",
    "url": "https://cido.diba.cat/oposicions/22303922"
+  },
+  {
+   "end": "2026-12-14",
+   "group": "C1",
+   "kind": "Funcionari",
+   "km": 7.9,
+   "org": "Ajuntament de Palau-solità i Plegamans",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Agent de la Policia Local",
+   "url": "https://cido.diba.cat/oposicions/22609967"
   },
   {
    "end": "2026-12-14",
@@ -626,6 +527,17 @@
    "pool": false,
    "title": "1 plaça de Responsable tècnic de zona de la Vicegerència d'Infraestructures i Serveis (L00083)",
    "url": "https://cido.diba.cat/oposicions/22548503"
+  },
+  {
+   "end": "2026-12-15",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Ciència i Tecnologia Ambientals",
+   "url": "https://cido.diba.cat/oposicions/22609806"
   },
   {
    "end": "2026-12-15",
@@ -725,6 +637,17 @@
    "pool": false,
    "title": "1 plaça de Personal mèdic Unitat Hospitalització a Domicili",
    "url": "https://cido.diba.cat/oposicions/22337467"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Postdoctoral Researcher - Ab Initio Quantum Transport in Disordered and Altermagnetic Materials",
+   "url": "https://cido.diba.cat/oposicions/22609709"
   },
   {
    "end": "2026-12-18",
@@ -1398,5 +1321,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-03T14:31:19+01:00"
+ "fetched": "2026-12-04T09:44:56+01:00"
 }

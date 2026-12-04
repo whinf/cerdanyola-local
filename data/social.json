@@ -39,7 +39,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2312
+    "views": 2324
    },
    {
     "channel": "propera-parada",
@@ -71,7 +71,7 @@
     "published": "2026-11-07",
     "short": false,
     "title": "XVIII Cerimònia de lliurament de títols de doctor/a i de premis extraordinaris de doctorat",
-    "views": 841
+    "views": 845
    },
    {
     "channel": "alba",
@@ -79,7 +79,7 @@
     "published": "2026-06-25",
     "short": true,
     "title": "Installation of the Insertion Device for the new ALBA beamline: 3Sbar",
-    "views": 791
+    "views": 794
    },
    {
     "channel": "alba",
@@ -87,7 +87,7 @@
     "published": "2025-11-28",
     "short": true,
     "title": "Unboxing the brand new 3Sbar detector!",
-    "views": 668
+    "views": 670
    },
    {
     "channel": "propera-parada",
@@ -95,7 +95,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 545
+    "views": 546
    },
    {
     "channel": "propera-parada",
@@ -111,7 +111,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 379
+    "views": 386
    },
    {
     "channel": "uab",
@@ -119,7 +119,7 @@
     "published": "2026-11-03",
     "short": false,
     "title": "2a Jornada de Ciència Oberta",
-    "views": 367
+    "views": 368
    },
    {
     "channel": "alba",
@@ -138,20 +138,20 @@
     "views": 233
    },
    {
-    "channel": "ajuntament",
-    "id": "HU2fKwO9934",
-    "published": "2026-11-26",
-    "short": false,
-    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 26- Novembre- 2026",
-    "views": 190
-   },
-   {
     "channel": "uab",
     "id": "AmNjsILyKOc",
     "published": "2026-11-09",
     "short": false,
     "title": "Tots els camins portaven a Roma? La xarxa que va transformar un imperi - Veus UAB",
-    "views": 189
+    "views": 192
+   },
+   {
+    "channel": "ajuntament",
+    "id": "HU2fKwO9934",
+    "published": "2026-11-26",
+    "short": false,
+    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 26- Novembre- 2026",
+    "views": 191
    },
    {
     "channel": "uab",
@@ -175,7 +175,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
-    "views": 153
+    "views": 156
    },
    {
     "channel": "uab",
@@ -194,6 +194,22 @@
     "views": 145
    },
    {
+    "channel": "uab",
+    "id": "speX2MSE-04",
+    "published": "2026-11-09",
+    "short": false,
+    "title": "Més enllà del primer esbós. Art, economia i el viatge d’una recerca - Veus UAB",
+    "views": 138
+   },
+   {
+    "channel": "uab",
+    "id": "5GWHT7uI0dY",
+    "published": "2026-11-19",
+    "short": false,
+    "title": "La videomemoria de la UAB 2025/2026",
+    "views": 137
+   },
+   {
     "channel": "alba",
     "id": "QXM20Kgepjg",
     "published": "2025-12-04",
@@ -202,28 +218,12 @@
     "views": 136
    },
    {
-    "channel": "uab",
-    "id": "speX2MSE-04",
-    "published": "2026-11-09",
-    "short": false,
-    "title": "Més enllà del primer esbós. Art, economia i el viatge d’una recerca - Veus UAB",
-    "views": 135
-   },
-   {
-    "channel": "uab",
-    "id": "5GWHT7uI0dY",
-    "published": "2026-11-19",
-    "short": false,
-    "title": "La videomemoria de la UAB 2025/2026",
-    "views": 130
-   },
-   {
     "channel": "alba",
     "id": "2CSWFN9W6iY",
     "published": "2026-04-17",
     "short": true,
     "title": "Convocatòria de pràctiques per estudiants de Grau i Màster 2026",
-    "views": 128
+    "views": 130
    },
    {
     "channel": "uab",
@@ -331,19 +331,19 @@
    },
    {
     "channel": "ajuntament",
+    "id": "5zbmAusWJvw",
+    "published": "2026-11-04",
+    "short": false,
+    "title": "TVC21 - 2 programas PLENO MUNICIPAL MUY BUENO, MONTFLORIT...",
+    "views": 29
+   },
+   {
+    "channel": "ajuntament",
     "id": "XfQO7imjwlw",
     "published": "2026-11-24",
     "short": false,
     "title": "TVC34 - ESPORTS SALILLAS FRAGMENTS TEATRE",
     "views": 28
-   },
-   {
-    "channel": "ajuntament",
-    "id": "5zbmAusWJvw",
-    "published": "2026-11-04",
-    "short": false,
-    "title": "TVC21 - 2 programas PLENO MUNICIPAL MUY BUENO, MONTFLORIT...",
-    "views": 27
    },
    {
     "channel": "ajuntament",
@@ -419,5 +419,5 @@
    }
   ]
  },
- "fetched": "2026-12-03T14:31:19+01:00"
+ "fetched": "2026-12-04T09:44:56+01:00"
 }

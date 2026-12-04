@@ -43,6 +43,16 @@
    },
    {
     "category": "",
+    "end": "2026-12-17",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-11-14",
+    "time": "10:00",
+    "title": "Empíric Festival de Literatura i Ciència",
+    "url": "https://www.cerdanyola.cat/agenda/empiric-festival-de-literatura-i-ciencia-1"
+   },
+   {
+    "category": "",
     "end": "2027-01-05",
     "place": "",
     "source": "ajuntament",
@@ -90,66 +100,6 @@
     "time": "11:49",
     "title": "Campanya Nit d'Il·lusió per a Tothom",
     "url": "https://www.cerdanyola.cat/agenda/campanya-nit-dillusio-tothom"
-   },
-   {
-    "category": "",
-    "end": "2026-12-03",
-    "place": "Aula Magna de la Facultat de Dret",
-    "source": "uab",
-    "start": "2026-12-03",
-    "time": "09:45",
-    "title": "La democràcia en acció: com podem enfortir la democràcia i la participació ciutadana?",
-    "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/la-democracia-en-accio-com-podem-enfortir-la-democracia-i-la-participacio-ciutadana-1345828727816.html?detid=1346004174469"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-03",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-03",
-    "time": "11:30",
-    "title": "Dia Internacional de les persones amb disCapacitat/Diversitat Funcional",
-    "url": "https://www.cerdanyola.cat/agenda/dia-internacional-de-les-persones-amb-discapacitatdiversitat-funcional-4"
-   },
-   {
-    "category": "Cursos i tallers",
-    "end": "2026-12-03",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-03",
-    "time": "18:00",
-    "title": "Taller de cuina nadalenca i vegana",
-    "url": "https://www.cerdanyola.cat/agenda/taller-de-cuina-nadalenca-i-vegana"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-03",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-03",
-    "time": "19:00",
-    "title": "Empíric Festival. Presentació llibre 'La cultura científica de la Transición. Museos, ciencia y política en la Barcelona preolímpica'",
-    "url": "https://www.cerdanyola.cat/agenda/empiric-festival-presentacio-llibre-la-cultura-cientifica-de-la-transicion-museos-ciencia-y"
-   },
-   {
-    "category": "",
-    "end": "2026-12-03",
-    "place": "Ateneu de Cerdanyola",
-    "source": "afocer",
-    "start": "2026-12-03",
-    "time": "19:00",
-    "title": "Pràctica de generació d’imatges amb IA",
-    "url": "https://afocer.cat/event/practica-de-generacio-dimatges-amb-ia/"
-   },
-   {
-    "category": "Cinema",
-    "end": "2026-12-03",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-03",
-    "time": "20:30",
-    "title": "Cinema: 15 pruebas de amor",
-    "url": "https://www.cerdanyola.cat/agenda/cinema-15-pruebas-de-amor"
    },
    {
     "category": "",
@@ -208,8 +158,8 @@
     "source": "ajuntament",
     "start": "2026-12-05",
     "time": "11:00",
-    "title": "Tallers infantils al Domo de Nadal - Parc del Turonet",
-    "url": "https://www.cerdanyola.cat/agenda/tallers-infantils-al-domo-de-nadal-parc-del-turonet-0"
+    "title": "Tallers infantils al Domo del Parc de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/tallers-infantils-al-domo-del-parc-de-nadal"
    },
    {
     "category": "Exposicions",
@@ -248,8 +198,8 @@
     "source": "ajuntament",
     "start": "2026-12-07",
     "time": "17:00",
-    "title": "Tallers decoració de magdalenes al Domo de Nadal - Parc del Turonet",
-    "url": "https://www.cerdanyola.cat/agenda/tallers-decoracio-de-magdalenes-al-domo-de-nadal-parc-del-turonet"
+    "title": "Taller decoració de magdalenes",
+    "url": "https://www.cerdanyola.cat/agenda/taller-decoracio-de-magdalenes"
    },
    {
     "category": "Infància",
@@ -258,8 +208,8 @@
     "source": "ajuntament",
     "start": "2026-12-08",
     "time": "10:00",
-    "title": "Contacontes al Domo de Nadal - Parc del Turonet",
-    "url": "https://www.cerdanyola.cat/agenda/contacontes-al-domo-de-nadal-parc-del-turonet"
+    "title": "Contacontes al Domo del Parc de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/contacontes-al-domo-del-parc-de-nadal"
    },
    {
     "category": "Infància",
@@ -278,8 +228,8 @@
     "source": "ajuntament",
     "start": "2026-12-08",
     "time": "17:00",
-    "title": "Espectacle familiar al Domo de Nadal - Parc del Turonet",
-    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-al-domo-de-nadal-parc-del-turonet"
+    "title": "Espectacle familiar al Domo del Parc de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-al-domo-del-parc-de-nadal"
    },
    {
     "category": "",
@@ -312,6 +262,16 @@
     "url": "https://www.cerdanyola.cat/agenda/tertulia-filosofica-31"
    },
    {
+    "category": "Cinema",
+    "end": "2026-12-10",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-10",
+    "time": "20:30",
+    "title": "Cinema: Un mundo frágil y maravilloso",
+    "url": "https://www.cerdanyola.cat/agenda/cinema-un-mundo-fragil-y-maravilloso"
+   },
+   {
     "category": "Infància",
     "end": "2026-12-11",
     "place": "",
@@ -342,6 +302,16 @@
     "url": "https://www.cerdanyola.cat/agenda/petit-empiric-espectacle-familiar-missio-setciencies"
    },
    {
+    "category": "Teatre i dansa",
+    "end": "2026-12-12",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-12",
+    "time": "19:00",
+    "title": "Espectacle de dansa i música 'Nit de Llum'",
+    "url": "https://www.cerdanyola.cat/agenda/espectacle-de-dansa-i-musica-nit-de-llum"
+   },
+   {
     "category": "Altres activitats",
     "end": "2026-12-13",
     "place": "",
@@ -350,6 +320,26 @@
     "time": "10:30",
     "title": "Tardor Solidària: Jornada 'Relats compartits'",
     "url": "https://www.cerdanyola.cat/agenda/tardor-solidaria-jornada-relats-compartits-1"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2026-12-13",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-13",
+    "time": "11:30",
+    "title": "Empíric Festival. Conversa 'Quan l'amor el decideix la IA'",
+    "url": "https://www.cerdanyola.cat/agenda/empiric-festival-conversa-quan-lamor-el-decideix-la-ia"
+   },
+   {
+    "category": "Activitats del Servei de Patrimoni",
+    "end": "2026-12-13",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-13",
+    "time": "12:00",
+    "title": "Cerdanyola, terra d'ibers",
+    "url": "https://www.cerdanyola.cat/agenda/cerdanyola-terra-dibers-26"
    },
    {
     "category": "Infància",
@@ -420,6 +410,16 @@
     "time": "19:00",
     "title": "X Concert de Nadal de les Facultats i l'Escola de la UAB",
     "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/x-concert-de-nadal-de-les-facultats-i-l-escola-de-la-uab-1345828727816.html?detid=1346006984108"
+   },
+   {
+    "category": "Cinema",
+    "end": "2026-12-17",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-17",
+    "time": "20:30",
+    "title": "Cinema: Lapönia",
+    "url": "https://www.cerdanyola.cat/agenda/cinema-laponia"
    },
    {
     "category": "Altres activitats",
@@ -790,5 +790,5 @@
    }
   ]
  },
- "fetched": "2026-12-03T14:31:19+01:00"
+ "fetched": "2026-12-04T09:44:56+01:00"
 }

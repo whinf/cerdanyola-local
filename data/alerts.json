@@ -2,15 +2,6 @@
  "data": [
   {
    "lines": [
-    "R4"
-   ],
-   "text": {
-    "ca": "Circulació restablerta per ambdues vies després d'un atropellament a l'estació de Terrassa Est. Els trens circulen amb demores mitjanes que poden superar els 30 minuts. S'està gestionant un servei de reforç per carretera entre Terrassa i Manresa.",
-    "es": "Circulación restablecida por ambas vías tras un arrollamiento en la estación de Terrassa Est. Los trenes circulan con demoras medias que pueden superar los 30 minutos. Se esta gestionando un servicio de refuerzo por carretera entre Terrassa y Manresa."
-   }
-  },
-  {
-   "lines": [
     "R7"
    ],
    "text": {
@@ -19,5 +10,5 @@
    }
   }
  ],
- "fetched": "2026-12-03T14:31:19+01:00"
+ "fetched": "2026-12-04T09:44:56+01:00"
 }
