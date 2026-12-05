@@ -39,7 +39,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2324
+    "views": 2334
    },
    {
     "channel": "propera-parada",
@@ -95,7 +95,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 549
+    "views": 550
    },
    {
     "channel": "propera-parada",
@@ -111,7 +111,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 391
+    "views": 392
    },
    {
     "channel": "uab",
@@ -167,7 +167,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "La vida secreta d’una bossa de sang - Veus UAB",
-    "views": 167
+    "views": 168
    },
    {
     "channel": "uab",
@@ -176,6 +176,14 @@
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
     "views": 160
+   },
+   {
+    "channel": "uab",
+    "id": "5GWHT7uI0dY",
+    "published": "2026-11-19",
+    "short": false,
+    "title": "La videomemoria de la UAB 2025/2026",
+    "views": 148
    },
    {
     "channel": "uab",
@@ -192,14 +200,6 @@
     "short": false,
     "title": "Treballar amb les màquines: té alguna conseqüència l’ús de la IA en el nostre cervell? - Veus UAB",
     "views": 147
-   },
-   {
-    "channel": "uab",
-    "id": "5GWHT7uI0dY",
-    "published": "2026-11-19",
-    "short": false,
-    "title": "La videomemoria de la UAB 2025/2026",
-    "views": 146
    },
    {
     "channel": "uab",
@@ -419,5 +419,5 @@
    }
   ]
  },
- "fetched": "2026-12-05T15:25:12+01:00"
+ "fetched": "2026-12-05T23:19:54+01:00"
 }
