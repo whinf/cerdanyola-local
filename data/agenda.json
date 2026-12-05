@@ -3,16 +3,6 @@
   "events": [
    {
     "category": "",
-    "end": "2026-12-30",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-09-30",
-    "time": "18:30",
-    "title": "Tardor Solidària 2026",
-    "url": "https://www.cerdanyola.cat/agenda/tardor-solidaria-2026"
-   },
-   {
-    "category": "",
     "end": "2027-06-30",
     "place": "",
     "source": "ajuntament",
@@ -93,36 +83,6 @@
    },
    {
     "category": "",
-    "end": "2026-12-04",
-    "place": "Sala d’Actes de la Facultat de Ciències Polítiques i de Sociologia",
-    "source": "uab",
-    "start": "2026-12-04",
-    "time": "09:45",
-    "title": "La democràcia en acció: com podem enfortir la democràcia i la participació ciutadana?",
-    "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/la-democracia-en-accio-com-podem-enfortir-la-democracia-i-la-participacio-ciutadana-1345828727816.html?detid=1346004183755"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-04",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-04",
-    "time": "10:00",
-    "title": "Una Nit d'Il·lusió per Tothom als mercats municipals",
-    "url": "https://www.cerdanyola.cat/agenda/una-nit-dillusio-tothom-als-mercats-municipals-6"
-   },
-   {
-    "category": "Activitats del Servei de Patrimoni",
-    "end": "2026-12-04",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-04",
-    "time": "10:30",
-    "title": "Inscripcions al XXII Camí de Justícia",
-    "url": "https://www.cerdanyola.cat/agenda/inscripcions-al-xxii-cami-de-justicia"
-   },
-   {
-    "category": "",
     "end": "2026-12-06",
     "place": "",
     "source": "ajuntament",
@@ -132,38 +92,8 @@
     "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-3"
    },
    {
-    "category": "Altres activitats",
-    "end": "2026-12-04",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-04",
-    "time": "17:00",
-    "title": "Inauguració del pessebre de l'Ajuntament",
-    "url": "https://www.cerdanyola.cat/agenda/inauguracio-del-pessebre-de-lajuntament-0"
-   },
-   {
-    "category": "Teatre i dansa",
-    "end": "2026-12-04",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-04",
-    "time": "17:30",
-    "title": "L'arbre de les Il·lusions al Domo del Parc de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/larbre-de-les-illusions-al-domo-del-parc-de-nadal"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-04",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-04",
-    "time": "18:00",
-    "title": "Tallers Aula de Cuina del Mercat de Les Fontetes",
-    "url": "https://www.cerdanyola.cat/agenda/tallers-aula-de-cuina-del-mercat-de-les-fontetes-3"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-05",
+    "category": "",
+    "end": "2026-12-06",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-05",
@@ -830,5 +760,5 @@
    }
   ]
  },
- "fetched": "2026-12-04T20:43:57+01:00"
+ "fetched": "2026-12-05T15:25:12+01:00"
 }

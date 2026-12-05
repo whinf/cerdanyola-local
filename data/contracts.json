@@ -1,6 +1,71 @@
 {
  "data": [
   {
+   "amount": 15000.0,
+   "date": "2026-12-04",
+   "deadline": "2026-11-16T11:00",
+   "id": "208087/2026-22 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Expedient en avaluació",
+   "title": "Servei de gestió de residus perillosos i no perillosos generats a l'institut català de nanociència i nanotecnologia (icn2)",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/0a2e616b-7bdc-460c-8efc-ee7c9482224c/300962296",
+   "winners": []
+  },
+  {
+   "amount": 40962.8,
+   "date": "2026-12-04",
+   "deadline": "2026-09-22T14:00",
+   "id": "16138154/153/2026/0025",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament de material d’oficina",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/4a888a51-0a36-4086-9d17-66c7a8d36b27/300961385",
+   "winners": []
+  },
+  {
+   "amount": 174782.41,
+   "date": "2026-12-04",
+   "deadline": "2027-01-15T14:00",
+   "id": "11778989/5/2026",
+   "lots": 0,
+   "organ": "Vila Universitària, SL",
+   "phase": "Anunci de licitació",
+   "title": "Contracte d'obres de reforma del sistema de producció de la climatització al restaurant de la Plaça Cívica del Campus de la UAB",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/12fb4a7c-0032-421d-b919-915463c7c755/300959821",
+   "winners": []
+  },
+  {
+   "amount": 145894.36,
+   "date": "2026-12-04",
+   "deadline": "2027-01-22T14:00",
+   "id": "11712677/1/2026",
+   "lots": 0,
+   "organ": "Fundació Hospital Clínic Veterinari MP",
+   "phase": "Anunci de licitació",
+   "title": "Contracte de serveis de manteniment multitècnic de l'Hospital Clínic Veterinari",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2bdf18a0-615f-4578-bd9d-be9c320c1d60/300958601",
+   "winners": []
+  },
+  {
+   "amount": 170000.0,
+   "date": "2026-12-04",
+   "deadline": "2025-11-17T13:00",
+   "id": "11061850/CONTR-75/2025",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Expedient en avaluació",
+   "title": "Acord Marc per a la contractació de serveis de transport col·lectiu en autocar per a viatges i sortides de la UAB",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f11103c9-d786-4d0e-8232-0fa897bd3191/300961749",
+   "winners": []
+  },
+  {
    "amount": 75000.0,
    "date": "2026-12-03",
    "deadline": "2026-11-20T23:59",
@@ -52,19 +117,6 @@
    "title": "Reforma habitatges carrer sant Daniel i Escoles",
    "type": "Obres",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/e36087d1-b634-46f7-856b-fe2be24dba32/300957406",
-   "winners": []
-  },
-  {
-   "amount": 145894.36,
-   "date": "2026-12-02",
-   "deadline": "",
-   "id": "11712677/1/2026",
-   "lots": 0,
-   "organ": "Fundació Hospital Clínic Veterinari MP",
-   "phase": "Anunci previ",
-   "title": "Contracte de serveis de manteniment multitècnic de l'Hospital Clínic Veterinari",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2bdf18a0-615f-4578-bd9d-be9c320c1d60/300955690",
    "winners": []
   },
   {
@@ -1199,19 +1251,6 @@
    ]
   },
   {
-   "amount": 15000.0,
-   "date": "2026-10-30",
-   "deadline": "2026-11-16T11:00",
-   "id": "208087/2026-22 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Anunci de licitació",
-   "title": "Servei de gestió de residus perillosos i no perillosos generats a l'institut català de nanociència i nanotecnologia (icn2)",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/0a2e616b-7bdc-460c-8efc-ee7c9482224c/300925072",
-   "winners": []
-  },
-  {
    "amount": 453264.98,
    "date": "2026-10-30",
    "deadline": "2025-10-09T14:00",
@@ -1809,19 +1848,6 @@
    "winners": [
     "ONE MILLION BOT, SL"
    ]
-  },
-  {
-   "amount": 40962.8,
-   "date": "2026-10-05",
-   "deadline": "2026-09-22T14:00",
-   "id": "16138154/153/2026/0025",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Subministrament de material d’oficina",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/4a888a51-0a36-4086-9d17-66c7a8d36b27/300899553",
-   "winners": []
   },
   {
    "amount": 407150.98,
@@ -5622,21 +5648,6 @@
    ]
   },
   {
-   "amount": 1341.24,
-   "date": "2025-10-30",
-   "deadline": "2025-09-08T12:00",
-   "id": "208087/2025-22 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Adjudicació",
-   "title": "Renovació de manteniment i llicenciament de core cisco per a l'institut català de nanociència i nanotecnologia (icn2)",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/27b263ac-3b05-424d-abe0-462d566adf74/300603863",
-   "winners": [
-    "SISTEMAS AVANZADOS DE TECNOLOGÍA, S.A."
-   ]
-  },
-  {
    "amount": 3000000.0,
    "date": "2025-09-02",
    "deadline": "2029-10-01T17:00",
@@ -5663,5 +5674,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-04T20:43:57+01:00"
+ "fetched": "2026-12-05T15:25:12+01:00"
 }

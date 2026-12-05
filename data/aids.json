@@ -1329,24 +1329,6 @@
      "business"
     ]
    },
-   "931749": {
-    "budget": 100000,
-    "checked": "2026-12-04",
-    "end": "2026-12-04",
-    "id": "931749",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-09-25",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-09-28",
-    "term": "",
-    "title": "Resolución de 24 de septiembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en Feria_Asociación EXPO RIVA SCHUH & GARDA BAGS I Riva Del Garda del 16 al 19 enero del 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "933756": {
     "budget": 1590813.9,
     "checked": "2026-12-04",
@@ -1635,24 +1617,6 @@
      "business"
     ]
    },
-   "938474": {
-    "budget": 16500,
-    "checked": "2026-12-04",
-    "end": "2026-12-04",
-    "id": "938474",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-10-28",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-10-28",
-    "term": "",
-    "title": "Resolución de 27 de octubre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la Feria_Asociación MILANO FASHION & JEWELS Milán 20 febrerode 2027 al 22 febrero 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "938482": {
     "budget": 60000,
     "checked": "2026-12-04",
@@ -1761,24 +1725,6 @@
      "business"
     ]
    },
-   "938809": {
-    "budget": 450000,
-    "checked": "2026-12-04",
-    "end": "",
-    "id": "938809",
-    "level": "AUTONOMICA",
-    "organ": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
-    "purpose": "Educación",
-    "received": "2026-10-29",
-    "region": "CATALUÑA",
-    "start": "2026-11-04",
-    "term": "1 Mesos",
-    "title": "Ayudas para estudiantes matriculados en una universidad catalana que tengan concedida una beca general para estudios postobligatorios o una beca Equidad para promover la formación y la acreditación de terceres lenguas (Parla 3) del curso 2026-2027",
-    "title_ca": "Ajuts per als estudiants matriculats en una universitat catalana que tinguin concedida una beca de caràcter general per a estudis postobligatoris o una beca Equitat per promoure la formació i l'acreditació de terceres llengües (Parla 3) del curs 2026-2027",
-    "who": [
-     "people"
-    ]
-   },
    "939196": {
     "budget": 1557500,
     "checked": "2026-12-04",
@@ -1831,42 +1777,6 @@
     "title_ca": "Reemborsament prestació d'orfanesa 2026",
     "who": [
      "people"
-    ]
-   },
-   "939831": {
-    "budget": 190000,
-    "checked": "2026-12-04",
-    "end": "",
-    "id": "939831",
-    "level": "LOCAL",
-    "organ": "ÀREA METROPOLITANA DE BARCELONA",
-    "purpose": "Cooperación internacional para el desarrollo y cultural",
-    "received": "2026-11-04",
-    "region": "AREA METROPOLITANA DE BARCELONA",
-    "start": "",
-    "term": "",
-    "title": "Subvención a favor de la Asociación MedCités para el proyecto InterMED (Exp. 2026/900549)",
-    "title_ca": "Subvenció a favor de l’Associació MedCités per al projecte InterMED (Exp. 2026/900549)",
-    "who": [
-     "entities"
-    ]
-   },
-   "939850": {
-    "budget": 20000,
-    "checked": "2026-12-04",
-    "end": "",
-    "id": "939850",
-    "level": "LOCAL",
-    "organ": "ÀREA METROPOLITANA DE BARCELONA",
-    "purpose": "Investigación, desarrollo e innovación",
-    "received": "2026-11-04",
-    "region": "AREA METROPOLITANA DE BARCELONA",
-    "start": "",
-    "term": "",
-    "title": "Subvención a favor del Ayuntamiento de Viladecans para la realización de las actuaciones incluidas en el marco de la iniciativa IND+I (Exp. 2026/902119)",
-    "title_ca": "Subvenció a favor de l'Ajuntament de Viladecans per la realització de les actuacions incloses en el marc de la iniciativa IND+I (Exp. 2026/902119)",
-    "who": [
-     "entities"
     ]
    },
    "940056": {
@@ -2739,24 +2649,6 @@
      "business"
     ]
    },
-   "944616": {
-    "budget": 5500,
-    "checked": "2026-12-03",
-    "end": "2026-12-04",
-    "id": "944616",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-11-25",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-11-25",
-    "term": "",
-    "title": "Resolución de 24 de noviembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la Feria_Asociación Innatex 2027 Hofheim Am Taunus del 16 al 18 de enero de 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "944624": {
     "budget": 45000,
     "checked": "2026-12-03",
@@ -3086,7 +2978,7 @@
    },
    "945161": {
     "budget": 140000,
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "end": "2027-01-20",
     "id": "945161",
     "level": "LOCAL",
@@ -3104,8 +2996,8 @@
    },
    "945164": {
     "budget": 4000000,
-    "checked": "2026-11-28",
-    "end": "2027-03-18",
+    "checked": "2026-12-05",
+    "end": "",
     "id": "945164",
     "level": "ESTADO",
     "organ": "INSTITUTO DE LA CINEMATOGRAFÍA Y DE LAS ARTES AUDIOVISUALES",
@@ -3113,7 +3005,7 @@
     "received": "2026-11-27",
     "region": "MINISTERIO DE CULTURA",
     "start": "2027-02-01",
-    "term": "18/03/2027",
+    "term": "Quince días hábiles a partir del día 1 de febrero de 2027",
     "title": "Resolución de 26 de noviembre de 2026 del Instituto de la Cinematografía y de las Artes Audiovisuales por la que se convocan ayudas a la distribución de películas de largometraje y conjuntos de cortometrajes comunitarios e iberoamericanos para el año 2027",
     "title_ca": "",
     "who": [
@@ -3122,7 +3014,7 @@
    },
    "945201": {
     "budget": 1000000,
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "end": "2027-01-18",
     "id": "945201",
     "level": "LOCAL",
@@ -3140,7 +3032,7 @@
    },
    "945229": {
     "budget": 300000,
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "end": "",
     "id": "945229",
     "level": "AUTONOMICA",
@@ -3158,7 +3050,7 @@
    },
    "945238": {
     "budget": 200000,
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "end": "2027-01-29",
     "id": "945238",
     "level": "LOCAL",
@@ -3176,7 +3068,7 @@
    },
    "945340": {
     "budget": 2194800,
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "end": "",
     "id": "945340",
     "level": "ESTADO",
@@ -3195,7 +3087,7 @@
    },
    "945376": {
     "budget": 2300000,
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "end": "2027-01-18",
     "id": "945376",
     "level": "AUTONOMICA",
@@ -3213,7 +3105,7 @@
    },
    "945390": {
     "budget": 1817944,
-    "checked": "2026-11-28",
+    "checked": "2026-12-05",
     "end": "",
     "id": "945390",
     "level": "AUTONOMICA",
@@ -3221,7 +3113,7 @@
     "purpose": "Fomento del Empleo",
     "received": "2026-11-27",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-02",
     "term": "05 Dies Hàbils",
     "title": "Subvenciones para la financiación de planes de formación del ámbito de Cataluña dirigidos a la capacitación para el desarrollo de las funciones relacionadas con el diálogo social y la negociación colectiva",
     "title_ca": "Subvencions per al finanament de plans de formació de l'àmbit de Catalunya adreats a la capacitació per al desenvolupament de les funcions relacionades amb el diàleg social i la negociació collectiva",
@@ -3488,24 +3380,6 @@
    }
   },
   "closed": [
-   "872893",
-   "872897",
-   "872952",
-   "872953",
-   "872977",
-   "872978",
-   "873059",
-   "873085",
-   "873088",
-   "873102",
-   "873135",
-   "873137",
-   "873139",
-   "873142",
-   "873144",
-   "873145",
-   "873150",
-   "873151",
    "873371",
    "873408",
    "873413",
@@ -5090,6 +4964,7 @@
    "931703",
    "931705",
    "931709",
+   "931749",
    "931754",
    "931761",
    "931763",
@@ -5242,6 +5117,7 @@
    "938459",
    "938461",
    "938468",
+   "938474",
    "938479",
    "938488",
    "938491",
@@ -5258,6 +5134,7 @@
    "938650",
    "938654",
    "938665",
+   "938809",
    "938982",
    "939101",
    "939190",
@@ -5284,6 +5161,8 @@
    "939693",
    "939696",
    "939699",
+   "939831",
+   "939850",
    "940024",
    "940027",
    "940057",
@@ -5407,6 +5286,7 @@
    "944492",
    "944506",
    "944578",
+   "944616",
    "944632",
    "944640",
    "944702",
@@ -5490,5 +5370,5 @@
    "946980"
   ]
  },
- "fetched": "2026-12-04T20:43:57+01:00"
+ "fetched": "2026-12-05T15:25:12+01:00"
 }

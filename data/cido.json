@@ -1,50 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-04",
-   "group": "Agrupacions professionals",
-   "kind": "Funcionari",
-   "km": 6.7,
-   "org": "Ajuntament de Sabadell",
-   "places": 29,
-   "pool": true,
-   "title": "29 places de Subaltern",
-   "url": "https://cido.diba.cat/oposicions/15512614"
-  },
-  {
-   "end": "2026-12-04",
-   "group": "Agrupacions professionals",
-   "kind": "Funcionari",
-   "km": 6.7,
-   "org": "Ajuntament de Sabadell",
-   "places": 3,
-   "pool": true,
-   "title": "3 places d'Operari de grua",
-   "url": "https://cido.diba.cat/oposicions/20937341"
-  },
-  {
-   "end": "2026-12-04",
-   "group": "C1",
-   "kind": "Laboral",
-   "km": 10.2,
-   "org": "Consorci Sanitari de Terrassa",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic de codificació",
-   "url": "https://cido.diba.cat/oposicions/22450185"
-  },
-  {
-   "end": "2026-12-04",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic mitjà de suport a la recerca amb destinació al Departament de Medicina i Cirurgia Animals",
-   "url": "https://cido.diba.cat/oposicions/22577558"
-  },
-  {
    "end": "2026-12-05",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -1332,5 +1288,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-04T20:43:57+01:00"
+ "fetched": "2026-12-05T15:25:12+01:00"
 }
