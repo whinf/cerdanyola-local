@@ -3,6 +3,16 @@
   "events": [
    {
     "category": "",
+    "end": "2026-12-30",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-09-30",
+    "time": "18:30",
+    "title": "Tardor Solidària 2026",
+    "url": "https://www.cerdanyola.cat/agenda/tardor-solidaria-2026"
+   },
+   {
+    "category": "",
     "end": "2027-06-30",
     "place": "",
     "source": "ajuntament",
@@ -90,16 +100,6 @@
     "time": "17:00",
     "title": "El Laboratori de la Fada Alba",
     "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-3"
-   },
-   {
-    "category": "",
-    "end": "2026-12-06",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-05",
-    "time": "11:00",
-    "title": "Tallers infantils al Domo del Parc de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/tallers-infantils-al-domo-del-parc-de-nadal"
    },
    {
     "category": "Exposicions",
@@ -760,5 +760,5 @@
    }
   ]
  },
- "fetched": "2026-12-05T23:19:54+01:00"
+ "fetched": "2026-12-06T15:27:45+01:00"
 }

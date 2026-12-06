@@ -1,17 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-05",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.1,
-   "org": "Institut de Física d'Altes Energies (IFAE)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de PhD Student Opportunities in Observational Cosmology",
-   "url": "https://cido.diba.cat/oposicions/22444561"
-  },
-  {
    "end": "2026-12-06",
    "group": "A2",
    "kind": "Laboral",
@@ -1288,5 +1277,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-05T23:19:54+01:00"
+ "fetched": "2026-12-06T15:27:45+01:00"
 }
