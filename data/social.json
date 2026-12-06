@@ -39,7 +39,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2337
+    "views": 2340
    },
    {
     "channel": "propera-parada",
@@ -111,7 +111,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 394
+    "views": 396
    },
    {
     "channel": "uab",
@@ -119,7 +119,7 @@
     "published": "2026-11-03",
     "short": false,
     "title": "2a Jornada de Ciència Oberta",
-    "views": 370
+    "views": 371
    },
    {
     "channel": "alba",
@@ -271,7 +271,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Bacteris adormits sobre el metall. Per què algunes infeccions són tan difícils de curar? - Veus UAB",
-    "views": 57
+    "views": 58
    },
    {
     "channel": "alba",
@@ -331,19 +331,19 @@
    },
    {
     "channel": "ajuntament",
+    "id": "XfQO7imjwlw",
+    "published": "2026-11-24",
+    "short": false,
+    "title": "TVC34 - ESPORTS SALILLAS FRAGMENTS TEATRE",
+    "views": 30
+   },
+   {
+    "channel": "ajuntament",
     "id": "5zbmAusWJvw",
     "published": "2026-11-04",
     "short": false,
     "title": "TVC21 - 2 programas PLENO MUNICIPAL MUY BUENO, MONTFLORIT...",
     "views": 29
-   },
-   {
-    "channel": "ajuntament",
-    "id": "XfQO7imjwlw",
-    "published": "2026-11-24",
-    "short": false,
-    "title": "TVC34 - ESPORTS SALILLAS FRAGMENTS TEATRE",
-    "views": 28
    },
    {
     "channel": "ajuntament",
@@ -367,7 +367,7 @@
     "published": "2026-11-24",
     "short": false,
     "title": "TVC33 - ESPORTS SALILLAS OTRO LOCUTOR MITICO",
-    "views": 17
+    "views": 18
    },
    {
     "channel": "ajuntament",
@@ -419,5 +419,5 @@
    }
   ]
  },
- "fetched": "2026-12-06T15:27:45+01:00"
+ "fetched": "2026-12-06T23:23:34+01:00"
 }

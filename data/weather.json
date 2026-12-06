@@ -4,10 +4,10 @@
    {
     "date": "2026-12-06",
     "rain_mm": 0.0,
-    "symbol": "partlycloudy_day",
-    "tmax": 14,
+    "symbol": "clearsky_night",
+    "tmax": 6,
     "tmin": 6,
-    "wind_kmh": 20
+    "wind_kmh": 7
    },
    {
     "date": "2026-12-07",
@@ -15,7 +15,7 @@
     "symbol": "clearsky_day",
     "tmax": 15,
     "tmin": 2,
-    "wind_kmh": 9
+    "wind_kmh": 10
    },
    {
     "date": "2026-12-08",
@@ -51,12 +51,12 @@
    }
   ],
   "now": {
-   "symbol": "partlycloudy_day",
-   "temp": 14.4,
-   "time": "2026-12-06T15:00:00+01:00",
-   "wind_kmh": 15
+   "symbol": "clearsky_night",
+   "temp": 5.6,
+   "time": "2026-12-06T23:00:00+01:00",
+   "wind_kmh": 7
   },
-  "updated": "2026-12-06T13:16:28Z"
+  "updated": "2026-12-06T19:16:38Z"
  },
- "fetched": "2026-12-06T15:27:45+01:00"
+ "fetched": "2026-12-06T23:23:34+01:00"
 }

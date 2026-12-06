@@ -871,6 +871,166 @@
    "sub": "Borses joves d'habitatge"
   },
   {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Oficina de Fiscalia",
+   "phone": "935527657",
+   "sub": "Fiscalies"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Atenció al Ciutadà",
+   "phone": "935516720",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "IMLCFC de Cerdanyola del Vallès",
+   "phone": "607072111",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Jutjat de Guàrdia",
+   "phone": "935527653",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Oficina General del Registre Civil",
+   "phone": "935516730",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Secció Civil i d'Instrucció del Tribunal d'Instància de Cerdanyola del Vallès. Plaça núm. 1",
+   "phone": "935527675",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Secció Civil i d'Instrucció del Tribunal d'Instància de Cerdanyola del Vallès. Plaça núm. 2",
+   "phone": "935527681",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Secció Civil i d'Instrucció del Tribunal d'Instància de Cerdanyola del Vallès. Plaça núm. 3",
+   "phone": "935527687",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Secció Civil i d'Instrucció del Tribunal d'Instància de Cerdanyola del Vallès. Plaça núm. 4",
+   "phone": "935527693",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Secció Civil i d'Instrucció del Tribunal d'Instància de Cerdanyola del Vallès. Plaça núm. 5",
+   "phone": "935527699",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Secció Civil i d'Instrucció del Tribunal d'Instància de Cerdanyola del Vallès. Plaça núm. 6",
+   "phone": "935527605",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Secció Civil i d'Instrucció del Tribunal d'Instància de Cerdanyola del Vallès. Plaça núm. 7 (VIDO)",
+   "phone": "935527611",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Secció Civil i d'Instrucció del Tribunal d'Instància de Cerdanyola del Vallès. Plaça núm. 8",
+   "phone": "935545285",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Servei Comú General de Cerdanyola del Vallès",
+   "phone": "935527621",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Servei Comú d'Execució de Cerdanyola del Vallès",
+   "phone": "935527678",
+   "sub": "Jutjats i tribunals"
+  },
+  {
+   "address": "Passeig Horta 19",
+   "cat": "Justícia",
+   "cp": "08290",
+   "lat": "41.46316138",
+   "lon": "2.05345393",
+   "name": "Servei Comú de Tramitació de Cerdanyola del Vallès",
+   "phone": "935 527 686",
+   "sub": "Jutjats i tribunals"
+  },
+  {
    "address": "Passeig d'Horta, 19",
    "cat": "Justícia",
    "cp": "08290",
@@ -1404,8 +1564,8 @@
    "address": "Ctr.Flor de Maig, s/n km 2,8",
    "cat": "Serveis socials especialitzats",
    "cp": "08290",
-   "lat": "41.486029",
-   "lon": "2.131341",
+   "lat": "41.4674952",
+   "lon": "2.1227646",
    "name": "Centre Sant Medir",
    "phone": "932120429",
    "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
@@ -1434,8 +1594,8 @@
    "address": "Ctr.Flor de Maig, s/n (Km. 2,5)",
    "cat": "Serveis socials especialitzats",
    "cp": "08290",
-   "lat": "41.486029",
-   "lon": "2.131341",
+   "lat": "41.4674952",
+   "lon": "2.1227646",
    "name": "Institució Montserrat Montero",
    "phone": "935805227",
    "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
@@ -1444,8 +1604,8 @@
    "address": "Ctr.Flor de Maig, Km 2,6",
    "cat": "Serveis socials especialitzats",
    "cp": "08290",
-   "lat": "41.486029",
-   "lon": "2.131341",
+   "lat": "41.4674952",
+   "lon": "2.1227646",
    "name": "LLar-Residència Collserola",
    "phone": "935805227",
    "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
@@ -1454,8 +1614,8 @@
    "address": "Ctr.Flor de Maig, s/n, Km. 2'5",
    "cat": "Serveis socials especialitzats",
    "cp": "08290",
-   "lat": "41.486029",
-   "lon": "2.131341",
+   "lat": "41.4674952",
+   "lon": "2.1227646",
    "name": "La Casona",
    "phone": "936922500",
    "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
@@ -1464,8 +1624,8 @@
    "address": "Ctr.Flor de maig, km. 2,8 - Ap. Correus 140",
    "cat": "Serveis socials especialitzats",
    "cp": "08290",
-   "lat": "41.486029",
-   "lon": "2.131341",
+   "lat": "41.4674952",
+   "lon": "2.1227646",
    "name": "Llar residència El Bosc",
    "phone": "935805227",
    "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
@@ -1474,8 +1634,8 @@
    "address": "Ctr.Flor de Maig, Km 2,8",
    "cat": "Serveis socials especialitzats",
    "cp": "08290",
-   "lat": "41.486029",
-   "lon": "2.131341",
+   "lat": "41.4674952",
+   "lon": "2.1227646",
    "name": "Llar-residència La Piscina",
    "phone": "935805227",
    "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
@@ -1484,8 +1644,8 @@
    "address": "Ctr.Flor de Maig, Km 2,8",
    "cat": "Serveis socials especialitzats",
    "cp": "08290",
-   "lat": "41.486029",
-   "lon": "2.131341",
+   "lat": "41.4674952",
+   "lon": "2.1227646",
    "name": "Llar-residència el Xalet",
    "phone": "935805227",
    "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
@@ -1494,8 +1654,8 @@
    "address": "Ctr.Flor de Maig, Km 2,6",
    "cat": "Serveis socials especialitzats",
    "cp": "08290",
-   "lat": "41.486029",
-   "lon": "2.131341",
+   "lat": "41.4674952",
+   "lon": "2.1227646",
    "name": "Residència Canigó",
    "phone": "935805227",
    "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
@@ -1514,8 +1674,8 @@
    "address": "Ctr.Flor de Maig, Km 3'5",
    "cat": "Serveis socials especialitzats",
    "cp": "08290",
-   "lat": "41.486029",
-   "lon": "2.131341",
+   "lat": "41.4674952",
+   "lon": "2.1227646",
    "name": "Residència per a Persones amb Disminució Psíquica Profunda i Greus Trastorns de Conducta Joan Bofill",
    "phone": "935805227",
    "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
@@ -1524,8 +1684,8 @@
    "address": "Ctr.Flor de maig, Km 2,8",
    "cat": "Serveis socials especialitzats",
    "cp": "08290",
-   "lat": "41.486029",
-   "lon": "2.131341",
+   "lat": "41.4674952",
+   "lon": "2.1227646",
    "name": "Servei d'Autonomia a la pròpia llar Fundació Catalònia",
    "phone": "935805227",
    "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
@@ -1544,8 +1704,8 @@
    "address": "Ctr.Flor de Maig, Km 2,8",
    "cat": "Serveis socials especialitzats",
    "cp": "08290",
-   "lat": "41.486029",
-   "lon": "2.131341",
+   "lat": "41.4674952",
+   "lon": "2.1227646",
    "name": "Servei de tutela Fundació Privada Sant Jordi de Catalònia (Disc. Psíquics)",
    "phone": "935805227",
    "sub": "Serveis adreçats a persones amb discapacitat intel·lectual"
@@ -2071,5 +2231,5 @@
    "sub": ""
   }
  ],
- "fetched": "2026-12-05T23:19:54+01:00"
+ "fetched": "2026-12-06T23:23:34+01:00"
 }

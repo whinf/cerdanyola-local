@@ -3,6 +3,16 @@
   "events": [
    {
     "category": "",
+    "end": "2026-12-20",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-09-18",
+    "time": "18:00",
+    "title": "Programació tardor-hivern Teatre Ateneu",
+    "url": "https://www.cerdanyola.cat/agenda/programacio-tardor-hivern-teatre-ateneu"
+   },
+   {
+    "category": "",
     "end": "2026-12-30",
     "place": "",
     "source": "ajuntament",
@@ -90,16 +100,6 @@
     "time": "11:49",
     "title": "Campanya Nit d'Il·lusió per a Tothom",
     "url": "https://www.cerdanyola.cat/agenda/campanya-nit-dillusio-tothom"
-   },
-   {
-    "category": "",
-    "end": "2026-12-06",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-04",
-    "time": "17:00",
-    "title": "El Laboratori de la Fada Alba",
-    "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-3"
    },
    {
     "category": "Exposicions",
@@ -760,5 +760,5 @@
    }
   ]
  },
- "fetched": "2026-12-06T15:27:45+01:00"
+ "fetched": "2026-12-06T23:23:34+01:00"
 }
