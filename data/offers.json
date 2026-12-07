@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "Centre de formació",
+   "contract": "Contracte laboral temporal (2 mesos)",
+   "date": "2026-12-07",
+   "hours": "Jornada parcial (30 hores - jornada setmanal)",
+   "salary": [
+    1312,
+    1312
+   ],
+   "title": "Educadors/es ambientals cerdanyola del vallès",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330301"
+  },
+  {
    "company": "LA PANERA DEL PA SLU",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-01",
@@ -348,14 +361,30 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326669"
   },
   {
-   "company": "LA PANERA DEL PA SLU",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-07",
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (2 mesos)",
+   "date": "2026-12-07",
    "hours": "Jornada completa",
-   "salary": [],
-   "title": "Dependent/a cafeteria cerdanyola del valles",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326428"
+   "salary": [
+    1554,
+    1554
+   ],
+   "title": "Mosso/a de magatzem (picking i packing)",
+   "town": "RIPOLLET",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634027"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (2 mesos)",
+   "date": "2026-12-07",
+   "hours": "Jornada completa",
+   "salary": [
+    1554,
+    1554
+   ],
+   "title": "Operari/ària de producció",
+   "town": "RIPOLLET",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634298"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -1254,17 +1283,30 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630634"
   },
   {
-   "company": "360RECURSOS HUMANOS ETT SL",
-   "contract": "Contracte laboral temporal (3 mesos)",
-   "date": "2026-10-09",
+   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-07",
+   "hours": "Jornada completa",
+   "salary": [
+    1600,
+    2100
+   ],
+   "title": "Personal tècnic d’atenció al client amb català i gallec (h/d)",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330279"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (12 mesos)",
+   "date": "2026-12-07",
    "hours": "Jornada completa",
    "salary": [
     2000,
-    2300
+    2000
    ],
-   "title": "Pintor/a de sector automoció barberà del vallès",
-   "town": "BARBERÀ DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326551"
+   "title": "Conductor/ra de camió_34314",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634314"
   },
   {
    "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
@@ -1434,19 +1476,6 @@
    "title": "Telefonista d'atenció al client – caps de setmana",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329873"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-30",
-   "hours": "Jornada completa",
-   "salary": [
-    2000,
-    2000
-   ],
-   "title": "Restaurador/a d'obres d'art, tèxtil_33407",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633407"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -1923,5 +1952,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326637"
   }
  ],
- "fetched": "2026-12-06T15:27:45+01:00"
+ "fetched": "2026-12-07T18:05:04+01:00"
 }

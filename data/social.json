@@ -15,7 +15,7 @@
     "published": "2026-04-05",
     "short": true,
     "title": "¿Es verdad que el padre de Omar Montes introdujo el kebab en España? 🤔",
-    "views": 22590
+    "views": 22591
    },
    {
     "channel": "propera-parada",
@@ -39,7 +39,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2340
+    "views": 2343
    },
    {
     "channel": "propera-parada",
@@ -71,7 +71,7 @@
     "published": "2026-11-07",
     "short": false,
     "title": "XVIII Cerimònia de lliurament de títols de doctor/a i de premis extraordinaris de doctorat",
-    "views": 849
+    "views": 851
    },
    {
     "channel": "alba",
@@ -183,7 +183,15 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 150
+    "views": 152
+   },
+   {
+    "channel": "uab",
+    "id": "jJVTQHpQGis",
+    "published": "2026-11-09",
+    "short": false,
+    "title": "Promoure la pau en un món amb més guerres - Veus UAB",
+    "views": 148
    },
    {
     "channel": "uab",
@@ -192,14 +200,6 @@
     "short": false,
     "title": "Treballar amb les màquines: té alguna conseqüència l’ús de la IA en el nostre cervell? - Veus UAB",
     "views": 148
-   },
-   {
-    "channel": "uab",
-    "id": "jJVTQHpQGis",
-    "published": "2026-11-09",
-    "short": false,
-    "title": "Promoure la pau en un món amb més guerres - Veus UAB",
-    "views": 147
    },
    {
     "channel": "uab",
@@ -271,7 +271,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Bacteris adormits sobre el metall. Per què algunes infeccions són tan difícils de curar? - Veus UAB",
-    "views": 58
+    "views": 59
    },
    {
     "channel": "alba",
@@ -407,7 +407,7 @@
     "published": "2026-11-04",
     "short": false,
     "title": "TVC23 - DEPORTES",
-    "views": 10
+    "views": 11
    },
    {
     "channel": "ajuntament",
@@ -419,5 +419,5 @@
    }
   ]
  },
- "fetched": "2026-12-06T23:23:34+01:00"
+ "fetched": "2026-12-07T18:05:04+01:00"
 }

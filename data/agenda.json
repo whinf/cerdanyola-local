@@ -3,16 +3,6 @@
   "events": [
    {
     "category": "",
-    "end": "2026-12-20",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-09-18",
-    "time": "18:00",
-    "title": "Programació tardor-hivern Teatre Ateneu",
-    "url": "https://www.cerdanyola.cat/agenda/programacio-tardor-hivern-teatre-ateneu"
-   },
-   {
-    "category": "",
     "end": "2026-12-30",
     "place": "",
     "source": "ajuntament",
@@ -102,26 +92,6 @@
     "url": "https://www.cerdanyola.cat/agenda/campanya-nit-dillusio-tothom"
    },
    {
-    "category": "Exposicions",
-    "end": "2026-12-06",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-06",
-    "time": "10:30",
-    "title": "Ca n'Oliver, un poblat ibèric laietà",
-    "url": "https://www.cerdanyola.cat/agenda/ca-noliver-un-poblat-iberic-laieta-21"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-06",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-06",
-    "time": "18:00",
-    "title": "Inauguració del Parc de Nadal amb Gisela",
-    "url": "https://www.cerdanyola.cat/agenda/inauguracio-del-parc-de-nadal-amb-gisela"
-   },
-   {
     "category": "Altres activitats",
     "end": "2026-12-07",
     "place": "",
@@ -142,7 +112,7 @@
     "url": "https://www.cerdanyola.cat/agenda/tallers-infantils-al-domo-del-parc-de-nadal-0"
    },
    {
-    "category": "Infància",
+    "category": "",
     "end": "2026-12-07",
     "place": "",
     "source": "ajuntament",
@@ -150,6 +120,16 @@
     "time": "17:00",
     "title": "Taller decoració de magdalenes",
     "url": "https://www.cerdanyola.cat/agenda/taller-decoracio-de-magdalenes"
+   },
+   {
+    "category": "",
+    "end": "2027-01-07",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-07",
+    "time": "17:46",
+    "title": "3a Ruta de pessebres a Cerdanyola",
+    "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
    },
    {
     "category": "Infància",
@@ -760,5 +740,5 @@
    }
   ]
  },
- "fetched": "2026-12-06T23:23:34+01:00"
+ "fetched": "2026-12-07T18:05:04+01:00"
 }

@@ -1,39 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-06",
-   "group": "A2",
-   "kind": "Laboral",
-   "km": 7.9,
-   "org": "Ajuntament de Palau-solità i Plegamans",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor d'escola d'adults",
-   "url": "https://cido.diba.cat/oposicions/18041139"
-  },
-  {
-   "end": "2026-12-06",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.8,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Metge especialista en Psiquiatria",
-   "url": "https://cido.diba.cat/oposicions/22572242"
-  },
-  {
-   "end": "2026-12-06",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Predoctoral researcher for the Lemonwurst Project",
-   "url": "https://cido.diba.cat/oposicions/22553496"
-  },
-  {
    "end": "2026-12-07",
    "group": "Agrupacions professionals",
    "kind": "Laboral",
@@ -1277,5 +1244,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-06T23:23:34+01:00"
+ "fetched": "2026-12-07T18:05:04+01:00"
 }

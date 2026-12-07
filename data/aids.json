@@ -1743,24 +1743,6 @@
      "entities"
     ]
    },
-   "939309": {
-    "budget": 350000,
-    "checked": "2026-12-04",
-    "end": "",
-    "id": "939309",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT DE TERRITORI, HABITATGE I TRANSICIÓ ECOLÒGICA",
-    "purpose": "Subvenciones al transporte",
-    "received": "2026-11-02",
-    "region": "CATALUÑA",
-    "start": "2026-11-06",
-    "term": "01 Mesos",
-    "title": "Subvenciones destinadas a la formación de maquinistas",
-    "title_ca": "Subvencions per a la formació de maquinistes",
-    "who": [
-     "people"
-    ]
-   },
    "939377": {
     "budget": 379390.9,
     "checked": "2026-12-04",
@@ -2506,7 +2488,7 @@
    },
    "943899": {
     "budget": 1000000,
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "end": "",
     "id": "943899",
     "level": "ESTADO",
@@ -2524,7 +2506,7 @@
    },
    "944127": {
     "budget": 5878800,
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "end": "2027-01-26",
     "id": "944127",
     "level": "AUTONOMICA",
@@ -3123,7 +3105,7 @@
    },
    "945551": {
     "budget": 150000,
-    "checked": "2026-11-30",
+    "checked": "2026-12-07",
     "end": "2027-01-26",
     "id": "945551",
     "level": "AUTONOMICA",
@@ -5138,6 +5120,7 @@
    "939286",
    "939307",
    "939308",
+   "939309",
    "939324",
    "939335",
    "939346",
@@ -5359,5 +5342,5 @@
    "946980"
   ]
  },
- "fetched": "2026-12-06T23:23:34+01:00"
+ "fetched": "2026-12-07T18:05:04+01:00"
 }
