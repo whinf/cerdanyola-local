@@ -15,7 +15,7 @@
     "published": "2026-04-05",
     "short": true,
     "title": "¿Es verdad que el padre de Omar Montes introdujo el kebab en España? 🤔",
-    "views": 22591
+    "views": 22595
    },
    {
     "channel": "propera-parada",
@@ -31,7 +31,7 @@
     "published": "2026-04-03",
     "short": true,
     "title": "¿KEBAB = FAST FOOD? #kebab #fastfood #burgerking #mcdonalds",
-    "views": 2520
+    "views": 2521
    },
    {
     "channel": "cerdanyola-fc",
@@ -39,7 +39,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2348
+    "views": 2441
    },
    {
     "channel": "propera-parada",
@@ -66,12 +66,20 @@
     "views": 1370
    },
    {
+    "channel": "cerdanyola-fc",
+    "id": "o3JfNzzvZBY",
+    "published": "2026-12-08",
+    "short": false,
+    "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
+    "views": 1043
+   },
+   {
     "channel": "uab",
     "id": "2FD6hjsuRnI",
     "published": "2026-11-07",
     "short": false,
     "title": "XVIII Cerimònia de lliurament de títols de doctor/a i de premis extraordinaris de doctorat",
-    "views": 853
+    "views": 855
    },
    {
     "channel": "alba",
@@ -111,7 +119,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 399
+    "views": 400
    },
    {
     "channel": "uab",
@@ -143,7 +151,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Tots els camins portaven a Roma? La xarxa que va transformar un imperi - Veus UAB",
-    "views": 193
+    "views": 195
    },
    {
     "channel": "ajuntament",
@@ -167,7 +175,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "La vida secreta d’una bossa de sang - Veus UAB",
-    "views": 168
+    "views": 169
    },
    {
     "channel": "uab",
@@ -183,7 +191,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 152
+    "views": 153
    },
    {
     "channel": "uab",
@@ -207,7 +215,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Més enllà del primer esbós. Art, economia i el viatge d’una recerca - Veus UAB",
-    "views": 141
+    "views": 142
    },
    {
     "channel": "alba",
@@ -416,8 +424,16 @@
     "short": false,
     "title": "TVC29 - MITINGS POLITICS PUJOL OBIOLS - DEBAT COLLADO ELECCIONS GENERALS ES SUPOSA 86",
     "views": 6
+   },
+   {
+    "channel": "cerdanyola-fc",
+    "id": "wB5pIMmn6C0",
+    "published": "2026-12-08",
+    "short": false,
+    "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
+    "views": 0
    }
   ]
  },
- "fetched": "2026-12-08T07:27:22+01:00"
+ "fetched": "2026-12-08T23:26:06+01:00"
 }

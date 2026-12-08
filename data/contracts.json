@@ -1,6 +1,36 @@
 {
  "data": [
   {
+   "amount": 65402.04,
+   "date": "2026-12-07",
+   "deadline": "2026-04-30T14:00",
+   "id": "16138154/154/2026/0007",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Formalització",
+   "title": "Manteniment Corredor Verd",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f73cd9f5-0e64-4307-80df-4368366dfc4f/300963463",
+   "winners": [
+    "FUNDACIÓ LAFACT FACTORIA SOCIAL DE TERRASSA"
+   ]
+  },
+  {
+   "amount": 74718.72,
+   "date": "2026-12-07",
+   "deadline": "2025-12-04T14:00",
+   "id": "16138154/153/2025/0023",
+   "lots": 6,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Formalització",
+   "title": "Subministrament de nou vehicles per diferents serveis municipals, mitjançant sis lots",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d17362d0-fdf6-425b-8761-4fb4a9b44075/300963287",
+   "winners": [
+    "D. L. STARBAIX, SL"
+   ]
+  },
+  {
    "amount": 15000.0,
    "date": "2026-12-04",
    "deadline": "2026-11-16T11:00",
@@ -1058,8 +1088,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/153bf142-cdaa-45fc-b3ba-f0c908a9f1e8/300929299",
    "winners": [
-    "GRUP CARLES, GESTIÓ I PROJECTES, SL",
-    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8"
+    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8",
+    "GRUP CARLES, GESTIÓ I PROJECTES, SL"
    ]
   },
   {
@@ -1177,21 +1207,6 @@
    ]
   },
   {
-   "amount": 74718.72,
-   "date": "2026-11-04",
-   "deadline": "2025-12-04T14:00",
-   "id": "16138154/153/2025/0023",
-   "lots": 6,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Adjudicació",
-   "title": "Subministrament de nou vehicles per diferents serveis municipals, mitjançant sis lots",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d17362d0-fdf6-425b-8761-4fb4a9b44075/300928718",
-   "winners": [
-    "D. L. STARBAIX, SL"
-   ]
-  },
-  {
    "amount": 32358.0,
    "date": "2026-11-03",
    "deadline": "2026-05-21T14:00",
@@ -1203,23 +1218,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/35176519-81f9-460d-bfeb-2c3ca22972c2/300927023",
    "winners": [
-    "ASSOCIACIO PLASTICFREEWARE",
-    "FUNBRAIN, SL"
-   ]
-  },
-  {
-   "amount": 65402.04,
-   "date": "2026-11-03",
-   "deadline": "2026-04-30T14:00",
-   "id": "16138154/154/2026/0007",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Adjudicació",
-   "title": "Manteniment Corredor Verd",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f73cd9f5-0e64-4307-80df-4368366dfc4f/300927319",
-   "winners": [
-    "FUNDACIÓ LAFACT FACTORIA SOCIAL DE TERRASSA"
+    "FUNBRAIN, SL",
+    "ASSOCIACIO PLASTICFREEWARE"
    ]
   },
   {
@@ -5659,5 +5659,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-08T07:27:22+01:00"
+ "fetched": "2026-12-08T23:26:06+01:00"
 }
