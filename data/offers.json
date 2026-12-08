@@ -971,19 +971,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630082"
   },
   {
-   "company": "FUNDACIO ENGRUNES",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-08",
-   "hours": "Jornada completa",
-   "salary": [
-    2811,
-    2811
-   ],
-   "title": "Arquitecte\\a tècnic\\a",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326470"
-  },
-  {
    "company": "",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-04",
@@ -1952,5 +1939,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326637"
   }
  ],
- "fetched": "2026-12-07T18:05:04+01:00"
+ "fetched": "2026-12-08T07:27:22+01:00"
 }

@@ -92,36 +92,6 @@
     "url": "https://www.cerdanyola.cat/agenda/campanya-nit-dillusio-tothom"
    },
    {
-    "category": "Altres activitats",
-    "end": "2026-12-07",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-07",
-    "time": "09:30",
-    "title": "Donació de sang i plasma",
-    "url": "https://www.cerdanyola.cat/agenda/donacio-de-sang-i-plasma-38"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-07",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-07",
-    "time": "11:00",
-    "title": "Tallers infantils al Domo del Parc de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/tallers-infantils-al-domo-del-parc-de-nadal-0"
-   },
-   {
-    "category": "",
-    "end": "2026-12-07",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-07",
-    "time": "17:00",
-    "title": "Taller decoració de magdalenes",
-    "url": "https://www.cerdanyola.cat/agenda/taller-decoracio-de-magdalenes"
-   },
-   {
     "category": "",
     "end": "2027-01-07",
     "place": "",
@@ -740,5 +710,5 @@
    }
   ]
  },
- "fetched": "2026-12-07T18:05:04+01:00"
+ "fetched": "2026-12-08T07:27:22+01:00"
 }

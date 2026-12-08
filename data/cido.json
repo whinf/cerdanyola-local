@@ -1,28 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-07",
-   "group": "Agrupacions professionals",
-   "kind": "Laboral",
-   "km": 15.1,
-   "org": "Ajuntament de Matadepera",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Conserge d'escola",
-   "url": "https://cido.diba.cat/oposicions/17601481"
-  },
-  {
-   "end": "2026-12-07",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 13.6,
-   "org": "Ajuntament de Terrassa - Terrassa Cicle de l'Aigua, EPEL",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça d'Administratiu de comptabilitat",
-   "url": "https://cido.diba.cat/oposicions/22538455"
-  },
-  {
    "end": "2026-12-08",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -1244,5 +1222,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-07T18:05:04+01:00"
+ "fetched": "2026-12-08T07:27:22+01:00"
 }

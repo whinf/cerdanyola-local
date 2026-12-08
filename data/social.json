@@ -39,7 +39,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2343
+    "views": 2348
    },
    {
     "channel": "propera-parada",
@@ -63,7 +63,7 @@
     "published": "2026-07-09",
     "short": true,
     "title": "La canción para NO PAGAR a medias 🎤🎶",
-    "views": 1369
+    "views": 1370
    },
    {
     "channel": "uab",
@@ -71,7 +71,7 @@
     "published": "2026-11-07",
     "short": false,
     "title": "XVIII Cerimònia de lliurament de títols de doctor/a i de premis extraordinaris de doctorat",
-    "views": 851
+    "views": 853
    },
    {
     "channel": "alba",
@@ -103,7 +103,7 @@
     "published": "2026-04-16",
     "short": false,
     "title": "Jaume Torres: Autor de 'Julio y el Cubo' | 4x12 | Propera Parada",
-    "views": 421
+    "views": 422
    },
    {
     "channel": "ajuntament",
@@ -111,7 +111,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 396
+    "views": 399
    },
    {
     "channel": "uab",
@@ -119,7 +119,7 @@
     "published": "2026-11-03",
     "short": false,
     "title": "2a Jornada de Ciència Oberta",
-    "views": 371
+    "views": 374
    },
    {
     "channel": "alba",
@@ -127,7 +127,7 @@
     "published": "2025-11-23",
     "short": false,
     "title": "InCAEM In Situ Correlative Facility for Advanced Energy Materials",
-    "views": 280
+    "views": 281
    },
    {
     "channel": "uab",
@@ -187,18 +187,18 @@
    },
    {
     "channel": "uab",
-    "id": "jJVTQHpQGis",
-    "published": "2026-11-09",
-    "short": false,
-    "title": "Promoure la pau en un món amb més guerres - Veus UAB",
-    "views": 148
-   },
-   {
-    "channel": "uab",
     "id": "osaPWSb2EkU",
     "published": "2026-11-09",
     "short": false,
     "title": "Treballar amb les màquines: té alguna conseqüència l’ús de la IA en el nostre cervell? - Veus UAB",
+    "views": 150
+   },
+   {
+    "channel": "uab",
+    "id": "jJVTQHpQGis",
+    "published": "2026-11-09",
+    "short": false,
+    "title": "Promoure la pau en un món amb més guerres - Veus UAB",
     "views": 148
    },
    {
@@ -239,7 +239,7 @@
     "published": "2026-06-29",
     "short": false,
     "title": "THE LAST SHOW: Se acabó | 4x16 | Propera Parada",
-    "views": 87
+    "views": 88
    },
    {
     "channel": "propera-parada",
@@ -419,5 +419,5 @@
    }
   ]
  },
- "fetched": "2026-12-07T18:05:04+01:00"
+ "fetched": "2026-12-08T07:27:22+01:00"
 }
