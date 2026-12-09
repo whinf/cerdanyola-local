@@ -2,6 +2,14 @@
  "data": {
   "events": [
    {
+    "date": "2026-12-09",
+    "id": "2026-12-09-552099-moved_out",
+    "kind": "moved_out",
+    "name": "VALKRIN SOLUTIONS S.L.",
+    "town": "SABADELL",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-08"
+   },
+   {
     "activity": "Actividad principal: construccion de edificios residenciales. otras actividades: confeccion de prendas de vestir.…",
     "capital": 3000.0,
     "date": "2026-12-04",
@@ -688,7 +696,6 @@
    "B 658499": "CERDANYOLA CONSULTING 2026 S.L.",
    "B 658966": "FORNIES ACM CORREDORIA D'ASSEGURANCES S.L.",
    "B 659120": "DRIVE77 S.L.",
-   "B 659144": "VALKRIN SOLUTIONS S.L.",
    "B 659181": "DACELECTRIC CT S.L.",
    "B 659488": "PECATTO BURGER S.L.",
    "B 659944": "CADOSEN S.L.",
@@ -750,8 +757,8 @@
    "B 9475": "ESTRUCTURAS Y OBRAS CERDANYOLA SA",
    "B 96163": "OLIMPIC CHUS SL"
   },
-  "last": "2026-12-07",
+  "last": "2026-12-09",
   "since": "2025-10-25"
  },
- "fetched": "2026-12-08T23:26:06+01:00"
+ "fetched": "2026-12-09T20:00:09+01:00"
 }

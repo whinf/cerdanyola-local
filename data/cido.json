@@ -1,83 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-08",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Cap de la Unitat de Recerca Clínica",
-   "url": "https://cido.diba.cat/oposicions/22496350"
-  },
-  {
-   "end": "2026-12-08",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Gestor d'innovació",
-   "url": "https://cido.diba.cat/oposicions/22563324"
-  },
-  {
-   "end": "2026-12-08",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Gestor d'innovació",
-   "url": "https://cido.diba.cat/oposicions/22563349"
-  },
-  {
-   "end": "2026-12-08",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Gestor d'innovació",
-   "url": "https://cido.diba.cat/oposicions/22563420"
-  },
-  {
-   "end": "2026-12-08",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Gestor d'innovació",
-   "url": "https://cido.diba.cat/oposicions/22563455"
-  },
-  {
-   "end": "2026-12-08",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Responsable de l'oficina de coordinació científica",
-   "url": "https://cido.diba.cat/oposicions/22496150"
-  },
-  {
-   "end": "2026-12-08",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Traducció, Interpretació i d'Estudis d'Àsia Oriental",
-   "url": "https://cido.diba.cat/oposicions/22604404"
-  },
-  {
    "end": "2026-12-09",
    "group": "A1",
    "kind": "Funcionari",
@@ -334,6 +257,28 @@
    "end": "2026-12-13",
    "group": "A1",
    "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador postdoctoral per al projecte HARPLAN i RESFIRE",
+   "url": "https://cido.diba.cat/oposicions/22625533"
+  },
+  {
+   "end": "2026-12-13",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Postdoctoral Researcher position for the Group GEIP",
+   "url": "https://cido.diba.cat/oposicions/22625520"
+  },
+  {
+   "end": "2026-12-13",
+   "group": "A1",
+   "kind": "Laboral temporal",
    "km": 3.1,
    "org": "Institut de Física d'Altes Energies (IFAE)",
    "places": 1,
@@ -386,6 +331,28 @@
    "url": "https://cido.diba.cat/oposicions/22545695"
   },
   {
+   "end": "2026-12-14",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador postdoctoral al Departament d'Enginyeria Química, Biològica i Ambiental",
+   "url": "https://cido.diba.cat/oposicions/22629903"
+  },
+  {
+   "end": "2026-12-14",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador postdoctoral al Departament de Prehistòria",
+   "url": "https://cido.diba.cat/oposicions/22629894"
+  },
+  {
    "end": "2026-12-15",
    "group": "C1",
    "kind": "Funcionari interí",
@@ -406,6 +373,17 @@
    "pool": true,
    "title": "1 plaça d'Oficial 2a administratiu",
    "url": "https://cido.diba.cat/oposicions/22537925"
+  },
+  {
+   "end": "2026-12-15",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 7.8,
+   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Metge/essa Especialista en Neurologia",
+   "url": "https://cido.diba.cat/oposicions/22627865"
   },
   {
    "end": "2026-12-15",
@@ -497,6 +475,39 @@
   },
   {
    "end": "2026-12-16",
+   "group": "A",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Gestor de projectes per al programa 2026-2029",
+   "url": "https://cido.diba.cat/oposicions/22625636"
+  },
+  {
+   "end": "2026-12-16",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Responsable tècnic de nòmines per al contracte programa 2026-2029",
+   "url": "https://cido.diba.cat/oposicions/22625601"
+  },
+  {
+   "end": "2026-12-16",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Technician position for the Projects NEMOR and SURE FUTURE",
+   "url": "https://cido.diba.cat/oposicions/22625536"
+  },
+  {
+   "end": "2026-12-16",
    "group": "C1",
    "kind": "Laboral",
    "km": 4.6,
@@ -529,6 +540,17 @@
    "url": "https://cido.diba.cat/oposicions/22565599"
   },
   {
+   "end": "2026-12-17",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 7.4,
+   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Data Scientist",
+   "url": "https://cido.diba.cat/oposicions/22624278"
+  },
+  {
    "end": "2026-12-18",
    "group": "A1",
    "kind": "Laboral",
@@ -538,6 +560,28 @@
    "pool": false,
    "title": "1 plaça de Personal mèdic Unitat Hospitalització a Domicili",
    "url": "https://cido.diba.cat/oposicions/22337467"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 7.4,
+   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Monitor i gestor d'estudis clínics",
+   "url": "https://cido.diba.cat/oposicions/22624438"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A",
+   "kind": "Laboral temporal",
+   "km": 7.4,
+   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Project Manager d'estudis clínics",
+   "url": "https://cido.diba.cat/oposicions/22624458"
   },
   {
    "end": "2026-12-18",
@@ -629,6 +673,28 @@
   },
   {
    "end": "2026-12-21",
+   "group": "C1",
+   "kind": "Laboral",
+   "km": 13.5,
+   "org": "Ajuntament de Terrassa - Funerària de Terrassa, SA",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Funerari polivalent de recollides",
+   "url": "https://cido.diba.cat/oposicions/22627497"
+  },
+  {
+   "end": "2026-12-21",
+   "group": "C1",
+   "kind": "Laboral",
+   "km": 13.5,
+   "org": "Ajuntament de Terrassa - Funerària de Terrassa, SA",
+   "places": 2,
+   "pool": true,
+   "title": "2 places d'Auxiliar de recepció de Tanatoris",
+   "url": "https://cido.diba.cat/oposicions/22627529"
+  },
+  {
+   "end": "2026-12-21",
    "group": "A1",
    "kind": "Laboral temporal",
    "km": 7.8,
@@ -648,6 +714,28 @@
    "pool": false,
    "title": "1 plaça de Psicòleg Clínic (Salut mental Infanto-Juvenil)",
    "url": "https://cido.diba.cat/oposicions/22526859"
+  },
+  {
+   "end": "2026-12-21",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.0,
+   "org": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciència de Materials de Barcelona (ICMAB)",
+   "places": 3,
+   "pool": false,
+   "title": "3 places de PhD Opportunities - PIF2026 Predoctoral Fellowships",
+   "url": "https://cido.diba.cat/oposicions/22627062"
+  },
+  {
+   "end": "2026-12-22",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.1,
+   "org": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciències Espacials (ICE)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de PhD position in Cosmology",
+   "url": "https://cido.diba.cat/oposicions/22626209"
   },
   {
    "end": "2026-12-23",
@@ -1222,5 +1310,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-08T23:26:06+01:00"
+ "fetched": "2026-12-09T20:00:09+01:00"
 }

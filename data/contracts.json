@@ -5618,21 +5618,6 @@
    ]
   },
   {
-   "amount": 15368.67,
-   "date": "2025-11-03",
-   "deadline": "2025-07-15T13:00",
-   "id": "11061850/CONTR-72/2025",
-   "lots": 0,
-   "organ": "Universitat Autònoma de Barcelona",
-   "phase": "Execució",
-   "title": "Subministrament de màquines i elements d’entrenament per la sala de fitnes del Servei d’Activitat Física de la Universitat Autònoma de Barcelona",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f027bf33-c0db-4a14-8973-94676cb11d84/300670454",
-   "winners": [
-    "SALTER SPORT, S.A."
-   ]
-  },
-  {
    "amount": 3000000.0,
    "date": "2025-09-02",
    "deadline": "2029-10-01T17:00",
@@ -5659,5 +5644,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-08T23:26:06+01:00"
+ "fetched": "2026-12-09T20:00:09+01:00"
 }

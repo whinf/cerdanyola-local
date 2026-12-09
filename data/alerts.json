@@ -2,6 +2,15 @@
  "data": [
   {
    "lines": [
+    "R4"
+   ],
+   "text": {
+    "ca": "Circulació amb demores que poden superar els 15 minuts a causa d'una incidència a la infraestructura a Martorell Central.",
+    "es": "Circulación con demoras que pueden superar los 15 minutos debido a una incidencia en la infraestructura en Martorell Central."
+   }
+  },
+  {
+   "lines": [
     "R7"
    ],
    "text": {
@@ -10,5 +19,5 @@
    }
   }
  ],
- "fetched": "2026-12-08T23:26:06+01:00"
+ "fetched": "2026-12-09T20:00:09+01:00"
 }

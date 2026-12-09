@@ -15,7 +15,7 @@
     "published": "2026-04-05",
     "short": true,
     "title": "¿Es verdad que el padre de Omar Montes introdujo el kebab en España? 🤔",
-    "views": 22595
+    "views": 22596
    },
    {
     "channel": "propera-parada",
@@ -39,7 +39,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2441
+    "views": 2490
    },
    {
     "channel": "propera-parada",
@@ -58,20 +58,20 @@
     "views": 1621
    },
    {
+    "channel": "cerdanyola-fc",
+    "id": "o3JfNzzvZBY",
+    "published": "2026-12-09",
+    "short": false,
+    "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
+    "views": 1582
+   },
+   {
     "channel": "propera-parada",
     "id": "WgyShGeo76U",
     "published": "2026-07-09",
     "short": true,
     "title": "La canción para NO PAGAR a medias 🎤🎶",
     "views": 1370
-   },
-   {
-    "channel": "cerdanyola-fc",
-    "id": "o3JfNzzvZBY",
-    "published": "2026-12-08",
-    "short": false,
-    "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 1043
    },
    {
     "channel": "uab",
@@ -111,7 +111,7 @@
     "published": "2026-04-16",
     "short": false,
     "title": "Jaume Torres: Autor de 'Julio y el Cubo' | 4x12 | Propera Parada",
-    "views": 422
+    "views": 423
    },
    {
     "channel": "ajuntament",
@@ -127,7 +127,7 @@
     "published": "2026-11-03",
     "short": false,
     "title": "2a Jornada de Ciència Oberta",
-    "views": 374
+    "views": 375
    },
    {
     "channel": "alba",
@@ -151,7 +151,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Tots els camins portaven a Roma? La xarxa que va transformar un imperi - Veus UAB",
-    "views": 195
+    "views": 200
    },
    {
     "channel": "ajuntament",
@@ -167,7 +167,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Noves formes de radioteràpia: més enllà de la dosi - Veus UAB",
-    "views": 181
+    "views": 182
    },
    {
     "channel": "uab",
@@ -175,7 +175,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "La vida secreta d’una bossa de sang - Veus UAB",
-    "views": 169
+    "views": 170
    },
    {
     "channel": "uab",
@@ -183,7 +183,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
-    "views": 160
+    "views": 163
    },
    {
     "channel": "uab",
@@ -191,7 +191,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 153
+    "views": 154
    },
    {
     "channel": "uab",
@@ -207,7 +207,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Promoure la pau en un món amb més guerres - Veus UAB",
-    "views": 148
+    "views": 149
    },
    {
     "channel": "uab",
@@ -239,7 +239,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "De l’euro al joule. Alfabetització energètica - Veus UAB",
-    "views": 121
+    "views": 122
    },
    {
     "channel": "propera-parada",
@@ -279,7 +279,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Bacteris adormits sobre el metall. Per què algunes infeccions són tan difícils de curar? - Veus UAB",
-    "views": 59
+    "views": 60
    },
    {
     "channel": "alba",
@@ -435,5 +435,5 @@
    }
   ]
  },
- "fetched": "2026-12-08T23:26:06+01:00"
+ "fetched": "2026-12-09T20:00:09+01:00"
 }

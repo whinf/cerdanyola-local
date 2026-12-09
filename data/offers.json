@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "COOPERATIVA DOBLE VIA SCCL",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-09",
+   "hours": "Jornada parcial (35 hores - jornada setmanal)",
+   "salary": [
+    1700,
+    1800
+   ],
+   "title": "Animador/a sociocultural pel casal de joves de cerdanyola del vallès",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330356"
+  },
+  {
    "company": "Centre de formació",
    "contract": "Contracte laboral temporal (2 mesos)",
    "date": "2026-12-07",
@@ -102,19 +115,6 @@
    "title": "Controladors/es d'accesos",
    "town": "CERDANYOLA DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329568"
-  },
-  {
-   "company": "COOPERATIVA DOBLE VIA SCCL",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-11-23",
-   "hours": "Jornada parcial (35 hores - jornada setmanal)",
-   "salary": [
-    1700,
-    1800
-   ],
-   "title": "Animador/a sociocultural pel casal de joves de cerdanyola del vallès",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329347"
   },
   {
    "company": "EMPRESA MANTENIMENT",
@@ -412,19 +412,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329561"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-20",
-   "hours": "Jornada completa",
-   "salary": [
-    1680,
-    1680
-   ],
-   "title": "Operaris/àries de màquines per a la fabricació de productes de cautxú",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632431"
-  },
-  {
    "company": "CRIT INTERIM ESPAÑA ETT,SL",
    "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-11-19",
@@ -501,19 +488,6 @@
    "title": "Conductor/a camió formigonera",
    "town": "RIPOLLET",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631236"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (12 mesos)",
-   "date": "2026-10-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1800,
-    1800
-   ],
-   "title": "Venedors/venedores productes loteria once (ripollet)",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631273"
   },
   {
    "company": "Administració d'empreses",
@@ -841,19 +815,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631303"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (12 mesos)",
-   "date": "2026-10-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1800,
-    1800
-   ],
-   "title": "Empleats/des venda de cupons de la once (montcada)",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631261"
-  },
-  {
    "company": "FUNDACIÓ TRINIJOVE",
    "contract": "Contracte laboral temporal (2 mesos)",
    "date": "2026-10-28",
@@ -982,6 +943,19 @@
    "title": "Enfermero/a centro de día (gent gran) - badia y terrassa",
    "town": "BADIA DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328256"
+  },
+  {
+   "company": "KEIKEN ENGINEERING",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-09",
+   "hours": "Jornada completa",
+   "salary": [
+    1800,
+    1800
+   ],
+   "title": "Operario/ria de taller",
+   "town": "BARBERÀ DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330338"
   },
   {
    "company": "FUNDACION ADSIS",
@@ -1270,6 +1244,32 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630634"
   },
   {
+   "company": "INTERIM GROUP",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-09",
+   "hours": "Jornada parcial (2 hores - jornada diaria)",
+   "salary": [
+    400,
+    400
+   ],
+   "title": "Monitor/monitora transporte escolar adaptado en sant cugat del vallès - sustitución",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330340"
+  },
+  {
+   "company": "GROWING UP HR SL",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-09",
+   "hours": "Jornada completa",
+   "salary": [
+    2300,
+    2800
+   ],
+   "title": "Responsable administració.212",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330368"
+  },
+  {
    "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-07",
@@ -1291,7 +1291,7 @@
     2000,
     2000
    ],
-   "title": "Conductor/ra de camió_34314",
+   "title": "Conductor/ora de camió_34314",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634314"
   },
@@ -1558,19 +1558,6 @@
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-24",
-   "hours": "Jornada completa",
-   "salary": [
-    2500,
-    2500
-   ],
-   "title": "Assessor/a medicocientífic/a_32787",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632787"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-24",
    "hours": "Jornada parcial (2 hores - jornada mensual)",
    "salary": [
     420,
@@ -1620,19 +1607,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329071"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-17",
-   "hours": "Jornada completa",
-   "salary": [
-    1643,
-    1643
-   ],
-   "title": "Secretari/a_32320",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632320"
-  },
-  {
    "company": "ramcon empresa de servicios, sa",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-16",
@@ -1644,19 +1618,6 @@
    "title": "Oerari/ària de neteja sant cugat del vallès",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328982"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-12",
-   "hours": "Jornada completa",
-   "salary": [
-    1857,
-    1857
-   ],
-   "title": "Tramitador/a sinistres internacionals_32033",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632033"
   },
   {
    "company": "AEDEA Contact center",
@@ -1683,32 +1644,6 @@
    "title": "Agente de atención al cliente (con gallego)",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328662"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-11",
-   "hours": "Jornada completa",
-   "salary": [
-    1928,
-    1928
-   ],
-   "title": "Comercial_32082",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632082"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-11",
-   "hours": "Jornada completa",
-   "salary": [
-    1857,
-    1857
-   ],
-   "title": "Mantenidor/a d'edificis_32044",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632044"
   },
   {
    "company": "ramcon empresa de servicios, sa",
@@ -1774,19 +1709,6 @@
    "title": "148.cuiner/a alta restauració",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328127"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (12 mesos)",
-   "date": "2026-11-03",
-   "hours": "Jornada completa",
-   "salary": [
-    1700,
-    1700
-   ],
-   "title": "Conductors/es de furgoneta, fins a 3,5 tones_31382",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631382"
   },
   {
    "company": "CRIT INTERIM ESPAÑA ETT,SL",
@@ -1914,30 +1836,7 @@
    "title": "Monitors/monitores (sant cugat i barberà del vallès)",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326682"
-  },
-  {
-   "company": "OFICINA DE TREBALL DEL SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada completa",
-   "salary": [
-    1456,
-    1456
-   ],
-   "title": "Terapeuta ocupacional_30113",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630113"
-  },
-  {
-   "company": "Universitat Internacional de Catalunya",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-09",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Técnico/a de mantenimiento (turno de tardes)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326637"
   }
  ],
- "fetched": "2026-12-08T23:26:06+01:00"
+ "fetched": "2026-12-09T20:00:09+01:00"
 }
