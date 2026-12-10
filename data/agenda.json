@@ -103,26 +103,6 @@
    },
    {
     "category": "",
-    "end": "2026-12-09",
-    "place": "Sala Cinema UAB",
-    "source": "uab",
-    "start": "2026-12-09",
-    "time": "11:00",
-    "title": "Projecció del film \"Yo soy la Juani\", de Bigas Luna",
-    "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/projeccio-del-film-yo-soy-la-juani-de-bigas-luna-1345828727816.html?detid=1346006687691"
-   },
-   {
-    "category": "",
-    "end": "2026-12-09",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-09",
-    "time": "19:00",
-    "title": "Inauguració del Pessebre de l'Escola d'Arts Plàstiques de l'Ateneu",
-    "url": "https://www.cerdanyola.cat/agenda/inauguracio-del-pessebre-de-lescola-darts-plastiques-de-lateneu-1"
-   },
-   {
-    "category": "",
     "end": "2026-12-10",
     "place": "Sala Cinema UAB",
     "source": "uab",
@@ -717,10 +697,10 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu d'Art de Cerdanyola",
+    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
     "source": "gencat",
-    "title": "Relats compartits. Diàlegs d'art",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
+    "title": "Cerdanyola, terra d’Ibers",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
    },
    {
     "category": "Exposicions",
@@ -733,12 +713,12 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
+    "place": "Museu d'Art de Cerdanyola",
     "source": "gencat",
-    "title": "Cerdanyola, terra d’Ibers",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
+    "title": "Relats compartits. Diàlegs d'art",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
    }
   ]
  },
- "fetched": "2026-12-09T20:00:09+01:00"
+ "fetched": "2026-12-10T09:18:56+01:00"
 }

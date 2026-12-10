@@ -39,7 +39,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2490
+    "views": 2509
    },
    {
     "channel": "propera-parada",
@@ -47,7 +47,15 @@
     "published": "2026-05-10",
     "short": true,
     "title": "¿Quién escribe mejor 'Jordi Wild' o 'Arturo Pérez Reverte'?",
-    "views": 2214
+    "views": 2215
+   },
+   {
+    "channel": "cerdanyola-fc",
+    "id": "o3JfNzzvZBY",
+    "published": "2026-12-09",
+    "short": false,
+    "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
+    "views": 1716
    },
    {
     "channel": "propera-parada",
@@ -56,14 +64,6 @@
     "short": true,
     "title": "Envía esta canción a tu amigo que apuesta por el Barça 🤑💙❤️",
     "views": 1621
-   },
-   {
-    "channel": "cerdanyola-fc",
-    "id": "o3JfNzzvZBY",
-    "published": "2026-12-09",
-    "short": false,
-    "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 1582
    },
    {
     "channel": "propera-parada",
@@ -103,7 +103,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 551
+    "views": 552
    },
    {
     "channel": "propera-parada",
@@ -119,7 +119,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 400
+    "views": 402
    },
    {
     "channel": "uab",
@@ -195,19 +195,19 @@
    },
    {
     "channel": "uab",
+    "id": "jJVTQHpQGis",
+    "published": "2026-11-09",
+    "short": false,
+    "title": "Promoure la pau en un món amb més guerres - Veus UAB",
+    "views": 151
+   },
+   {
+    "channel": "uab",
     "id": "osaPWSb2EkU",
     "published": "2026-11-09",
     "short": false,
     "title": "Treballar amb les màquines: té alguna conseqüència l’ús de la IA en el nostre cervell? - Veus UAB",
     "views": 150
-   },
-   {
-    "channel": "uab",
-    "id": "jJVTQHpQGis",
-    "published": "2026-11-09",
-    "short": false,
-    "title": "Promoure la pau en un món amb més guerres - Veus UAB",
-    "views": 149
    },
    {
     "channel": "uab",
@@ -435,5 +435,5 @@
    }
   ]
  },
- "fetched": "2026-12-09T20:00:09+01:00"
+ "fetched": "2026-12-10T09:18:56+01:00"
 }

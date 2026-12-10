@@ -1,72 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-09",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 6.0,
-   "org": "Ajuntament de Santa Perpètua de Mogoda",
-   "places": 2,
-   "pool": true,
-   "title": "2 places de Tècnic superior arquitecte",
-   "url": "https://cido.diba.cat/oposicions/16607751"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "A2",
-   "kind": "Interí o temporal",
-   "km": 9.8,
-   "org": "Consell Comarcal del Vallès Occidental",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places d'Educador Social de l'Àrea Bàsica de Serveis Socials (ABSS) i l'Equip d'Atenció a la Infància i l'Adolescència (EAIA)",
-   "url": "https://cido.diba.cat/oposicions/22524004"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 5.6,
-   "org": "Fundació Institut Català de Paleontologia Miquel Crusafont (ICP Miquel Crusafont)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic 3D",
-   "url": "https://cido.diba.cat/oposicions/22545264"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Research Support Technician for 2D-based optoelectronic device fabrication",
-   "url": "https://cido.diba.cat/oposicions/22553519"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Biologia Cel·lular, Fisiologia i Immunologia",
-   "url": "https://cido.diba.cat/oposicions/22604378"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Professor titular d'universitat per a l'Àrea de coneixement: Anatomia i Embriologia Humana (ATU01201)",
-   "url": "https://cido.diba.cat/oposicions/22469984"
-  },
-  {
    "end": "2026-12-10",
    "group": "C2",
    "kind": "Interí o temporal",
@@ -760,6 +694,17 @@
    "url": "https://cido.diba.cat/oposicions/22573223"
   },
   {
+   "end": "2026-12-23",
+   "group": "A",
+   "kind": "Laboral temporal",
+   "km": 3.1,
+   "org": "Institut de Física d'Altes Energies (IFAE)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Systems Engineer",
+   "url": "https://cido.diba.cat/oposicions/22632945"
+  },
+  {
    "end": "2026-12-24",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -1310,5 +1255,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-09T20:00:09+01:00"
+ "fetched": "2026-12-10T09:18:56+01:00"
 }

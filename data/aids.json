@@ -1998,7 +1998,7 @@
    },
    "941599": {
     "budget": 400000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2026-12-17",
     "id": "941599",
     "level": "AUTONOMICA",
@@ -2016,7 +2016,7 @@
    },
    "941791": {
     "budget": 30000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "",
     "id": "941791",
     "level": "ESTADO",
@@ -2507,7 +2507,7 @@
    },
    "944551": {
     "budget": 40000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-02-04",
     "id": "944551",
     "level": "ESTADO",
@@ -2525,7 +2525,7 @@
    },
    "944562": {
     "budget": 39000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-04",
     "id": "944562",
     "level": "ESTADO",
@@ -2543,7 +2543,7 @@
    },
    "944571": {
     "budget": 50000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2026-12-18",
     "id": "944571",
     "level": "ESTADO",
@@ -2561,7 +2561,7 @@
    },
    "944611": {
     "budget": 8256,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2026-12-22",
     "id": "944611",
     "level": "ESTADO",
@@ -2579,7 +2579,7 @@
    },
    "944613": {
     "budget": 18000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-15",
     "id": "944613",
     "level": "ESTADO",
@@ -2597,7 +2597,7 @@
    },
    "944624": {
     "budget": 45000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-15",
     "id": "944624",
     "level": "ESTADO",
@@ -2615,7 +2615,7 @@
    },
    "944626": {
     "budget": 70000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-08",
     "id": "944626",
     "level": "ESTADO",
@@ -2633,7 +2633,7 @@
    },
    "944631": {
     "budget": 30000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-04-23",
     "id": "944631",
     "level": "ESTADO",
@@ -2651,7 +2651,7 @@
    },
    "944636": {
     "budget": 21540,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-25",
     "id": "944636",
     "level": "ESTADO",
@@ -2669,7 +2669,7 @@
    },
    "944644": {
     "budget": 39400,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-29",
     "id": "944644",
     "level": "ESTADO",
@@ -2687,7 +2687,7 @@
    },
    "944663": {
     "budget": 20000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2026-12-15",
     "id": "944663",
     "level": "ESTADO",
@@ -2705,7 +2705,7 @@
    },
    "944669": {
     "budget": 20000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-31",
     "id": "944669",
     "level": "ESTADO",
@@ -2723,7 +2723,7 @@
    },
    "944671": {
     "budget": 30000000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-03-18",
     "id": "944671",
     "level": "ESTADO",
@@ -2741,7 +2741,7 @@
    },
    "944673": {
     "budget": 20872,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2026-12-31",
     "id": "944673",
     "level": "ESTADO",
@@ -2759,7 +2759,7 @@
    },
    "944683": {
     "budget": 30000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-15",
     "id": "944683",
     "level": "ESTADO",
@@ -2777,7 +2777,7 @@
    },
    "944743": {
     "budget": 300000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2026-12-22",
     "id": "944743",
     "level": "ESTADO",
@@ -2795,7 +2795,7 @@
    },
    "944809": {
     "budget": 800000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "",
     "id": "944809",
     "level": "ESTADO",
@@ -2813,7 +2813,7 @@
    },
    "944819": {
     "budget": 665000000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "",
     "id": "944819",
     "level": "ESTADO",
@@ -2831,7 +2831,7 @@
    },
    "944854": {
     "budget": 3000000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-29",
     "id": "944854",
     "level": "ESTADO",
@@ -3049,24 +3049,6 @@
      "business"
     ]
    },
-   "945390": {
-    "budget": 1817944,
-    "checked": "2026-12-05",
-    "end": "",
-    "id": "945390",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT D'EMPRESA I TREBALL  ",
-    "purpose": "Fomento del Empleo",
-    "received": "2026-11-27",
-    "region": "CATALUÑA",
-    "start": "2026-12-02",
-    "term": "05 Dies Hàbils",
-    "title": "Subvenciones para la financiación de planes de formación del ámbito de Cataluña dirigidos a la capacitación para el desarrollo de las funciones relacionadas con el diálogo social y la negociación colectiva",
-    "title_ca": "Subvencions per al finanament de plans de formació de l'àmbit de Catalunya adreats a la capacitació per al desenvolupament de les funcions relacionades amb el diàleg social i la negociació collectiva",
-    "who": [
-     "entities"
-    ]
-   },
    "945551": {
     "budget": 150000,
     "checked": "2026-12-07",
@@ -3162,7 +3144,7 @@
    },
    "946362": {
     "budget": 500000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-20",
     "id": "946362",
     "level": "AUTONOMICA",
@@ -3180,7 +3162,7 @@
    },
    "946400": {
     "budget": 98000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-25",
     "id": "946400",
     "level": "AUTONOMICA",
@@ -3188,7 +3170,7 @@
     "purpose": "Educación",
     "received": "2026-12-02",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-10",
     "term": "",
     "title": "Convocatoria de ayudas al estudiantado universitario de centros adscritos (ACA 2026-2027)",
     "title_ca": "Convocatòria d'ajuts a l'estudiantat universitari de centres adscrits (ACA 2026-2027)",
@@ -3198,7 +3180,7 @@
    },
    "946404": {
     "budget": 3000000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-03-01",
     "id": "946404",
     "level": "AUTONOMICA",
@@ -3216,7 +3198,7 @@
    },
    "946472": {
     "budget": 1948487.2,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-20",
     "id": "946472",
     "level": "AUTONOMICA",
@@ -3224,7 +3206,7 @@
     "purpose": "Investigación, desarrollo e innovación",
     "received": "2026-12-02",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-10",
     "term": "",
     "title": "Convocatoria derivada de las bases reguladoras de las ayudas BEATRIU DE PINÓS - CATALUNYA TALENT BRIDGE (BP-TB 2026) para incorporar personal investigador posdoctoral proveniente de Estados Unidos de América",
     "title_ca": "Convocatòria derivada de les bases reguladores dels ajuts BEATRIU DE PINÓS - CATALUNYA TALENT BRIDGE (BP-TB 2026) per incorporar personal investigador postdoctoral provinent dels Estats Units d’Amèrica",
@@ -3381,12 +3363,6 @@
    }
   },
   "closed": [
-   "873570",
-   "873573",
-   "873607",
-   "873685",
-   "873686",
-   "873694",
    "873898",
    "873915",
    "873991",
@@ -5290,6 +5266,7 @@
    "944853",
    "945086",
    "945255",
+   "945390",
    "945392",
    "945397",
    "945513",
@@ -5373,5 +5350,5 @@
    "947540"
   ]
  },
- "fetched": "2026-12-09T20:00:09+01:00"
+ "fetched": "2026-12-10T09:18:56+01:00"
 }

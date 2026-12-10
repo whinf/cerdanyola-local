@@ -1,6 +1,32 @@
 {
  "data": [
   {
+   "company": "Empresa de servicios Auxiliares",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-10",
+   "hours": "Jornada parcial (80 hores - jornada mensual)",
+   "salary": [
+    1000,
+    1300
+   ],
+   "title": "Auxiliar de servicios cerdanyola 1/2 jornada (h/d)",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330403"
+  },
+  {
+   "company": "Mimmng Mantenimiento Sl.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-10",
+   "hours": "Jornada completa",
+   "salary": [
+    2300,
+    2750
+   ],
+   "title": "Técnico/a mantenimiento industrial – montaje, cableado y automatización (h/d)",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330409"
+  },
+  {
    "company": "COOPERATIVA DOBLE VIA SCCL",
    "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-12-09",
@@ -359,6 +385,19 @@
    "title": "Tècnic/a d'administració",
    "town": "CERDANYOLA DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326669"
+  },
+  {
+   "company": "Ferronol Servicio Integral S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-10",
+   "hours": "Jornada completa",
+   "salary": [
+    1600,
+    2000
+   ],
+   "title": "Controladors/es d'accessos amb prl 60h",
+   "town": "RIPOLLET",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330404"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -1838,5 +1877,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326682"
   }
  ],
- "fetched": "2026-12-09T20:00:09+01:00"
+ "fetched": "2026-12-10T09:18:56+01:00"
 }

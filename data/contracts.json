@@ -5603,21 +5603,6 @@
    ]
   },
   {
-   "amount": 605000.0,
-   "date": "2025-11-04",
-   "deadline": "2025-09-05T08:48",
-   "id": "11061850/CONTR-91/2025",
-   "lots": 0,
-   "organ": "Universitat Autònoma de Barcelona",
-   "phase": "Formalització",
-   "title": "Subministrament, instal·lació i posada en funcionament d’un difractòmetre multipropòsit amb microfont integrada per a aplicacions avançades d’anàlisi de materials destinat al Servei de Microscòpia i Difracció de Raigs X de la Universitat Au",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/940dbb7f-65ae-48cc-9bfd-3bd89e7bf3cc/300607107",
-   "winners": [
-    "BRUKER ESPAÑOLA S.A"
-   ]
-  },
-  {
    "amount": 3000000.0,
    "date": "2025-09-02",
    "deadline": "2029-10-01T17:00",
@@ -5644,5 +5629,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-09T20:00:09+01:00"
+ "fetched": "2026-12-10T09:18:56+01:00"
 }
