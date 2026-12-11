@@ -1,6 +1,91 @@
 {
  "data": [
   {
+   "amount": 46914.56,
+   "date": "2026-12-09",
+   "deadline": "2026-11-20T14:00",
+   "id": "23584847/CUCDCV-2027-3",
+   "lots": 0,
+   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Consultoria per a la gestió del Gestor de Mobilitat del PDU",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/48da3862-8a75-4649-b141-408c41c0ef19/300964098",
+   "winners": []
+  },
+  {
+   "amount": 828219.25,
+   "date": "2026-12-09",
+   "deadline": "2026-09-28T12:00",
+   "id": "23584847/CUCDCV-2027-2",
+   "lots": 0,
+   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Redacció del Projecte i DO, CSS i DA Projecte Urb. E2",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/7a04d701-5123-4d42-88c4-0156146fe879/300957310",
+   "winners": []
+  },
+  {
+   "amount": 11400.0,
+   "date": "2026-12-09",
+   "deadline": "2026-04-15T14:00",
+   "id": "16138154/154/2026/0001",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Medicina del treball",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/7391ba71-0db3-473e-9fc9-c9691d49a8d0/300964337",
+   "winners": [
+    "VITALY HEALTH SERVICES, SL"
+   ]
+  },
+  {
+   "amount": 279291.54,
+   "date": "2026-12-09",
+   "deadline": "2025-12-04T14:00",
+   "id": "16138154/153/2025/0023",
+   "lots": 6,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Formalització",
+   "title": "Subministrament de nou vehicles per diferents serveis municipals, mitjançant sis lots",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d17362d0-fdf6-425b-8761-4fb4a9b44075/300928718",
+   "winners": [
+    "LOWOL IBERIA, SL",
+    "D. L. STARBAIX, SL",
+    "TECNICAS Y SERVICIOS DE AUTOMOCION, SA",
+    "INQUIETO MOVING ATTITUDE, SL"
+   ]
+  },
+  {
+   "amount": 540284.02,
+   "date": "2026-12-09",
+   "deadline": "2026-01-28T14:00",
+   "id": "16138154/151/2025/0013",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Anul·lació",
+   "title": "Obres pistes esportives exteriors trasllat del ZEM Montflorit al Centre Direccional.",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/9b76faf3-de39-4468-a354-80c51c15577f/300963997",
+   "winners": []
+  },
+  {
+   "amount": 55000.0,
+   "date": "2026-12-09",
+   "deadline": "2027-01-08T13:00",
+   "id": "11061850/CONTR-72/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Anunci de licitació",
+   "title": "Servei d’organització i gestió logística de l’esdeveniment MEMEnginy 2027 organitzat per l’Escola d’Enginyeria de la Universitat Autònoma de Barcelona",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/58bf3cfb-1157-41c3-b85c-3a8f63ec79ab/300964725",
+   "winners": []
+  },
+  {
    "amount": 65402.04,
    "date": "2026-12-07",
    "deadline": "2026-04-30T14:00",
@@ -13,21 +98,6 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/f73cd9f5-0e64-4307-80df-4368366dfc4f/300963463",
    "winners": [
     "FUNDACIÓ LAFACT FACTORIA SOCIAL DE TERRASSA"
-   ]
-  },
-  {
-   "amount": 74718.72,
-   "date": "2026-12-07",
-   "deadline": "2025-12-04T14:00",
-   "id": "16138154/153/2025/0023",
-   "lots": 6,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Formalització",
-   "title": "Subministrament de nou vehicles per diferents serveis municipals, mitjançant sis lots",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d17362d0-fdf6-425b-8761-4fb4a9b44075/300963287",
-   "winners": [
-    "D. L. STARBAIX, SL"
    ]
   },
   {
@@ -523,19 +593,6 @@
    "winners": [
     "PKF ATTEST ITC, S.L."
    ]
-  },
-  {
-   "amount": 828219.25,
-   "date": "2026-11-24",
-   "deadline": "2026-09-28T12:00",
-   "id": "23584847/CUCDCV-2027-2",
-   "lots": 0,
-   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Redacció del Projecte i DO, CSS i DA Projecte Urb. E2",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/7a04d701-5123-4d42-88c4-0156146fe879/300949490",
-   "winners": []
   },
   {
    "amount": 104850.0,
@@ -1221,19 +1278,6 @@
     "FUNBRAIN, SL",
     "ASSOCIACIO PLASTICFREEWARE"
    ]
-  },
-  {
-   "amount": 46914.56,
-   "date": "2026-10-30",
-   "deadline": "2026-11-20T14:00",
-   "id": "23584847/CUCDCV-2027-3",
-   "lots": 0,
-   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Consultoria per a la gestió del Gestor de Mobilitat del PDU",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/48da3862-8a75-4649-b141-408c41c0ef19/300924506",
-   "winners": []
   },
   {
    "amount": 39500.0,
@@ -3929,19 +3973,6 @@
    "winners": []
   },
   {
-   "amount": 63100.0,
-   "date": "2026-04-21",
-   "deadline": "2026-04-15T14:00",
-   "id": "16138154/154/2026/0001",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Medicina del treball",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/7391ba71-0db3-473e-9fc9-c9691d49a8d0/300753976",
-   "winners": []
-  },
-  {
    "amount": 63732.13,
    "date": "2026-04-15",
    "deadline": "2026-01-14T13:00",
@@ -4088,19 +4119,6 @@
    "winners": [
     "SOLUCIONES TÉCNICAS DEL METAL, SLU"
    ]
-  },
-  {
-   "amount": 540284.02,
-   "date": "2026-03-26",
-   "deadline": "2026-01-28T14:00",
-   "id": "16138154/151/2025/0013",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Obres pistes esportives exteriors trasllat del ZEM Montflorit al Centre Direccional.",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/9b76faf3-de39-4468-a354-80c51c15577f/300733257",
-   "winners": []
   },
   {
    "amount": 411340.36,
@@ -5560,49 +5578,6 @@
    ]
   },
   {
-   "amount": 32003.02,
-   "date": "2025-11-05",
-   "deadline": "2025-09-23T14:00",
-   "id": "16138154/153/2024/0029",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Anul·lació",
-   "title": "Subministrament i la instal·lació WIFI masia de Can Serraparera",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/dc667b6a-acc4-4099-845d-9464abc69a11/300608959",
-   "winners": []
-  },
-  {
-   "amount": 94003.2,
-   "date": "2025-11-05",
-   "deadline": "2025-09-05T13:00",
-   "id": "11061850/CONTR-89/2025",
-   "lots": 0,
-   "organ": "Universitat Autònoma de Barcelona",
-   "phase": "Formalització",
-   "title": "Servei d’anàlisi genòmica de mostres de la raça bovina “Bruna dels Pirineus” mitjançant la plataforma “Gene Titan® Affymetrix” i l’aplicació de microarrays “Axiom®ovine Genotyping v3 Array” per al projecte PASTORCLIM on participa la Univers",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/302c74b4-ee6b-4d42-80ec-3d7d96b5309c/300608433",
-   "winners": [
-    "XENETICA FONTAO SA"
-   ]
-  },
-  {
-   "amount": 179553.15,
-   "date": "2025-11-05",
-   "deadline": "2025-02-11T13:00",
-   "id": "11061850/CONTR-113/2024",
-   "lots": 0,
-   "organ": "Universitat Autònoma de Barcelona",
-   "phase": "Formalització",
-   "title": "Contracte de serveis per a la realització dels treballs d’assistència tècnica per a la redacció del Pla Director Urbanístic del Campus Universitari de la Universitat Autònoma de Barcelona",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/56b1b1ab-86a4-4e45-b2f8-dce0f621b9c0/300609126",
-   "winners": [
-    "UTE UAB- JORNETLLOPPASTOR - PERE SOLÀ I BUSQUETS - IGREMAP"
-   ]
-  },
-  {
    "amount": 3000000.0,
    "date": "2025-09-02",
    "deadline": "2029-10-01T17:00",
@@ -5629,5 +5604,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-10T09:18:56+01:00"
+ "fetched": "2026-12-11T05:26:50+01:00"
 }

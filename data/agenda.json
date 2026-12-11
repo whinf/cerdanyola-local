@@ -103,36 +103,6 @@
    },
    {
     "category": "",
-    "end": "2026-12-10",
-    "place": "Sala Cinema UAB",
-    "source": "uab",
-    "start": "2026-12-10",
-    "time": "12:00",
-    "title": "Projecció del documental \"Naza\", dirigida per Yuval Abraham i Rachel Szor",
-    "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/projeccio-del-documental-naza-dirigida-per-yuval-abraham-i-rachel-szor-1345828727816.html?detid=1346010785217"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-10",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-10",
-    "time": "18:30",
-    "title": "Tertúlia filosòfica",
-    "url": "https://www.cerdanyola.cat/agenda/tertulia-filosofica-31"
-   },
-   {
-    "category": "Cinema",
-    "end": "2026-12-10",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-10",
-    "time": "20:30",
-    "title": "Cinema: Un món fràgil i meravellós",
-    "url": "https://www.cerdanyola.cat/agenda/cinema-un-mon-fragil-i-meravellos"
-   },
-   {
-    "category": "",
     "end": "2026-12-11",
     "place": "Sala Cinema UAB",
     "source": "uab",
@@ -140,6 +110,16 @@
     "time": "11:15",
     "title": "Projecció del documental \"Visages villages\", d'Agnès Varda i Jean René",
     "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/projeccio-del-documental-visages-villages-d-agnes-varda-i-jean-rene-1345828727816.html?detid=1346010786298"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2026-12-13",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-11",
+    "time": "17:00",
+    "title": "Trenet de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-4"
    },
    {
     "category": "Infància",
@@ -173,13 +153,23 @@
    },
    {
     "category": "Festes populars",
-    "end": "2026-12-12",
+    "end": "2026-12-11",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-11",
     "time": "21:00",
     "title": "Festival KM0",
     "url": "https://www.cerdanyola.cat/agenda/festival-km0-1"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-12",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-12",
+    "time": "10:00",
+    "title": "Tallers creatius al Domo del Parc de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/tallers-creatius-al-domo-del-parc-de-nadal"
    },
    {
     "category": "Fires i mercats",
@@ -200,6 +190,16 @@
     "time": "12:00",
     "title": "Petit Empíric. Espectacle familiar 'Missió setciències'",
     "url": "https://www.cerdanyola.cat/agenda/petit-empiric-espectacle-familiar-missio-setciencies"
+   },
+   {
+    "category": "Esports",
+    "end": "2026-12-12",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-12",
+    "time": "17:00",
+    "title": "Partits solidaris d'Hoquei femení i masculí",
+    "url": "https://www.cerdanyola.cat/agenda/partits-solidaris-dhoquei-femeni-i-masculi"
    },
    {
     "category": "Teatre i dansa",
@@ -230,6 +230,16 @@
     "time": "11:00",
     "title": "Tardor Solidària: Jornada 'Relats compartits'",
     "url": "https://www.cerdanyola.cat/agenda/tardor-solidaria-jornada-relats-compartits-1"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2026-12-13",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-13",
+    "time": "11:00",
+    "title": "Una Nit d'Il·lusió per a Tothom i Vermut Solidari a Canaletes",
+    "url": "https://www.cerdanyola.cat/agenda/una-nit-dillusio-tothom-i-vermut-solidari-canaletes-0"
    },
    {
     "category": "Altres activitats",
@@ -272,6 +282,16 @@
     "url": "https://www.cerdanyola.cat/agenda/gran-espectacle-de-nadal-concert-pica-pica"
    },
    {
+    "category": "Infància",
+    "end": "2026-12-14",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-14",
+    "time": "18:00",
+    "title": "Taller infantil 'Laboratori de sorpreses científiques'",
+    "url": "https://www.cerdanyola.cat/agenda/taller-infantil-laboratori-de-sorpreses-cientifiques"
+   },
+   {
     "category": "Cursos i tallers",
     "end": "2026-12-14",
     "place": "",
@@ -290,6 +310,16 @@
     "time": "15:00",
     "title": "Projecció del film Gladiator, de Ridley Scott (2000)",
     "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/projeccio-del-film-gladiator-de-ridley-scott-2000-1345828727816.html?detid=1346000387117"
+   },
+   {
+    "category": "",
+    "end": "2026-12-16",
+    "place": "Sala Cinema UAB",
+    "source": "uab",
+    "start": "2026-12-16",
+    "time": "15:00",
+    "title": "Projecció del documental \"El evangelio de la revolución\"",
+    "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/projeccio-del-documental-el-evangelio-de-la-revolucion-1345828727816.html?detid=1346011307278"
    },
    {
     "category": "Actes literaris",
@@ -320,6 +350,16 @@
     "time": "18:30",
     "title": "Trobada de Nadal",
     "url": "https://afocer.cat/event/trobada-de-nadal-2/"
+   },
+   {
+    "category": "Actes literaris",
+    "end": "2026-12-17",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-17",
+    "time": "19:00",
+    "title": "Cafè amb lletres amb Oriol Mitjà",
+    "url": "https://www.cerdanyola.cat/agenda/cafe-amb-lletres-amb-oriol-mitja"
    },
    {
     "category": "",
@@ -372,6 +412,26 @@
     "url": "https://www.cerdanyola.cat/agenda/una-nit-dillusio-tothom-als-mercats-municipals-7"
    },
    {
+    "category": "Infància",
+    "end": "2026-12-18",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-18",
+    "time": "17:30",
+    "title": "Hora dels nadons",
+    "url": "https://www.cerdanyola.cat/agenda/hora-dels-nadons-0"
+   },
+   {
+    "category": "Activitats del Servei de Patrimoni",
+    "end": "2026-12-18",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-18",
+    "time": "18:00",
+    "title": "XXII Camí de Justícia",
+    "url": "https://www.cerdanyola.cat/agenda/xxii-cami-de-justicia"
+   },
+   {
     "category": "Teatre i dansa",
     "end": "2026-12-18",
     "free": false,
@@ -381,6 +441,16 @@
     "time": "20 h",
     "title": "Loop",
     "url": ""
+   },
+   {
+    "category": "Teatre i dansa",
+    "end": "2026-12-18",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-18",
+    "time": "20:00",
+    "title": "Monòleg 'Los hijos adolescentes'",
+    "url": "https://www.cerdanyola.cat/agenda/monoleg-los-hijos-adolescentes"
    },
    {
     "category": "",
@@ -401,6 +471,76 @@
     "time": "17:00",
     "title": "Espectacle de Dansa i Gimnàstica Rítmica",
     "url": "https://www.cerdanyola.cat/agenda/espectacle-de-dansa-i-gimnastica-ritmica"
+   },
+   {
+    "category": "Música",
+    "end": "2026-12-19",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-19",
+    "time": "19:00",
+    "title": "'Noche de Villancicos' a la Casa de Andalucía",
+    "url": "https://www.cerdanyola.cat/agenda/noche-de-villancicos-la-casa-de-andalucia-0"
+   },
+   {
+    "category": "Música",
+    "end": "2026-12-19",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-19",
+    "time": "19:00",
+    "title": "Concert de Nadal amb la Banda i la Coral de l’AMCV",
+    "url": "https://www.cerdanyola.cat/agenda/concert-de-nadal-amb-la-banda-i-la-coral-de-lamcv"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-20",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-20",
+    "time": "11:00",
+    "title": "Espectacle familiar 'Toc, Toc! Qui hi ha?'",
+    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-toc-toc-qui-hi-ha"
+   },
+   {
+    "category": "Activitats del Servei de Patrimoni",
+    "end": "2026-12-20",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-20",
+    "time": "12:00",
+    "title": "Itinerari Modernista",
+    "url": "https://www.cerdanyola.cat/agenda/itinerari-modernista-0"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2026-12-20",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-20",
+    "time": "12:00",
+    "title": "Vermut Solidari musical",
+    "url": "https://www.cerdanyola.cat/agenda/vermut-solidari-musical"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2026-12-20",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-20",
+    "time": "15:00",
+    "title": "'Sardanyoelada' Solidària",
+    "url": "https://www.cerdanyola.cat/agenda/sardanyoelada-solidaria-0"
+   },
+   {
+    "category": "Música",
+    "end": "2026-12-20",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-20",
+    "time": "19:00",
+    "title": "Concert 'Bratia Extravaganza' amb la Jove Orquestra de Cerdanyola i Bratia",
+    "url": "https://www.cerdanyola.cat/agenda/concert-bratia-extravaganza-amb-la-jove-orquestra-de-cerdanyola-i-bratia"
    },
    {
     "category": "Altres activitats",
@@ -720,5 +860,5 @@
    }
   ]
  },
- "fetched": "2026-12-10T09:18:56+01:00"
+ "fetched": "2026-12-11T05:26:50+01:00"
 }
