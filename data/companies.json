@@ -2,6 +2,24 @@
  "data": {
   "events": [
    {
+    "activity": "Promocion inmobiliaria. compraventa e intermediacion de toda clase de fincas rusticas y urbanas, rehabilitacion,…",
+    "capital": 3000.0,
+    "date": "2026-12-11",
+    "id": "2026-12-11-557395-new",
+    "kind": "new",
+    "name": "KARMAS ELITE EQUITY S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-236-08"
+   },
+   {
+    "activity": "Administracion, gestion y explotacion de toda clase de bienes inmuebles, propios o de terceros, destinados al…",
+    "capital": 3000.0,
+    "date": "2026-12-11",
+    "id": "2026-12-11-557230-new",
+    "kind": "new",
+    "name": "TRES MARIAS JC S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-236-08"
+   },
+   {
     "date": "2026-12-10",
     "id": "2026-12-10-554964-moved_in",
     "kind": "moved_in",
@@ -744,13 +762,15 @@
    "B 667215": "CALMA DE MAR 2026 S.L.",
    "B 667670": "PARC CENTRAL MONTFLORIT S.L.",
    "B 667676": "MARKHOR INTERIORES S.L.",
+   "B 667954": "TRES MARIAS JC S.L.",
+   "B 667974": "KARMAS ELITE EQUITY S.L.",
    "B 69842": "TORRAGABE SA",
    "B 7054": "XR 66 SA",
    "B 9475": "ESTRUCTURAS Y OBRAS CERDANYOLA SA",
    "B 96163": "OLIMPIC CHUS SL"
   },
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "since": "2025-10-25"
  },
- "fetched": "2026-12-11T05:26:50+01:00"
+ "fetched": "2026-12-11T23:00:22+01:00"
 }

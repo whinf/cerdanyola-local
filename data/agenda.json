@@ -3,36 +3,6 @@
   "events": [
    {
     "category": "",
-    "end": "2026-12-30",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-09-30",
-    "time": "18:30",
-    "title": "Tardor Solidària 2026",
-    "url": "https://www.cerdanyola.cat/agenda/tardor-solidaria-2026"
-   },
-   {
-    "category": "",
-    "end": "2027-06-30",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-10-09",
-    "time": "08:00",
-    "title": "Sala de lectura i estudi a l'Ateneu",
-    "url": "https://www.cerdanyola.cat/agenda/sala-de-lectura-i-estudi-lateneu"
-   },
-   {
-    "category": "",
-    "end": "2026-12-17",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-10-09",
-    "time": "17:00",
-    "title": "Mes de la Salut Mental a Cerdanyola",
-    "url": "https://www.cerdanyola.cat/agenda/mes-de-la-salut-mental-cerdanyola-1"
-   },
-   {
-    "category": "",
     "end": "2026-12-17",
     "place": "",
     "source": "ajuntament",
@@ -112,7 +82,17 @@
     "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/projeccio-del-documental-visages-villages-d-agnes-varda-i-jean-rene-1345828727816.html?detid=1346010786298"
    },
    {
-    "category": "Altres activitats",
+    "category": "",
+    "end": "2026-12-13",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-11",
+    "time": "17:00",
+    "title": "El Laboratori de la Fada Alba",
+    "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-3"
+   },
+   {
+    "category": "",
     "end": "2026-12-13",
     "place": "",
     "source": "ajuntament",
@@ -152,8 +132,8 @@
     "url": "https://www.cerdanyola.cat/agenda/tallers-aula-de-cuina-del-mercat-de-les-fontetes-2"
    },
    {
-    "category": "Festes populars",
-    "end": "2026-12-11",
+    "category": "",
+    "end": "2026-12-12",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-11",
@@ -860,5 +840,5 @@
    }
   ]
  },
- "fetched": "2026-12-11T05:26:50+01:00"
+ "fetched": "2026-12-11T23:00:22+01:00"
 }

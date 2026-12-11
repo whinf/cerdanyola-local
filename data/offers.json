@@ -117,19 +117,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329884"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1781,
-    1781
-   ],
-   "title": "Encarregat/ada de fabricació de productes tèxtils (ref:33562)",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633562"
-  },
-  {
    "company": "Radan Desinfecciones Técnicas SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-26",
@@ -529,6 +516,84 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327233"
   },
   {
+   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1900,
+    2500
+   ],
+   "title": "Técnico/a prl + gestión de personas",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330526"
+  },
+  {
+   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    2500,
+    3500
+   ],
+   "title": "Técnico/a de costes (sector industrial)",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330547"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1680,
+    1680
+   ],
+   "title": "5 cambrers/eres",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634582"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1650,
+    1650
+   ],
+   "title": "5 ajudants/es de cuina",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634630"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1650,
+    1650
+   ],
+   "title": "5 ajudants/es de cambrers/eres",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634616"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1680,
+    1680
+   ],
+   "title": "5 cuiners/eres",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634623"
+  },
+  {
    "company": "Mimmng Mantenimiento Sl.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-10",
@@ -591,19 +656,6 @@
    "title": "Conductor/a maquinista d'excavadora",
    "town": "MONTCADA I REIXAC",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633697"
-  },
-  {
-   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
-   "contract": "Contracte laboral temporal (12 mesos)",
-   "date": "2026-11-27",
-   "hours": "Jornada completa",
-   "salary": [
-    1800,
-    2100
-   ],
-   "title": "Operarios/as produccion sector alimentacion",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329780"
   },
   {
    "company": "CASADEVALL BARCELONA SA",
@@ -708,19 +760,6 @@
    "title": "Tallerista de cocina (h/d)",
    "town": "MONTCADA I REIXAC",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329175"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-18",
-   "hours": "Jornada completa",
-   "salary": [
-    1700,
-    1700
-   ],
-   "title": "Operari/operària muntage de cobertes metàl·liques",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632410"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -955,6 +994,19 @@
    "title": "Tecnics/tecniques en manteniment mecànic",
    "town": "MONTCADA I REIXAC",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630082"
+  },
+  {
+   "company": "Nascor Formación SLU",
+   "contract": "Contracte laboral temporal (4 mesos)",
+   "date": "2026-12-11",
+   "hours": "Jornada parcial matí (2 hores - fix i periòdic de caràcter discontinu)",
+   "salary": [
+    100,
+    100
+   ],
+   "title": "Docent de mòbil i tablet (h/d)",
+   "town": "BADIA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330517"
   },
   {
    "company": "",
@@ -1282,6 +1334,71 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630634"
   },
   {
+   "company": "GROWING UP HR SL",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1500,
+    1500
+   ],
+   "title": "Recepcionista restaurant events.213 (h/d)",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330507"
+  },
+  {
+   "company": "Empresa del sector de Recursos Humans",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    2000,
+    2000
+   ],
+   "title": "Cuiner/a alta restauració- 148",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330554"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1800,
+    1800
+   ],
+   "title": "Tècnic/a superior en comptabilitat i/o finances_34521",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634521"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    2500,
+    2500
+   ],
+   "title": "Enginyer/a de planificació i producció_34579",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634579"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1900,
+    1900
+   ],
+   "title": "Tècnic/a superior en organització i administració d'empreses, en general_34516",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634516"
+  },
+  {
    "company": "TENO CATERING",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-10",
@@ -1582,19 +1699,6 @@
   {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
-   "date": "2026-11-26",
-   "hours": "Jornada completa",
-   "salary": [
-    1807,
-    1807
-   ],
-   "title": "Digital operations specialist_33061",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633061"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
    "date": "2026-11-24",
    "hours": "Jornada completa",
    "salary": [
@@ -1749,19 +1853,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328316"
   },
   {
-   "company": "Empresa del sector de Recursos Humans",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-03",
-   "hours": "Jornada completa",
-   "salary": [
-    2000,
-    2600
-   ],
-   "title": "148.cuiner/a alta restauració",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328127"
-  },
-  {
    "company": "CRIT INTERIM ESPAÑA ETT,SL",
    "contract": "Contracte laboral temporal (3 mesos)",
    "date": "2026-10-29",
@@ -1889,5 +1980,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326682"
   }
  ],
- "fetched": "2026-12-11T05:26:50+01:00"
+ "fetched": "2026-12-11T23:00:22+01:00"
 }

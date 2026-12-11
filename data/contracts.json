@@ -1,6 +1,94 @@
 {
  "data": [
   {
+   "amount": 116280.0,
+   "date": "2026-12-10",
+   "deadline": "",
+   "id": "16138154/154/2026/0046",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Contracte basat en l'acord marc de serveis de consultoria per a la preparació i tramitació de subvencions amb destinació als ens locals de Catalunya.",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c7ebe2e4-771c-4703-bf41-605799517d24/300966195",
+   "winners": [
+    "ISERVEIS EINSTIC, SL"
+   ]
+  },
+  {
+   "amount": 144799.86,
+   "date": "2026-12-10",
+   "deadline": "",
+   "id": "16138154/154/2025/0050",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Contracte basat en l'acord marc d'obres redacció de projectes i direcció d'obra amb destinació entitats locals de Catalunya.",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/b86f1381-76bb-47f1-afce-9a326e92d987/300966209",
+   "winners": [
+    "UTE ICC-T24"
+   ]
+  },
+  {
+   "amount": 5445.72,
+   "date": "2026-12-10",
+   "deadline": "",
+   "id": "16138154/153/2026/0034",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Contracte basat en l'acord marc de subministrament de parcs infantils i mobiliari a espais púbics a les entitats locals de Catalunya.",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/cd464076-c42a-4f7e-9c33-0f4aed487257/300948815",
+   "winners": [
+    "BENITO URBAN, SLU"
+   ]
+  },
+  {
+   "amount": 44581.74,
+   "date": "2026-12-10",
+   "deadline": "",
+   "id": "16138154/153/2026/0033",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Contracte basat en l'acord marc de subministrament de parcs infantils i mobiliari per a espais públics amb destinació a les entitats locals de Catalunya.",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a534932a-0811-46b6-a241-e6a96bd2ea4d/300966422",
+   "winners": [
+    "BENITO URBAN, SLU"
+   ]
+  },
+  {
+   "amount": 1652793.0,
+   "date": "2026-12-10",
+   "deadline": "2027-01-15T13:00",
+   "id": "11061850/CONTR-70/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Anunci de licitació",
+   "title": "Subministrament, instal·lació i posada en funcionament d’un microscopi electrònic de transmissió de 200kv amb canó d’emissió de camp fred destinat al Servei de Microscòpia i Difracció de Raigs X (SMiDRX) de la Universitat Autònoma de Barcel",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/db01ca0c-0859-425e-8033-34cc96b1b2e7/300964227",
+   "winners": []
+  },
+  {
+   "amount": 79798.0,
+   "date": "2026-12-10",
+   "deadline": "2026-11-02T09:08",
+   "id": "11061850/CONTR-46/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Adjudicació",
+   "title": "Subministrament de l’equip de genotipat Open Array Quantstudio 12KFlex amb Accufill per al Departament de Ciència Animal i dels Aliments",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/02906eb4-6866-47b0-b720-4f769040dbf8/300965552",
+   "winners": [
+    "Life Technologies SA"
+   ]
+  },
+  {
    "amount": 46914.56,
    "date": "2026-12-09",
    "deadline": "2026-11-20T14:00",
@@ -5604,5 +5692,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-11T05:26:50+01:00"
+ "fetched": "2026-12-11T23:00:22+01:00"
 }

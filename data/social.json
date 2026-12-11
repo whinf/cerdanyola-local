@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2533
+    "views": 2537
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 1829
+    "views": 1859
    },
    {
     "channel": "propera-parada",
@@ -103,7 +103,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 565
+    "views": 566
    },
    {
     "channel": "propera-parada",
@@ -119,15 +119,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 403
-   },
-   {
-    "channel": "uab",
-    "id": "DBbKEqIVuSo",
-    "published": "2026-11-03",
-    "short": false,
-    "title": "2a Jornada de Ciència Oberta",
-    "views": 379
+    "views": 408
    },
    {
     "channel": "alba",
@@ -151,7 +143,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Tots els camins portaven a Roma? La xarxa que va transformar un imperi - Veus UAB",
-    "views": 201
+    "views": 203
    },
    {
     "channel": "ajuntament",
@@ -179,6 +171,14 @@
    },
    {
     "channel": "uab",
+    "id": "5GWHT7uI0dY",
+    "published": "2026-11-19",
+    "short": false,
+    "title": "La videomemoria de la UAB 2025/2026",
+    "views": 164
+   },
+   {
+    "channel": "uab",
     "id": "JtozSGtnTlU",
     "published": "2026-11-09",
     "short": false,
@@ -187,19 +187,11 @@
    },
    {
     "channel": "uab",
-    "id": "5GWHT7uI0dY",
-    "published": "2026-11-19",
-    "short": false,
-    "title": "La videomemoria de la UAB 2025/2026",
-    "views": 160
-   },
-   {
-    "channel": "uab",
     "id": "jJVTQHpQGis",
     "published": "2026-11-09",
     "short": false,
     "title": "Promoure la pau en un món amb més guerres - Veus UAB",
-    "views": 151
+    "views": 152
    },
    {
     "channel": "uab",
@@ -215,7 +207,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Més enllà del primer esbós. Art, economia i el viatge d’una recerca - Veus UAB",
-    "views": 142
+    "views": 143
    },
    {
     "channel": "alba",
@@ -264,14 +256,6 @@
     "short": false,
     "title": "Todos hemos visto Torrente | 4x11 | Propera Parada",
     "views": 75
-   },
-   {
-    "channel": "uab",
-    "id": "TrYqmckkZnQ",
-    "published": "2026-11-04",
-    "short": true,
-    "title": "Mercat de pagès de la UAB!🧑‍🌾",
-    "views": 72
    },
    {
     "channel": "uab",
@@ -336,6 +320,14 @@
     "short": false,
     "title": "TVC28 - ESPORTS I ANUNCIS",
     "views": 37
+   },
+   {
+    "channel": "uab",
+    "id": "RIe5OdlDmAM",
+    "published": "2026-12-11",
+    "short": false,
+    "title": "Mirades UAB",
+    "views": 35
    },
    {
     "channel": "ajuntament",
@@ -426,6 +418,14 @@
     "views": 6
    },
    {
+    "channel": "uab",
+    "id": "ezKAYi8DU6c",
+    "published": "2026-12-11",
+    "short": false,
+    "title": "X Concert de Nadal de les Facultats i l'Escola de la UAB",
+    "views": 0
+   },
+   {
     "channel": "cerdanyola-fc",
     "id": "wB5pIMmn6C0",
     "published": "2026-12-08",
@@ -435,5 +435,5 @@
    }
   ]
  },
- "fetched": "2026-12-11T05:26:50+01:00"
+ "fetched": "2026-12-11T23:00:22+01:00"
 }
