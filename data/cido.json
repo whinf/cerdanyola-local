@@ -1,105 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-11",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.8,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Metge especialista en Cirurgia Maxil·lofacial",
-   "url": "https://cido.diba.cat/oposicions/22577538"
-  },
-  {
-   "end": "2026-12-11",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Data Manager - Titulat de Grau Superior",
-   "url": "https://cido.diba.cat/oposicions/22539605"
-  },
-  {
-   "end": "2026-12-11",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Digital Channels and Science Communication Officer",
-   "url": "https://cido.diba.cat/oposicions/22572565"
-  },
-  {
-   "end": "2026-12-11",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador distingit a l'Institut de Biotecnologia i de Biomedicina",
-   "url": "https://cido.diba.cat/oposicions/22605790"
-  },
-  {
-   "end": "2026-12-11",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador ordinari amb destinació al Departament de Geografia",
-   "url": "https://cido.diba.cat/oposicions/22609619"
-  },
-  {
-   "end": "2026-12-11",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador ordinari amb destinació al Departament de Geografia",
-   "url": "https://cido.diba.cat/oposicions/22614427"
-  },
-  {
-   "end": "2026-12-11",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Ciència i Tecnologia Ambientals",
-   "url": "https://cido.diba.cat/oposicions/22609760"
-  },
-  {
-   "end": "2026-12-11",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Física",
-   "url": "https://cido.diba.cat/oposicions/22609783"
-  },
-  {
-   "end": "2026-12-11",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Prehistòria",
-   "url": "https://cido.diba.cat/oposicions/22609817"
-  },
-  {
    "end": "2026-12-12",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -1343,5 +1244,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-11T23:00:22+01:00"
+ "fetched": "2026-12-12T21:47:15+01:00"
 }

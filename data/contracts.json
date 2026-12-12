@@ -1,6 +1,118 @@
 {
  "data": [
   {
+   "amount": 154785.0,
+   "date": "2026-12-11",
+   "deadline": "2026-12-28T14:00",
+   "id": "16138154/154/2026/0040",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Servei gestió punts liles",
+   "type": "Contracte de serveis especials (annex IV)",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/63181559-476a-4b41-903b-5a54620d4deb/300964789",
+   "winners": []
+  },
+  {
+   "amount": 358987.11,
+   "date": "2026-12-11",
+   "deadline": "2026-02-09T14:00",
+   "id": "16138154/154/2025/0039",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Servei manteniment xarxa i serveis TIC",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f1c1533a-9eca-440c-881a-ac0b10ee398e/300967457",
+   "winners": [
+    "SUMINISTROS, IMPORTACIONES Y MANTENIMIENTOS ELECTRÓNICOS, SAU"
+   ]
+  },
+  {
+   "amount": 448674.0,
+   "date": "2026-12-11",
+   "deadline": "2025-10-09T14:00",
+   "id": "16138154/154/2025/0015",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Servei d'Informació i Atenció a les Dones i persones LGTBI",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3c58e112-5b30-4eba-af89-83f758810523/300967493",
+   "winners": [
+    "DOBLE VIA (SERVEIS SOCIOEDUCATIUS), SCCL"
+   ]
+  },
+  {
+   "amount": 87315.85,
+   "date": "2026-12-11",
+   "deadline": "2026-12-31T14:00",
+   "id": "16138154/151/2026/0013",
+   "lots": 2,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Reforma dos habitatges edific av. sant Iscle 2",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c48cb312-2313-48d3-9289-9d003a8e15a7/300962368",
+   "winners": []
+  },
+  {
+   "amount": 24300.0,
+   "date": "2026-12-11",
+   "deadline": "2026-05-20T14:00",
+   "id": "11712474/4/2026",
+   "lots": 0,
+   "organ": "Fundació Universitat Autònoma de Barcelona MP",
+   "phase": "Formalització",
+   "title": "Contracte de serveis d’assessorament i assistència en matèria fiscal i comptable",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f197b3e8-01f6-44bc-bcd0-56bef542bb51/300965175",
+   "winners": [
+    "BERTRAN RIBERA ASESORES, SLP"
+   ]
+  },
+  {
+   "amount": 977353.42,
+   "date": "2026-12-11",
+   "deadline": "2027-01-14T13:00",
+   "id": "11061850/CONTR-60/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Anunci de licitació",
+   "title": "Obres d’impermeabilització i aïllament tèrmic per a la millora de l’estanquitat i eficiència energètica de les cobertes, Torres B5 Senar i Parell, Espines B5 Senar i Parell, Torres B7 Senar i Parell, Espina B7 Senar, Torre B9 Parell i Espin",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/95637f3d-3b45-4cf4-adfe-c2497cd50696/300967584",
+   "winners": []
+  },
+  {
+   "amount": 286298.01,
+   "date": "2026-12-11",
+   "deadline": "2027-01-15T13:00",
+   "id": "11061850/CONTR-59/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Anunci de licitació",
+   "title": "Subministrament, instal·lació i posada en marxa d’un equip extrusor de doble cargol per al Servei de Planta de Tecnologia dels Aliments de la Universitat Autònoma de Barcelona",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/06080e97-149c-4ad7-ba66-7f04a70fc2c3/300965740",
+   "winners": []
+  },
+  {
+   "amount": 65200.0,
+   "date": "2026-12-11",
+   "deadline": "2026-10-22T10:43",
+   "id": "11061850/CONTR-43/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Adjudicació",
+   "title": "Subministrament d’un sistema làser multifotó Chameleon Ultra II de polsos ultracurts remanufacturat.",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/df3ea60e-879a-4ae7-b049-58ae60673f63/300967041",
+   "winners": [
+    "COHERENT EUROPE B.V."
+   ]
+  },
+  {
    "amount": 116280.0,
    "date": "2026-12-10",
    "deadline": "",
@@ -1383,19 +1495,6 @@
    ]
   },
   {
-   "amount": 453264.98,
-   "date": "2026-10-30",
-   "deadline": "2025-10-09T14:00",
-   "id": "16138154/154/2025/0015",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Servei d'Informació i Atenció a les Dones i persones LGTBI",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3c58e112-5b30-4eba-af89-83f758810523/300924335",
-   "winners": []
-  },
-  {
    "amount": 45383.42,
    "date": "2026-10-29",
    "deadline": "2026-01-29T14:00",
@@ -1494,21 +1593,6 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/fa186bb0-5a07-4035-b0b9-79d3e8c87e47/300920016",
    "winners": [
     "R-MEDIA EVOLUTION TWF-C, SL"
-   ]
-  },
-  {
-   "amount": 24300.0,
-   "date": "2026-10-27",
-   "deadline": "2026-05-20T14:00",
-   "id": "11712474/4/2026",
-   "lots": 0,
-   "organ": "Fundació Universitat Autònoma de Barcelona MP",
-   "phase": "Adjudicació",
-   "title": "Contracte de serveis d’assessorament i assistència en matèria fiscal i comptable",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f197b3e8-01f6-44bc-bcd0-56bef542bb51/300918565",
-   "winners": [
-    "BERTRAN RIBERA ASESORES, SLP"
    ]
   },
   {
@@ -2008,19 +2092,6 @@
    "winners": [
     "AUDIEST AUDITORES, S.A.P."
    ]
-  },
-  {
-   "amount": 368203.74,
-   "date": "2026-10-02",
-   "deadline": "2026-02-09T14:00",
-   "id": "16138154/154/2025/0039",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Servei manteniment xarxa i serveis TIC",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f1c1533a-9eca-440c-881a-ac0b10ee398e/300898508",
-   "winners": []
   },
   {
    "amount": 30000.0,
@@ -5692,5 +5763,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-11T23:00:22+01:00"
+ "fetched": "2026-12-12T21:47:15+01:00"
 }

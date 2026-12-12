@@ -3,26 +3,6 @@
   "events": [
    {
     "category": "",
-    "end": "2026-12-17",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-11-14",
-    "time": "10:00",
-    "title": "Empíric Festival de Literatura i Ciència",
-    "url": "https://www.cerdanyola.cat/agenda/empiric-festival-de-literatura-i-ciencia-1"
-   },
-   {
-    "category": "",
-    "end": "2027-01-05",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-11-27",
-    "time": "08:00",
-    "title": "Nadal 2026",
-    "url": "https://www.cerdanyola.cat/agenda/nadal-2026"
-   },
-   {
-    "category": "",
     "end": "2027-01-10",
     "place": "",
     "source": "ajuntament",
@@ -73,16 +53,6 @@
    },
    {
     "category": "",
-    "end": "2026-12-11",
-    "place": "Sala Cinema UAB",
-    "source": "uab",
-    "start": "2026-12-11",
-    "time": "11:15",
-    "title": "Projecció del documental \"Visages villages\", d'Agnès Varda i Jean René",
-    "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/projeccio-del-documental-visages-villages-d-agnes-varda-i-jean-rene-1345828727816.html?detid=1346010786298"
-   },
-   {
-    "category": "",
     "end": "2026-12-13",
     "place": "",
     "source": "ajuntament",
@@ -102,36 +72,6 @@
     "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-4"
    },
    {
-    "category": "Infància",
-    "end": "2026-12-11",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-11",
-    "time": "17:30",
-    "title": "Xocolatada solidària 'Una Nit d'Il·lusió per a Tothom'",
-    "url": "https://www.cerdanyola.cat/agenda/xocolatada-solidaria-una-nit-dillusio-tothom-0"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-11",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-11",
-    "time": "18:00",
-    "title": "Taller infantil 'L'aventura del Nadal'",
-    "url": "https://www.cerdanyola.cat/agenda/taller-infantil-laventura-del-nadal"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-11",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-11",
-    "time": "18:00",
-    "title": "Tallers Aula de Cuina del Mercat de Les Fontetes",
-    "url": "https://www.cerdanyola.cat/agenda/tallers-aula-de-cuina-del-mercat-de-les-fontetes-2"
-   },
-   {
     "category": "",
     "end": "2026-12-12",
     "place": "",
@@ -142,8 +82,8 @@
     "url": "https://www.cerdanyola.cat/agenda/festival-km0-1"
    },
    {
-    "category": "Infància",
-    "end": "2026-12-12",
+    "category": "",
+    "end": "2026-12-13",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-12",
@@ -152,8 +92,8 @@
     "url": "https://www.cerdanyola.cat/agenda/tallers-creatius-al-domo-del-parc-de-nadal"
    },
    {
-    "category": "Fires i mercats",
-    "end": "2026-12-12",
+    "category": "",
+    "end": "2026-12-13",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-12",
@@ -654,6 +594,16 @@
    },
    {
     "category": "",
+    "end": "2027-03-10",
+    "place": "Ateneu de Cerdanyola",
+    "source": "afocer",
+    "start": "2027-02-03",
+    "time": "",
+    "title": "Taller Intel·ligència artificial aplicada a la fotografía amb Daniel Góngora",
+    "url": "https://afocer.cat/event/taller-intel%c2%b7ligencia-artificial-aplicada-a-la-fotografia-amb-daniel-gongora/"
+   },
+   {
+    "category": "",
     "end": "2027-02-11",
     "place": "Ateneu de Cerdanyola",
     "source": "afocer",
@@ -840,5 +790,5 @@
    }
   ]
  },
- "fetched": "2026-12-11T23:00:22+01:00"
+ "fetched": "2026-12-12T21:47:15+01:00"
 }

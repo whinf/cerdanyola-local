@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2537
+    "views": 2552
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 1859
+    "views": 1904
    },
    {
     "channel": "propera-parada",
@@ -63,7 +63,7 @@
     "published": "2026-03-10",
     "short": true,
     "title": "Envía esta canción a tu amigo que apuesta por el Barça 🤑💙❤️",
-    "views": 1621
+    "views": 1622
    },
    {
     "channel": "propera-parada",
@@ -79,7 +79,7 @@
     "published": "2026-11-07",
     "short": false,
     "title": "XVIII Cerimònia de lliurament de títols de doctor/a i de premis extraordinaris de doctorat",
-    "views": 856
+    "views": 859
    },
    {
     "channel": "alba",
@@ -119,7 +119,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 408
+    "views": 410
    },
    {
     "channel": "alba",
@@ -159,7 +159,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Noves formes de radioteràpia: més enllà de la dosi - Veus UAB",
-    "views": 182
+    "views": 184
    },
    {
     "channel": "uab",
@@ -175,7 +175,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 164
+    "views": 166
    },
    {
     "channel": "uab",
@@ -247,7 +247,7 @@
     "published": "2026-06-18",
     "short": false,
     "title": "Casal Popular LA FLAMA: Papa Lleó XIV | 4x15 | Propera Parada",
-    "views": 86
+    "views": 87
    },
    {
     "channel": "propera-parada",
@@ -263,7 +263,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Bacteris adormits sobre el metall. Per què algunes infeccions són tan difícils de curar? - Veus UAB",
-    "views": 60
+    "views": 61
    },
    {
     "channel": "alba",
@@ -306,6 +306,14 @@
     "views": 51
    },
    {
+    "channel": "uab",
+    "id": "RIe5OdlDmAM",
+    "published": "2026-12-11",
+    "short": false,
+    "title": "Mirades UAB",
+    "views": 49
+   },
+   {
     "channel": "propera-parada",
     "id": "_DGggN6rFg4",
     "published": "2026-05-28",
@@ -320,14 +328,6 @@
     "short": false,
     "title": "TVC28 - ESPORTS I ANUNCIS",
     "views": 37
-   },
-   {
-    "channel": "uab",
-    "id": "RIe5OdlDmAM",
-    "published": "2026-12-11",
-    "short": false,
-    "title": "Mirades UAB",
-    "views": 35
    },
    {
     "channel": "ajuntament",
@@ -435,5 +435,5 @@
    }
   ]
  },
- "fetched": "2026-12-11T23:00:22+01:00"
+ "fetched": "2026-12-12T21:47:15+01:00"
 }
