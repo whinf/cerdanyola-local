@@ -1,61 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-12",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic de suport del projecte ciència ciutadana",
-   "url": "https://cido.diba.cat/oposicions/22609602"
-  },
-  {
-   "end": "2026-12-12",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Ciència Política i Dret Públic",
-   "url": "https://cido.diba.cat/oposicions/22602001"
-  },
-  {
-   "end": "2026-12-12",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Govern i Polítiques Públiques",
-   "url": "https://cido.diba.cat/oposicions/22602058"
-  },
-  {
-   "end": "2026-12-12",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Govern i Polítiques Públiques",
-   "url": "https://cido.diba.cat/oposicions/22602158"
-  },
-  {
-   "end": "2026-12-12",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Govern i Polítiques Públiques",
-   "url": "https://cido.diba.cat/oposicions/22602201"
-  },
-  {
    "end": "2026-12-13",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -1244,5 +1189,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-12T21:47:15+01:00"
+ "fetched": "2026-12-13T20:58:24+01:00"
 }

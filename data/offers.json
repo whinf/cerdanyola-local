@@ -351,16 +351,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326813"
   },
   {
-   "company": "Empresa Sector Empresarial",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada indiferent",
-   "salary": [],
-   "title": "Tècnic/a d'administració",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326669"
-  },
-  {
    "company": "Ferronol Servicio Integral S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-10",
@@ -955,45 +945,6 @@
    "title": "Electricista(h/d)",
    "town": "MONTCADA I REIXAC",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327099"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada completa",
-   "salary": [
-    2071,
-    2071
-   ],
-   "title": "Tècnics/tecniques en manteniment d'equips electromecànics",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630091"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada completa",
-   "salary": [
-    2071,
-    2071
-   ],
-   "title": "Tècnics en manteniment electrònic",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630084"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada completa",
-   "salary": [
-    2071,
-    2071
-   ],
-   "title": "Tecnics/tecniques en manteniment mecànic",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630082"
   },
   {
    "company": "Nascor Formación SLU",
@@ -1955,30 +1906,7 @@
    "title": "Professor/a de matemàtiques i física d'eso i batxillerat/ pau",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326861"
-  },
-  {
-   "company": "SANED",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Cap de cuina (sant cugat del vallès)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326666"
-  },
-  {
-   "company": "COOPERATIVA DOBLE VIA SCCL",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-13",
-   "hours": "Jornada parcial matí (1 hores - jornada diaria)",
-   "salary": [
-    150,
-    160
-   ],
-   "title": "Monitors/monitores (sant cugat i barberà del vallès)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326682"
   }
  ],
- "fetched": "2026-12-12T21:47:15+01:00"
+ "fetched": "2026-12-13T20:58:24+01:00"
 }

@@ -3,6 +3,56 @@
   "events": [
    {
     "category": "",
+    "end": "2026-12-30",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-09-30",
+    "time": "18:30",
+    "title": "Tardor Solidària 2026",
+    "url": "https://www.cerdanyola.cat/agenda/tardor-solidaria-2026"
+   },
+   {
+    "category": "",
+    "end": "2027-06-30",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-10-09",
+    "time": "08:00",
+    "title": "Sala de lectura i estudi a l'Ateneu",
+    "url": "https://www.cerdanyola.cat/agenda/sala-de-lectura-i-estudi-lateneu"
+   },
+   {
+    "category": "",
+    "end": "2026-12-17",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-10-09",
+    "time": "17:00",
+    "title": "Mes de la Salut Mental a Cerdanyola",
+    "url": "https://www.cerdanyola.cat/agenda/mes-de-la-salut-mental-cerdanyola-1"
+   },
+   {
+    "category": "",
+    "end": "2026-12-17",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-11-14",
+    "time": "10:00",
+    "title": "Empíric Festival de Literatura i Ciència",
+    "url": "https://www.cerdanyola.cat/agenda/empiric-festival-de-literatura-i-ciencia-1"
+   },
+   {
+    "category": "",
+    "end": "2027-01-05",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-11-27",
+    "time": "08:00",
+    "title": "Nadal 2026",
+    "url": "https://www.cerdanyola.cat/agenda/nadal-2026"
+   },
+   {
+    "category": "",
     "end": "2027-01-10",
     "place": "",
     "source": "ajuntament",
@@ -50,86 +100,6 @@
     "time": "17:46",
     "title": "3a Ruta de pessebres a Cerdanyola",
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
-   },
-   {
-    "category": "",
-    "end": "2026-12-13",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-11",
-    "time": "17:00",
-    "title": "El Laboratori de la Fada Alba",
-    "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-3"
-   },
-   {
-    "category": "",
-    "end": "2026-12-13",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-11",
-    "time": "17:00",
-    "title": "Trenet de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-4"
-   },
-   {
-    "category": "",
-    "end": "2026-12-12",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-11",
-    "time": "21:00",
-    "title": "Festival KM0",
-    "url": "https://www.cerdanyola.cat/agenda/festival-km0-1"
-   },
-   {
-    "category": "",
-    "end": "2026-12-13",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-12",
-    "time": "10:00",
-    "title": "Tallers creatius al Domo del Parc de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/tallers-creatius-al-domo-del-parc-de-nadal"
-   },
-   {
-    "category": "",
-    "end": "2026-12-13",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-12",
-    "time": "11:00",
-    "title": "Mostra de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/mostra-de-nadal-0"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-12",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-12",
-    "time": "12:00",
-    "title": "Petit Empíric. Espectacle familiar 'Missió setciències'",
-    "url": "https://www.cerdanyola.cat/agenda/petit-empiric-espectacle-familiar-missio-setciencies"
-   },
-   {
-    "category": "Esports",
-    "end": "2026-12-12",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-12",
-    "time": "17:00",
-    "title": "Partits solidaris d'Hoquei femení i masculí",
-    "url": "https://www.cerdanyola.cat/agenda/partits-solidaris-dhoquei-femeni-i-masculi"
-   },
-   {
-    "category": "Teatre i dansa",
-    "end": "2026-12-12",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-12",
-    "time": "19:00",
-    "title": "Espectacle de dansa i música 'Nit de Llum'",
-    "url": "https://www.cerdanyola.cat/agenda/espectacle-de-dansa-i-musica-nit-de-llum"
    },
    {
     "category": "Cursos i tallers",
@@ -230,6 +200,16 @@
     "time": "15:00",
     "title": "Projecció del film Gladiator, de Ridley Scott (2000)",
     "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/projeccio-del-film-gladiator-de-ridley-scott-2000-1345828727816.html?detid=1346000387117"
+   },
+   {
+    "category": "",
+    "end": "2026-12-16",
+    "place": "Sala Teatre de la UAB (plaça Cívica)",
+    "source": "uab",
+    "start": "2026-12-16",
+    "time": "12:00",
+    "title": "Presentació de 'Confondre'm amb l'entorn com una vella estàtua Estudis sobre l'obra de Feliu Formosa'",
+    "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/presentacio-de-confondre-m-amb-l-entorn-com-una-vella-estatua-estudis-sobre-l-obra-de-feliu-formosa-1345828727816.html?detid=1346011398240"
    },
    {
     "category": "",
@@ -790,5 +770,5 @@
    }
   ]
  },
- "fetched": "2026-12-12T21:47:15+01:00"
+ "fetched": "2026-12-13T20:58:24+01:00"
 }

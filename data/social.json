@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2552
+    "views": 2556
    },
    {
     "channel": "propera-parada",
@@ -39,7 +39,7 @@
     "published": "2026-04-03",
     "short": true,
     "title": "¿KEBAB = FAST FOOD? #kebab #fastfood #burgerking #mcdonalds",
-    "views": 2521
+    "views": 2522
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 1904
+    "views": 1934
    },
    {
     "channel": "propera-parada",
@@ -79,7 +79,7 @@
     "published": "2026-11-07",
     "short": false,
     "title": "XVIII Cerimònia de lliurament de títols de doctor/a i de premis extraordinaris de doctorat",
-    "views": 859
+    "views": 860
    },
    {
     "channel": "alba",
@@ -103,7 +103,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 566
+    "views": 571
    },
    {
     "channel": "propera-parada",
@@ -111,7 +111,7 @@
     "published": "2026-04-16",
     "short": false,
     "title": "Jaume Torres: Autor de 'Julio y el Cubo' | 4x12 | Propera Parada",
-    "views": 423
+    "views": 424
    },
    {
     "channel": "ajuntament",
@@ -175,7 +175,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 166
+    "views": 169
    },
    {
     "channel": "uab",
@@ -207,7 +207,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Més enllà del primer esbós. Art, economia i el viatge d’una recerca - Veus UAB",
-    "views": 143
+    "views": 144
    },
    {
     "channel": "alba",
@@ -259,6 +259,14 @@
    },
    {
     "channel": "uab",
+    "id": "RIe5OdlDmAM",
+    "published": "2026-12-11",
+    "short": false,
+    "title": "Mirades UAB",
+    "views": 63
+   },
+   {
+    "channel": "uab",
     "id": "7itq-hEWZ-0",
     "published": "2026-11-09",
     "short": false,
@@ -303,15 +311,7 @@
     "published": "2026-11-24",
     "short": true,
     "title": "Resum dels Jocs Esportius de la UAB 2026!! 💪🤩",
-    "views": 51
-   },
-   {
-    "channel": "uab",
-    "id": "RIe5OdlDmAM",
-    "published": "2026-12-11",
-    "short": false,
-    "title": "Mirades UAB",
-    "views": 49
+    "views": 52
    },
    {
     "channel": "propera-parada",
@@ -435,5 +435,5 @@
    }
   ]
  },
- "fetched": "2026-12-12T21:47:15+01:00"
+ "fetched": "2026-12-13T20:58:24+01:00"
 }
