@@ -2142,42 +2142,6 @@
      "entities"
     ]
    },
-   "942067": {
-    "budget": 85000,
-    "checked": "2026-12-11",
-    "end": "",
-    "id": "942067",
-    "level": "LOCAL",
-    "organ": "ÀREA METROPOLITANA DE BARCELONA",
-    "purpose": "Cooperación internacional para el desarrollo y cultural",
-    "received": "2026-11-13",
-    "region": "AREA METROPOLITANA DE BARCELONA",
-    "start": "",
-    "term": "",
-    "title": "Subvención a favor de FUNDAECO para la ejecución del proyecto 'Barranco de Bolsillo: infraestructura verde para la recreación y la regeneración de cuencas metropolitanas' (Exp. 2026/900559)",
-    "title_ca": "Subvenció a favor de FUNDAECO per a l’execució del projecte \"Barranco de Bolsillo: infraestructura verde para la recreación y la regeneración de cuencas metropolitanas\" (Exp. 2026/900559)",
-    "who": [
-     "entities"
-    ]
-   },
-   "942085": {
-    "budget": 35000,
-    "checked": "2026-12-11",
-    "end": "",
-    "id": "942085",
-    "level": "LOCAL",
-    "organ": "ÀREA METROPOLITANA DE BARCELONA",
-    "purpose": "Cooperación internacional para el desarrollo y cultural",
-    "received": "2026-11-13",
-    "region": "AREA METROPOLITANA DE BARCELONA",
-    "start": "",
-    "term": "",
-    "title": "Subvención a favor de FNP para la ejecución del proyecto “Gobernanza Metropolitana en Brasil: Actualización Normativa, Cooperación Internacional y Movilidad Urbana Sostenible” (Exp. 2026/900560)",
-    "title_ca": "Subvenció a favor de FNP per a l’execució del projecte “Governança Metropolitana al Brasil: Actualització Normativa, Cooperació Internacional i Mobilitat Urbana Sostenible” (Exp. 2026/900560)",
-    "who": [
-     "entities"
-    ]
-   },
    "942269": {
     "budget": 19780000,
     "checked": "2026-12-08",
@@ -2452,7 +2416,7 @@
    },
    "943899": {
     "budget": 1000000,
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "end": "",
     "id": "943899",
     "level": "ESTADO",
@@ -2470,7 +2434,7 @@
    },
    "944127": {
     "budget": 5878800,
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "end": "2027-01-26",
     "id": "944127",
     "level": "AUTONOMICA",
@@ -3033,7 +2997,7 @@
    },
    "945551": {
     "budget": 150000,
-    "checked": "2026-12-07",
+    "checked": "2026-12-14",
     "end": "2027-01-26",
     "id": "945551",
     "level": "AUTONOMICA",
@@ -3415,6 +3379,98 @@
     "title_ca": "",
     "who": [
      "business"
+    ]
+   },
+   "948287": {
+    "budget": 6000000,
+    "checked": "2026-12-14",
+    "end": "",
+    "id": "948287",
+    "level": "ESTADO",
+    "organ": "SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+    "purpose": "Agricultura, Pesca y Alimentación",
+    "received": "2026-12-14",
+    "region": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+    "start": "",
+    "term": "Establecido en RD 649/2026",
+    "title": "Ayudas para apoyar a titulares de pólizas contratadas en el marco del sistema de seguros agrarios combinados por los daños producidos- sobre la actividad agraria por los incendios en 2026",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "948312": {
+    "budget": 250000,
+    "checked": "2026-12-14",
+    "end": "2027-03-02",
+    "id": "948312",
+    "level": "AUTONOMICA",
+    "organ": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+    "purpose": "Educación",
+    "received": "2026-12-14",
+    "region": "CATALUÑA",
+    "start": "2027-01-25",
+    "term": "",
+    "title": "Convocatoria derivada de las bases reguladoras de las ayudas a los centros de investigación CERCA de Cataluña para actuaciones de fomento y uso de la lengua catalana en el ámbito de la investigación (CERCA)",
+    "title_ca": "Convocatòria derivada de les bases reguladores dels ajuts als centres de recerca CERCA de Catalunya per a actuacions de foment i ús de la llengua catalana en l'àmbit de la recerca (CERCA)",
+    "who": [
+     "business",
+     "entities",
+     "people"
+    ]
+   },
+   "948378": {
+    "budget": 8960000,
+    "checked": "2026-12-14",
+    "end": "2027-12-31",
+    "id": "948378",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+    "purpose": "Agricultura, Pesca y Alimentación",
+    "received": "2026-12-14",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "",
+    "title": "Ayudas a las líneas del Plan de seguros agrarios 2026 (Agroseguro)",
+    "title_ca": "Ajuts a les línies del Pla d'assegurances agràries 2026 (Agroseguro)",
+    "who": [
+     "business"
+    ]
+   },
+   "948397": {
+    "budget": 10000000,
+    "checked": "2026-12-14",
+    "end": "2027-01-29",
+    "id": "948397",
+    "level": "AUTONOMICA",
+    "organ": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+    "purpose": "Investigación, desarrollo e innovación",
+    "received": "2026-12-14",
+    "region": "CATALUÑA",
+    "start": "2027-01-11",
+    "term": "",
+    "title": "Ayudas de Industria del Conocimiento (IdC) para el año 2026",
+    "title_ca": "Ajuts d'Indústria del Coneixement (IdC) per a l'any 2026",
+    "who": [
+     "entities"
+    ]
+   },
+   "948444": {
+    "budget": 130000,
+    "checked": "2026-12-14",
+    "end": "2027-01-28",
+    "id": "948444",
+    "level": "AUTONOMICA",
+    "organ": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+    "purpose": "Investigación, desarrollo e innovación",
+    "received": "2026-12-14",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "",
+    "title": "Ayudas para proyectos de innovación para la mejora de la calidad docente en materia de violencia de género (INDOVIG 26)",
+    "title_ca": "Ajuts per a projectes d'innovació per a la millora de qualitat docent en màteria de violència de gènere (INDOVIG 26)",
+    "who": [
+     "entities"
     ]
    }
   },
@@ -5207,6 +5263,8 @@
    "941797",
    "941905",
    "941997",
+   "942067",
+   "942085",
    "942178",
    "942184",
    "942188",
@@ -5402,8 +5460,13 @@
    "948003",
    "948128",
    "948165",
-   "948222"
+   "948222",
+   "948371",
+   "948382",
+   "948399",
+   "948534",
+   "948535"
   ]
  },
- "fetched": "2026-12-13T20:58:24+01:00"
+ "fetched": "2026-12-14T23:45:38+01:00"
 }

@@ -2,6 +2,22 @@
  "data": {
   "events": [
    {
+    "date": "2026-12-14",
+    "id": "2026-12-14-559920-moved_in",
+    "kind": "moved_in",
+    "name": "SYSTHERMIA S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08"
+   },
+   {
+    "activity": "La fabricacion, transformacion, elaboracion y mecanizacion de piezas, componentes y productos de madera, derivados…",
+    "capital": 3000.0,
+    "date": "2026-12-14",
+    "id": "2026-12-14-559825-new",
+    "kind": "new",
+    "name": "CNC CARPINTERIA MODERNA S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08"
+   },
+   {
     "activity": "Promocion inmobiliaria. compraventa e intermediacion de toda clase de fincas rusticas y urbanas, rehabilitacion,…",
     "capital": 3000.0,
     "date": "2026-12-11",
@@ -762,15 +778,17 @@
    "B 667215": "CALMA DE MAR 2026 S.L.",
    "B 667670": "PARC CENTRAL MONTFLORIT S.L.",
    "B 667676": "MARKHOR INTERIORES S.L.",
+   "B 667932": "CNC CARPINTERIA MODERNA S.L.",
    "B 667954": "TRES MARIAS JC S.L.",
    "B 667974": "KARMAS ELITE EQUITY S.L.",
+   "B 668033": "SYSTHERMIA S.L.",
    "B 69842": "TORRAGABE SA",
    "B 7054": "XR 66 SA",
    "B 9475": "ESTRUCTURAS Y OBRAS CERDANYOLA SA",
    "B 96163": "OLIMPIC CHUS SL"
   },
-  "last": "2026-12-12",
+  "last": "2026-12-14",
   "since": "2025-10-25"
  },
- "fetched": "2026-12-13T20:58:24+01:00"
+ "fetched": "2026-12-14T23:45:38+01:00"
 }

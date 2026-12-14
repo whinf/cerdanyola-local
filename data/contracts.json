@@ -1345,8 +1345,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/153bf142-cdaa-45fc-b3ba-f0c908a9f1e8/300929299",
    "winners": [
-    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8",
-    "GRUP CARLES, GESTIÓ I PROJECTES, SL"
+    "GRUP CARLES, GESTIÓ I PROJECTES, SL",
+    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8"
    ]
   },
   {
@@ -1475,8 +1475,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/35176519-81f9-460d-bfeb-2c3ca22972c2/300927023",
    "winners": [
-    "FUNBRAIN, SL",
-    "ASSOCIACIO PLASTICFREEWARE"
+    "ASSOCIACIO PLASTICFREEWARE",
+    "FUNBRAIN, SL"
    ]
   },
   {
@@ -5677,66 +5677,6 @@
    ]
   },
   {
-   "amount": 111194.5,
-   "date": "2025-11-08",
-   "deadline": "",
-   "id": "16138154/153/2025/0025",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Adjudicació",
-   "title": "Lluminàries d'enllumenat públic",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/36faa24e-c79e-4a46-9501-df4ddc0eda12/300612285",
-   "winners": [
-    "CM SALVI, SL"
-   ]
-  },
-  {
-   "amount": 45060.0,
-   "date": "2025-11-08",
-   "deadline": "",
-   "id": "16138154/153/2025/0022",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Adjudicació",
-   "title": "Subministrament i subscripcions de programari CAD i GIS",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3751354f-247d-4189-b224-b371bcaed94a/300612282",
-   "winners": [
-    "SEMICONDUCTORES Y SISTEMAS, SA"
-   ]
-  },
-  {
-   "amount": 347576.61,
-   "date": "2025-11-08",
-   "deadline": "",
-   "id": "16138154/153/2025/0012",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Adjudicació",
-   "title": "Subministrament energia elèctrica",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/6742f73b-3ada-4bd0-9e68-e95a44c673a2/300612283",
-   "winners": [
-    "FACTOR ENERGIA"
-   ]
-  },
-  {
-   "amount": 198347.11,
-   "date": "2025-11-08",
-   "deadline": "",
-   "id": "16138154/153/2025/0003",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Adjudicació",
-   "title": "Adhesió ACM treballs d’asfaltatge (lot 44)",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/437f75bf-5070-4f18-80c4-ee74673059c5/300604267",
-   "winners": [
-    "API MOVILIDAD, SA"
-   ]
-  },
-  {
    "amount": 3000000.0,
    "date": "2025-09-02",
    "deadline": "2029-10-01T17:00",
@@ -5763,5 +5703,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-13T20:58:24+01:00"
+ "fetched": "2026-12-14T23:45:38+01:00"
 }

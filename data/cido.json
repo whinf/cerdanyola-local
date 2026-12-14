@@ -1,39 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-13",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador postdoctoral per al projecte HARPLAN i RESFIRE",
-   "url": "https://cido.diba.cat/oposicions/22625533"
-  },
-  {
-   "end": "2026-12-13",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Postdoctoral Researcher position for the Group GEIP",
-   "url": "https://cido.diba.cat/oposicions/22625520"
-  },
-  {
-   "end": "2026-12-13",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.1,
-   "org": "Institut de Física d'Altes Energies (IFAE)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Postdoctoral Research position in Observational Cosmology",
-   "url": "https://cido.diba.cat/oposicions/22303922"
-  },
-  {
    "end": "2026-12-14",
    "group": "C1",
    "kind": "Funcionari",
@@ -375,6 +342,39 @@
    "url": "https://cido.diba.cat/oposicions/22624278"
   },
   {
+   "end": "2026-12-17",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador postdoctoral amb destinació a l'Institut de Neurociències",
+   "url": "https://cido.diba.cat/oposicions/22645675"
+  },
+  {
+   "end": "2026-12-17",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Ciència Animal i dels Aliments",
+   "url": "https://cido.diba.cat/oposicions/22645703"
+  },
+  {
+   "end": "2026-12-17",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Química",
+   "url": "https://cido.diba.cat/oposicions/22645655"
+  },
+  {
    "end": "2026-12-18",
    "group": "A1",
    "kind": "Laboral",
@@ -417,6 +417,28 @@
    "pool": false,
    "title": "1 plaça de Postdoctoral Researcher - Ab Initio Quantum Transport in Disordered and Altermagnetic Materials",
    "url": "https://cido.diba.cat/oposicions/22609709"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Bioquímica i Biologia Molecular",
+   "url": "https://cido.diba.cat/oposicions/22648372"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Ciència Política i Dret Públic",
+   "url": "https://cido.diba.cat/oposicions/22648338"
   },
   {
    "end": "2026-12-18",
@@ -485,6 +507,83 @@
    "url": "https://cido.diba.cat/oposicions/22597121"
   },
   {
+   "end": "2026-12-18",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació a l'Institut de Neurociències",
+   "url": "https://cido.diba.cat/oposicions/22648427"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic mitjà de suport a la recerca amb destinació al Departament de Química",
+   "url": "https://cido.diba.cat/oposicions/22648393"
+  },
+  {
+   "end": "2026-12-19",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Ajudant de l'Oficina de gestió de projectes pel contracte Programa 2026-2029",
+   "url": "https://cido.diba.cat/oposicions/22644116"
+  },
+  {
+   "end": "2026-12-19",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador al grup de recerca GOBI",
+   "url": "https://cido.diba.cat/oposicions/22644032"
+  },
+  {
+   "end": "2026-12-19",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador als projectes LPI-Cat, HARMON, Coordinació de l'Oficina Tècnica, Avaluació Ocells Delta Llobregat i PDU-AMB",
+   "url": "https://cido.diba.cat/oposicions/22644069"
+  },
+  {
+   "end": "2026-12-19",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Responsable tècnic dels projectes LPI-Cat, HARMON, Coordinació de l'Oficina Tècnica, Avaluació Ocells Delta Llobregat i PDU-AMB",
+   "url": "https://cido.diba.cat/oposicions/22644021"
+  },
+  {
+   "end": "2026-12-19",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic qualificat al projecte Educació Ambiental i Ciència Ciutadana",
+   "url": "https://cido.diba.cat/oposicions/22644164"
+  },
+  {
    "end": "2026-12-19",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -494,6 +593,17 @@
    "pool": false,
    "title": "1 plaça de Postdoctoral researcher (MAIAMI) - Machine-guided Discovery of High Entropy Allows for Electrocatalysis: From first-principles simulations to feature extraction",
    "url": "https://cido.diba.cat/oposicions/22529140"
+  },
+  {
+   "end": "2026-12-20",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
+   "places": 2,
+   "pool": false,
+   "title": "2 places de Technical Assistant for the projects CREAF-IRBIO-Programa de Seguiment dels Hàbitats, SISEBIO, Boscos Resilients and the Life AQUA TRITO",
+   "url": "https://cido.diba.cat/oposicions/22644259"
   },
   {
    "end": "2026-12-21",
@@ -541,6 +651,17 @@
   },
   {
    "end": "2026-12-21",
+   "group": "B",
+   "kind": "Funcionari interí",
+   "km": 5.3,
+   "org": "Generalitat de Catalunya - Centre d'Alt Rendiment Esportiu (CAR)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic comptable (Sant Cugat del Vallès)",
+   "url": "https://cido.diba.cat/oposicions/22648568"
+  },
+  {
+   "end": "2026-12-21",
    "group": "A1",
    "kind": "Laboral temporal",
    "km": 3.0,
@@ -549,6 +670,17 @@
    "pool": false,
    "title": "3 places de PhD Opportunities - PIF2026 Predoctoral Fellowships",
    "url": "https://cido.diba.cat/oposicions/22627062"
+  },
+  {
+   "end": "2026-12-22",
+   "group": "A",
+   "kind": "Alta direcció",
+   "km": 13.5,
+   "org": "Ajuntament de Terrassa - Funerària de Terrassa, SA",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Gerent",
+   "url": "https://cido.diba.cat/oposicions/22648148"
   },
   {
    "end": "2026-12-22",
@@ -596,6 +728,28 @@
   },
   {
    "end": "2026-12-24",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Software Developer - Advanced Computing, Data Science and Artificial Intelligence Research Support Division Unit",
+   "url": "https://cido.diba.cat/oposicions/22644676"
+  },
+  {
+   "end": "2026-12-24",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.1,
+   "org": "Institut de Física d'Altes Energies (IFAE)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de PhD Student Opportunities in Observational Cosmology",
+   "url": "https://cido.diba.cat/oposicions/22444561"
+  },
+  {
+   "end": "2026-12-24",
    "group": "A1",
    "kind": "Laboral temporal",
    "km": 3.1,
@@ -617,6 +771,39 @@
    "url": "https://cido.diba.cat/oposicions/22570945"
   },
   {
+   "end": "2026-12-25",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Postdoctoral Researcher - Nanobioelectronics and Biosensors",
+   "url": "https://cido.diba.cat/oposicions/22644707"
+  },
+  {
+   "end": "2026-12-25",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 2.8,
+   "org": "Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Postdoctoral Researcher - Nanobioelectronics and Biosensors",
+   "url": "https://cido.diba.cat/oposicions/22644734"
+  },
+  {
+   "end": "2026-12-25",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 9.8,
+   "org": "Sabadell Gent Gran, Centre de Serveis, SA",
+   "places": 2,
+   "pool": false,
+   "title": "2 places d'Auxiliar d'ajuda a domicili",
+   "url": "https://cido.diba.cat/oposicions/22648448"
+  },
+  {
    "end": "2026-12-26",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -626,6 +813,17 @@
    "pool": false,
    "title": "1 plaça de Metge especialista en Cardiologia",
    "url": "https://cido.diba.cat/oposicions/22329273"
+  },
+  {
+   "end": "2026-12-28",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 7.8,
+   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Metge especialista en Oncologia Mèdica",
+   "url": "https://cido.diba.cat/oposicions/22645421"
   },
   {
    "end": "2026-12-30",
@@ -723,7 +921,7 @@
    "org": "Consorci Sanitari de Terrassa",
    "places": 1,
    "pool": false,
-   "title": "1 plaça de Tècnic CGAI de Recursos Humans (RRHH)",
+   "title": "1 plaça de Tècnic CGAI de Recursos Humans (RH)",
    "url": "https://cido.diba.cat/oposicions/22635867"
   },
   {
@@ -769,6 +967,17 @@
    "pool": true,
    "title": "Borsa de treball de places d'Administratiu per a les oficines i per al dipòsit",
    "url": "https://cido.diba.cat/oposicions/22580108"
+  },
+  {
+   "end": "2027-01-14",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 1.2,
+   "org": "Ajuntament de Ripollet",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places d'Oficial 1a paleta",
+   "url": "https://cido.diba.cat/oposicions/22629069"
   },
   {
    "end": "2027-01-31",
@@ -1189,5 +1398,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-13T20:58:24+01:00"
+ "fetched": "2026-12-14T23:45:38+01:00"
 }
