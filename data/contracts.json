@@ -1,6 +1,153 @@
 {
  "data": [
   {
+   "amount": 23600.0,
+   "date": "2026-12-15",
+   "deadline": "2027-01-05T23:59",
+   "id": "29827823/247/2026",
+   "lots": 0,
+   "organ": "Centre de Recerca Agrigenòmica (CRAG)",
+   "phase": "Anunci de licitació",
+   "title": "Servei d’administració de personal: gestió de nòmines i contractacions, administració de la base de dades de personal i assessorament en matèria laboral per al centre de recerca en agrigenòmica csic-irta-uab-ub crag.",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/7c3e053e-a37b-49a4-9e8b-f3b4683b3fea/300967618",
+   "winners": []
+  },
+  {
+   "amount": 21251.05,
+   "date": "2026-12-15",
+   "deadline": "2026-09-18T14:00",
+   "id": "28027859/905477/26",
+   "lots": 0,
+   "organ": "Àrea Metropolitana de Barcelona",
+   "phase": "Expedient en avaluació",
+   "title": "Servei consistent en la direcció de les obres del projecte de descontaminació del passeig de la Riera i urbanització. Fase 1: Millora del clavegueram i asfaltat a Cerdanyola del Vallès.",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/bbd58b75-28af-4c4c-90f0-68ebe97e2837/300971005",
+   "winners": []
+  },
+  {
+   "amount": 60426.02,
+   "date": "2026-12-15",
+   "deadline": "2026-12-11T14:10",
+   "id": "23584847/CUCDCV-2026-20",
+   "lots": 0,
+   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Treballs d'adequació de la xarxa elèctrica Projecte E1",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/30b70208-708b-409a-b22b-c3ac88ffb8f9/300971185",
+   "winners": [
+    "Oferta EDISTRIBUCIÓN"
+   ]
+  },
+  {
+   "amount": 36041.18,
+   "date": "2026-12-15",
+   "deadline": "2025-06-25T12:00",
+   "id": "208087/2025-23 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Execució",
+   "title": "Renovació de llicències microsoft en modalitat educacional per a l'institut català de nanociència i nanotecnologia (icn2), exp: 2025-23 icn2",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/ff17d241-a55d-4f24-9410-5df77922040d/300971462",
+   "winners": [
+    "OFFSHORE TECH S.L."
+   ]
+  },
+  {
+   "amount": 2961478.5,
+   "date": "2026-12-15",
+   "deadline": "2026-12-11T13:00",
+   "id": "203633/PE+OP. CGB-25345",
+   "lots": 0,
+   "organ": "Infraestructures de la Generalitat de Catalunya, SAU",
+   "phase": "Expedient en avaluació",
+   "title": "Contracte per a la redacció del projecte bàsic, el projecte executiu, i la posterior execució de les obres d'ampliació i redistribució de la Comissaria ABP de Cerdanyola del Vallès, Regió Policial Metropolitana Nord. Clau: CGB-25345",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f35be03a-ae04-40c1-947b-cd56b4534c58/300970314",
+   "winners": []
+  },
+  {
+   "amount": 83600.0,
+   "date": "2026-12-15",
+   "deadline": "2026-12-30T14:00",
+   "id": "16138154/154/2026/0043",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Assessorament econòmic, jurídico econòmic, fiscal i laboral",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/37e6e3ab-ef24-40bc-b862-8710d80d3664/300970044",
+   "winners": []
+  },
+  {
+   "amount": 209500.0,
+   "date": "2026-12-15",
+   "deadline": "2026-12-04T14:00",
+   "id": "16138154/153/2026/0031",
+   "lots": 2,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament de dos vehicles destinats a la Brigada Municipal",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/faa5133d-1b14-4a53-a035-8865971aa617/300970494",
+   "winners": []
+  },
+  {
+   "amount": 282479.34,
+   "date": "2026-12-15",
+   "deadline": "2026-12-11T14:00",
+   "id": "16138154/153/2026/0028",
+   "lots": 2,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament de materials de ferreteria, fontaneria i jardineria, en dos lots",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/9f6ca567-af69-4e37-a9b5-952e63c1e150/300970748",
+   "winners": []
+  },
+  {
+   "amount": 234528.16,
+   "date": "2026-12-15",
+   "deadline": "2026-10-09T14:00",
+   "id": "16138154/153/2026/0027",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament generadors i material elèctric",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d91a52cf-ea8d-4998-b039-061fd7e43a24/300969935",
+   "winners": []
+  },
+  {
+   "amount": 42363.98,
+   "date": "2026-12-15",
+   "deadline": "2026-12-09T14:00",
+   "id": "16138154/153/2026/0010",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament de panots",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a350ce12-a6c4-417a-92bb-4504f4afcfc3/300970430",
+   "winners": []
+  },
+  {
+   "amount": 49990.0,
+   "date": "2026-12-15",
+   "deadline": "2026-12-04T14:00",
+   "id": "11712677/3/2026",
+   "lots": 0,
+   "organ": "Fundació Hospital Clínic Veterinari MP",
+   "phase": "Expedient en avaluació",
+   "title": "Contracte de subministrament d'un equip d'esterilització a vapor",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d45e6bd8-9c88-4ae3-8f38-bf23745172f3/300971138",
+   "winners": []
+  },
+  {
    "amount": 87350.0,
    "date": "2026-12-14",
    "deadline": "2026-10-22T12:00",
@@ -59,19 +206,6 @@
    "winners": [
     "TALENTIS ORGANIZACION Y PROCESOS, S.L.U."
    ]
-  },
-  {
-   "amount": 2961478.5,
-   "date": "2026-12-14",
-   "deadline": "2026-12-11T13:00",
-   "id": "203633/PE+OP. CGB-25345",
-   "lots": 0,
-   "organ": "Infraestructures de la Generalitat de Catalunya, SAU",
-   "phase": "Expedient en avaluació",
-   "title": "Contracte per a la redacció del projecte bàsic, el projecte executiu, i la posterior execució de les obres d'ampliació i redistribució de la Comissaria ABP de Cerdanyola del Vallès, Regió Policial Metropolitana Nord. Clau: CGB-25345",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f35be03a-ae04-40c1-947b-cd56b4534c58/300968413",
-   "winners": []
   },
   {
    "amount": 21904.8,
@@ -648,19 +782,6 @@
    ]
   },
   {
-   "amount": 21251.05,
-   "date": "2026-11-27",
-   "deadline": "2026-09-18T14:00",
-   "id": "28027859/905477/26",
-   "lots": 0,
-   "organ": "Àrea Metropolitana de Barcelona",
-   "phase": "Expedient en avaluació",
-   "title": "Servei consistent en la direcció de les obres del projecte de descontaminació del passeig de la Riera i urbanització. Fase 1: Millora del clavegueram i asfaltat a Cerdanyola del Vallès.",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/bbd58b75-28af-4c4c-90f0-68ebe97e2837/300953800",
-   "winners": []
-  },
-  {
    "amount": 30000.0,
    "date": "2026-11-27",
    "deadline": "2026-12-15T12:00",
@@ -900,19 +1021,6 @@
    ]
   },
   {
-   "amount": 42363.98,
-   "date": "2026-11-24",
-   "deadline": "2026-12-09T14:00",
-   "id": "16138154/153/2026/0010",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Subministrament de panots",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a350ce12-a6c4-417a-92bb-4504f4afcfc3/300948176",
-   "winners": []
-  },
-  {
    "amount": 33636.36,
    "date": "2026-11-24",
    "deadline": "2026-06-11T14:00",
@@ -1008,19 +1116,6 @@
    "winners": []
   },
   {
-   "amount": 49990.0,
-   "date": "2026-11-20",
-   "deadline": "2026-12-04T14:00",
-   "id": "11712677/3/2026",
-   "lots": 0,
-   "organ": "Fundació Hospital Clínic Veterinari MP",
-   "phase": "Anunci de licitació",
-   "title": "Contracte de subministrament d'un equip d'esterilització a vapor",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d45e6bd8-9c88-4ae3-8f38-bf23745172f3/300941943",
-   "winners": []
-  },
-  {
    "amount": 12000.0,
    "date": "2026-11-20",
    "deadline": "2026-12-04T23:59",
@@ -1073,19 +1168,6 @@
    "winners": []
   },
   {
-   "amount": 209500.0,
-   "date": "2026-11-19",
-   "deadline": "2026-12-04T14:00",
-   "id": "16138154/153/2026/0031",
-   "lots": 2,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Subministrament de dos vehicles destinats a la Brigada Municipal",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/faa5133d-1b14-4a53-a035-8865971aa617/300943226",
-   "winners": []
-  },
-  {
    "amount": 11000.0,
    "date": "2026-11-18",
    "deadline": "2026-11-16T14:00",
@@ -1096,19 +1178,6 @@
    "title": "Contracte menor de subministrament d'un adaptador de prototipat d'FPGAs per la missió Lisa de l’Agència Espacial Europea en el marc del Projecte científic “Spanish contribution to LISA: diagnostics system development and scientific exploita",
    "type": "Subministraments",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/fe50b86e-f713-4b9c-91a5-b843bbe939d8/300942142",
-   "winners": []
-  },
-  {
-   "amount": 282479.34,
-   "date": "2026-11-18",
-   "deadline": "2026-12-11T14:00",
-   "id": "16138154/153/2026/0028",
-   "lots": 2,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Subministrament de materials de ferreteria, fontaneria i jardineria, en dos lots",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/9f6ca567-af69-4e37-a9b5-952e63c1e150/300942186",
    "winners": []
   },
   {
@@ -2001,19 +2070,6 @@
    "winners": [
     "SISTEMAS AVANZADOS DE TECNOLOGÍA, S.A. (SATEC)"
    ]
-  },
-  {
-   "amount": 234528.16,
-   "date": "2026-10-14",
-   "deadline": "2026-10-09T14:00",
-   "id": "16138154/153/2026/0027",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Subministrament generadors i material elèctric",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d91a52cf-ea8d-4998-b039-061fd7e43a24/300908025",
-   "winners": []
   },
   {
    "amount": 11485.74,
@@ -5709,5 +5765,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-16T02:15:25+01:00"
+ "fetched": "2026-12-16T17:00:22+01:00"
 }

@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (3 mesos)",
+   "date": "2026-12-16",
+   "hours": "Jornada parcial matí (9 hores - jornada setmanal)",
+   "salary": [
+    282,
+    282
+   ],
+   "title": "Empleat/ada de la llar (ref. 34908)",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330829"
+  },
+  {
    "company": "EMPRESA MANTENIMENT",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-15",
@@ -314,6 +327,58 @@
   {
    "company": "Activatic Invest s.l",
    "contract": "Contracte laboral indefinit",
+   "date": "2026-12-16",
+   "hours": "Jornada parcial (2 hores - jornada mensual)",
+   "salary": [
+    100,
+    100
+   ],
+   "title": "Cuiner/a per a tallers de cuina en família (un dissabte al mes)",
+   "town": "RIPOLLET",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330801"
+  },
+  {
+   "company": "Activatic Invest s.l",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-16",
+   "hours": "Jornada parcial (1 hores - jornada setmanal)",
+   "salary": [
+    100,
+    100
+   ],
+   "title": "Mestre/a o educador/a infantil per a tallers d'art",
+   "town": "RIPOLLET",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330804"
+  },
+  {
+   "company": "Activatic Invest s.l",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-16",
+   "hours": "Jornada parcial (5 hores - jornada mensual)",
+   "salary": [
+    120,
+    130
+   ],
+   "title": "Especialista en art per a visites a museus i exposicions (un dissabte al mes) (h/d)",
+   "town": "RIPOLLET",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330806"
+  },
+  {
+   "company": "Activatic Invest s.l",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-16",
+   "hours": "Jornada parcial (1 hores - jornada setmanal)",
+   "salary": [
+    100,
+    100
+   ],
+   "title": "Professor/a de microgimnàstica (dimarts matí)",
+   "town": "RIPOLLET",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330807"
+  },
+  {
+   "company": "Activatic Invest s.l",
+   "contract": "Contracte laboral indefinit",
    "date": "2026-12-15",
    "hours": "Jornada parcial (4 hores - jornada setmanal)",
    "salary": [
@@ -341,19 +406,6 @@
    "company": "Activatic Invest s.l",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-15",
-   "hours": "Jornada parcial (5 hores - jornada setmanal)",
-   "salary": [
-    280,
-    320
-   ],
-   "title": "Professors/professores de ioga i microgimnàstica",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330731"
-  },
-  {
-   "company": "Activatic Invest s.l",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-15",
    "hours": "Jornada parcial (6 hores - jornada setmanal)",
    "salary": [
     320,
@@ -362,32 +414,6 @@
    "title": "Professor/professora de cuina tradicional i cuina en família – ripollet",
    "town": "RIPOLLET",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330734"
-  },
-  {
-   "company": "Activatic Invest s.l",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-15",
-   "hours": "Jornada parcial (2 hores - jornada setmanal)",
-   "salary": [
-    100,
-    150
-   ],
-   "title": "Professor/professora de ceràmica per a cursos d'adults – ripollet",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330736"
-  },
-  {
-   "company": "Activatic Invest s.l",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-15",
-   "hours": "Jornada parcial (3 hores - jornada setmanal)",
-   "salary": [
-    160,
-    200
-   ],
-   "title": "Professor/professora de puntes de coixí – ripollet",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330737"
   },
   {
    "company": "Ferronol Servicio Integral S.L.",
@@ -543,6 +569,32 @@
    "title": "Administratiu/iva comptable",
    "town": "RIPOLLET",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327233"
+  },
+  {
+   "company": "",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-16",
+   "hours": "Jornada parcial (30 hores - jornada setmanal)",
+   "salary": [
+    1180,
+    1300
+   ],
+   "title": "Psicopedagog/a escoles bressol -jornada parcial-",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330811"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-16",
+   "hours": "Jornada intensiva",
+   "salary": [
+    1500,
+    1500
+   ],
+   "title": "Tècnics/ques en jardineria",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634798"
   },
   {
    "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
@@ -997,6 +1049,19 @@
    "title": "Enfermero/a centro de día (gent gran) - badia y terrassa",
    "town": "BADIA DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328256"
+  },
+  {
+   "company": "PRODILLE ESPECTACLES SL",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-16",
+   "hours": "Jornada completa",
+   "salary": [
+    1800,
+    2000
+   ],
+   "title": "Xofer/xofera carnet d tren turistic (barberà del vallès)",
+   "town": "BARBERÀ DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330794"
   },
   {
    "company": "ACTIVIDADES INTEGRADAS, S.A.",
@@ -1540,35 +1605,9 @@
     1857,
     1857
    ],
-   "title": "Tècnic/a superior en publicitat i relacions públiques_33720",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633720"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-03",
-   "hours": "Jornada completa",
-   "salary": [
-    1857,
-    1857
-   ],
    "title": "Auxiliar administratiu/va de formació i desenvolupament_33723",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633723"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-03",
-   "hours": "Jornada completa",
-   "salary": [
-    2714,
-    2714
-   ],
-   "title": "Tècnic/a en organització i administració d'empreses_33716",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633716"
   },
   {
    "company": "CORPORACIÓN RADIO TELEVISIÓN ESPAÑOLA, S.A.",
@@ -1595,32 +1634,6 @@
    "title": "Operario/a limpieza especialista. sant cugat del vallès",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330109"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-01",
-   "hours": "Jornada completa",
-   "salary": [
-    1571,
-    1571
-   ],
-   "title": "Auxiliar administratiu/va comercial_33712",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633712"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-01",
-   "hours": "Jornada completa",
-   "salary": [
-    2000,
-    2000
-   ],
-   "title": "Especialista en gestió d'instal·lacions_33747",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633747"
   },
   {
    "company": "Empresa de telecomunicacions",
@@ -1804,19 +1817,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328353"
   },
   {
-   "company": "EMPRESA PÚBLICA",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-06",
-   "hours": "Jornada completa",
-   "salary": [
-    2000,
-    2000
-   ],
-   "title": "Psicòleg/psicòloga per centre ocupacional (codi: 7788)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328458"
-  },
-  {
    "company": "HABEMUS CONSULTING",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-05",
@@ -1895,5 +1895,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327081"
   }
  ],
- "fetched": "2026-12-16T02:15:25+01:00"
+ "fetched": "2026-12-16T17:00:22+01:00"
 }

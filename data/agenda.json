@@ -3,6 +3,16 @@
   "events": [
    {
     "category": "",
+    "end": "2026-12-20",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-09-18",
+    "time": "18:00",
+    "title": "Programació tardor-hivern Teatre Ateneu",
+    "url": "https://www.cerdanyola.cat/agenda/programacio-tardor-hivern-teatre-ateneu"
+   },
+   {
+    "category": "",
     "end": "2026-12-30",
     "place": "",
     "source": "ajuntament",
@@ -20,16 +30,6 @@
     "time": "08:00",
     "title": "Sala de lectura i estudi a l'Ateneu",
     "url": "https://www.cerdanyola.cat/agenda/sala-de-lectura-i-estudi-lateneu"
-   },
-   {
-    "category": "",
-    "end": "2026-12-17",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-10-09",
-    "time": "17:00",
-    "title": "Mes de la Salut Mental a Cerdanyola",
-    "url": "https://www.cerdanyola.cat/agenda/mes-de-la-salut-mental-cerdanyola-1"
    },
    {
     "category": "",
@@ -208,7 +208,7 @@
     "source": "ajuntament",
     "start": "2026-12-18",
     "time": "10:00",
-    "title": "Una Nit d'Il·lusió per Tothom als mercats municipals",
+    "title": "Una Nit d'Il·lusió per a Tothom als mercats municipals",
     "url": "https://www.cerdanyola.cat/agenda/una-nit-dillusio-tothom-als-mercats-municipals-7"
    },
    {
@@ -271,6 +271,16 @@
     "time": "20 h",
     "title": "Loop",
     "url": ""
+   },
+   {
+    "category": "Joventut",
+    "end": "2026-12-18",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-18",
+    "time": "20:00",
+    "title": "Concert solidari de Música Urbana",
+    "url": "https://www.cerdanyola.cat/agenda/concert-solidari-de-musica-urbana-0"
    },
    {
     "category": "Teatre i dansa",
@@ -348,16 +358,6 @@
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-20",
-    "time": "11:00",
-    "title": "Taller familiar 'El solstici d’hivern a Ca n’Oliver: Decorem l’hivern com els ibers'",
-    "url": "https://www.cerdanyola.cat/agenda/taller-familiar-el-solstici-dhivern-ca-noliver-decorem-lhivern-com-els-ibers"
-   },
-   {
-    "category": "Activitats del Servei de Patrimoni",
-    "end": "2026-12-20",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-20",
     "time": "12:00",
     "title": "Itinerari Modernista",
     "url": "https://www.cerdanyola.cat/agenda/itinerari-modernista-0"
@@ -419,8 +419,8 @@
     "source": "ajuntament",
     "start": "2026-12-21",
     "time": "16:30",
-    "title": "Donació de sang i plasma",
-    "url": "https://www.cerdanyola.cat/agenda/donacio-de-sang-i-plasma-40"
+    "title": "Donació de sang i plasma per Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/donacio-de-sang-i-plasma-nadal"
    },
    {
     "category": "Infància",
@@ -431,6 +431,16 @@
     "time": "17:30",
     "title": "Hora del conte menuts",
     "url": "https://www.cerdanyola.cat/agenda/hora-del-conte-menuts-45"
+   },
+   {
+    "category": "Activitats del Servei de Patrimoni",
+    "end": "2026-12-22",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-22",
+    "time": "18:30",
+    "title": "Acte 'Cerdanyola fa Memòria'",
+    "url": "https://www.cerdanyola.cat/agenda/acte-cerdanyola-fa-memoria"
    },
    {
     "category": "Música",
@@ -469,8 +479,18 @@
     "source": "ajuntament",
     "start": "2026-12-23",
     "time": "11:00",
-    "title": "Tallers infantils al Domo de Nadal - Parc del Turonet",
-    "url": "https://www.cerdanyola.cat/agenda/tallers-infantils-al-domo-de-nadal-parc-del-turonet"
+    "title": "Nadal al Mercat de Les Fontetes",
+    "url": "https://www.cerdanyola.cat/agenda/nadal-al-mercat-de-les-fontetes-2"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-23",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-23",
+    "time": "11:00",
+    "title": "Tallers de tions al Domo de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/tallers-de-tions-al-domo-de-nadal"
    },
    {
     "category": "Esports",
@@ -499,8 +519,8 @@
     "source": "ajuntament",
     "start": "2026-12-28",
     "time": "10:00",
-    "title": "Tallers infantils al Domo de Nadal - Parc del Turonet",
-    "url": "https://www.cerdanyola.cat/agenda/tallers-infantils-al-domo-de-nadal-parc-del-turonet-1"
+    "title": "Tallers científics al Domo de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/tallers-cientifics-al-domo-de-nadal"
    },
    {
     "category": "Infància",
@@ -521,6 +541,16 @@
     "time": "17:30",
     "title": "Activitats de Nadal al Parc del Turonet",
     "url": "https://www.cerdanyola.cat/agenda/activitats-de-nadal-al-parc-del-turonet-2"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2026-12-31",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-31",
+    "time": "09:30",
+    "title": "Donació de sang i plasma",
+    "url": "https://www.cerdanyola.cat/agenda/donacio-de-sang-i-plasma-41"
    },
    {
     "category": "Infància",
@@ -780,5 +810,5 @@
    }
   ]
  },
- "fetched": "2026-12-16T02:15:25+01:00"
+ "fetched": "2026-12-16T17:00:22+01:00"
 }

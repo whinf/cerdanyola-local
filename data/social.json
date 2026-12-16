@@ -23,7 +23,7 @@
     "published": "2026-03-21",
     "short": true,
     "title": "Torrente en Cataluña 🔥 #humor",
-    "views": 5467
+    "views": 5469
    },
    {
     "channel": "cerdanyola-fc",
@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2568
+    "views": 2575
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 1967
+    "views": 1971
    },
    {
     "channel": "propera-parada",
@@ -72,14 +72,6 @@
     "short": true,
     "title": "La canción para NO PAGAR a medias 🎤🎶",
     "views": 1370
-   },
-   {
-    "channel": "uab",
-    "id": "2FD6hjsuRnI",
-    "published": "2026-11-07",
-    "short": false,
-    "title": "XVIII Cerimònia de lliurament de títols de doctor/a i de premis extraordinaris de doctorat",
-    "views": 864
    },
    {
     "channel": "alba",
@@ -103,7 +95,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 577
+    "views": 578
    },
    {
     "channel": "propera-parada",
@@ -119,7 +111,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 416
+    "views": 419
    },
    {
     "channel": "alba",
@@ -163,6 +155,14 @@
    },
    {
     "channel": "uab",
+    "id": "5GWHT7uI0dY",
+    "published": "2026-11-19",
+    "short": false,
+    "title": "La videomemoria de la UAB 2025/2026",
+    "views": 171
+   },
+   {
+    "channel": "uab",
     "id": "MIB8KGp69IE",
     "published": "2026-11-09",
     "short": false,
@@ -170,12 +170,12 @@
     "views": 171
    },
    {
-    "channel": "uab",
-    "id": "5GWHT7uI0dY",
-    "published": "2026-11-19",
+    "channel": "alba",
+    "id": "Vp2_77aHc40",
+    "published": "2026-12-14",
     "short": false,
-    "title": "La videomemoria de la UAB 2025/2026",
-    "views": 170
+    "title": "A new harmonic RF system for ALBA",
+    "views": 169
    },
    {
     "channel": "uab",
@@ -234,12 +234,12 @@
     "views": 124
    },
    {
-    "channel": "alba",
-    "id": "Vp2_77aHc40",
-    "published": "2026-12-14",
+    "channel": "uab",
+    "id": "RIe5OdlDmAM",
+    "published": "2026-12-11",
     "short": false,
-    "title": "A new harmonic RF system for ALBA",
-    "views": 104
+    "title": "Mirades UAB",
+    "views": 89
    },
    {
     "channel": "propera-parada",
@@ -250,14 +250,6 @@
     "views": 88
    },
    {
-    "channel": "uab",
-    "id": "RIe5OdlDmAM",
-    "published": "2026-12-11",
-    "short": false,
-    "title": "Mirades UAB",
-    "views": 87
-   },
-   {
     "channel": "propera-parada",
     "id": "veodYaaoP34",
     "published": "2026-06-18",
@@ -266,20 +258,20 @@
     "views": 87
    },
    {
+    "channel": "uab",
+    "id": "K7TvqFn8NCk",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "Cor Comunitari Art i Benestar - Documental",
+    "views": 84
+   },
+   {
     "channel": "propera-parada",
     "id": "cU6HVe5Rh3c",
     "published": "2026-04-09",
     "short": false,
     "title": "Todos hemos visto Torrente | 4x11 | Propera Parada",
     "views": 75
-   },
-   {
-    "channel": "uab",
-    "id": "K7TvqFn8NCk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "Cor Comunitari Art i Benestar - Documental",
-    "views": 68
    },
    {
     "channel": "uab",
@@ -322,12 +314,12 @@
     "views": 54
    },
    {
-    "channel": "ajuntament",
-    "id": "ozZheipnz3k",
-    "published": "2026-11-04",
+    "channel": "alba",
+    "id": "hnfvGIkJmjk",
+    "published": "2026-12-14",
     "short": false,
-    "title": "TVC26 - ESPORTS I TONI ALVARO_NOMES AIXO",
-    "views": 54
+    "title": "ALBA Open Day 2026",
+    "views": 53
    },
    {
     "channel": "propera-parada",
@@ -346,36 +338,12 @@
     "views": 38
    },
    {
-    "channel": "alba",
-    "id": "hnfvGIkJmjk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "ALBA Open Day 2026",
-    "views": 37
-   },
-   {
     "channel": "ajuntament",
     "id": "XfQO7imjwlw",
     "published": "2026-11-24",
     "short": false,
     "title": "TVC34 - ESPORTS SALILLAS FRAGMENTS TEATRE",
     "views": 31
-   },
-   {
-    "channel": "ajuntament",
-    "id": "5zbmAusWJvw",
-    "published": "2026-11-04",
-    "short": false,
-    "title": "TVC21 - 2 programas PLENO MUNICIPAL MUY BUENO, MONTFLORIT...",
-    "views": 29
-   },
-   {
-    "channel": "ajuntament",
-    "id": "_HibFzx08qE",
-    "published": "2026-11-04",
-    "short": false,
-    "title": "TVC24 - ESPORTS HOQUEI ENTREVISTES GONZALEZ I ALTRES",
-    "views": 23
    },
    {
     "channel": "ajuntament",
@@ -395,35 +363,11 @@
    },
    {
     "channel": "ajuntament",
-    "id": "C7Y08vyQusU",
-    "published": "2026-11-04",
-    "short": false,
-    "title": "TVC25 - PROGRAMA 67 - PEPE COLLADO - ELECCIONS GENERALS",
-    "views": 16
-   },
-   {
-    "channel": "ajuntament",
-    "id": "UUGUORzMbpk",
-    "published": "2026-11-04",
-    "short": false,
-    "title": "TVC22 - DEPORTES 2 PROGRAMAS",
-    "views": 15
-   },
-   {
-    "channel": "ajuntament",
     "id": "muZqg4CCyqo",
     "published": "2026-11-24",
     "short": false,
     "title": "TVC30 - DEBAT ELECTORAL COLLADO 13 JUNY 86",
     "views": 13
-   },
-   {
-    "channel": "ajuntament",
-    "id": "Onpqcu_hd98",
-    "published": "2026-11-04",
-    "short": false,
-    "title": "TVC23 - DEPORTES",
-    "views": 11
    },
    {
     "channel": "ajuntament",
@@ -435,10 +379,66 @@
    },
    {
     "channel": "ajuntament",
+    "id": "F8Vf6Y6o-t4",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
+    "views": 4
+   },
+   {
+    "channel": "ajuntament",
+    "id": "oPDgGbda_O8",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC38 - ESPORTS HOQUEI RAFA CELES",
+    "views": 2
+   },
+   {
+    "channel": "ajuntament",
+    "id": "54gSE95ilzw",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC39 - CULTURA INFANTIL COLLADO HISTORIA TVC",
+    "views": 1
+   },
+   {
+    "channel": "ajuntament",
+    "id": "k1_LNFopLIQ",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
+    "views": 1
+   },
+   {
+    "channel": "ajuntament",
+    "id": "n-QSoL6-qg8",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
+    "views": 1
+   },
+   {
+    "channel": "ajuntament",
     "id": "2O4ZXtPBjP4",
     "published": "2026-12-14",
     "short": false,
     "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
+    "views": 0
+   },
+   {
+    "channel": "ajuntament",
+    "id": "Cet398EFZKk",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC41 - 23nov86 y 30dic86 - TONI ALVARO NADAL ESPORTS CORAL CERDANYOLA",
+    "views": 0
+   },
+   {
+    "channel": "uab",
+    "id": "ezKAYi8DU6c",
+    "published": "2026-12-11",
+    "short": false,
+    "title": "X Concert d'Any Nou de les Facultats i l'Escola de la UAB",
     "views": 0
    },
    {
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-16T02:15:25+01:00"
+ "fetched": "2026-12-16T17:00:22+01:00"
 }

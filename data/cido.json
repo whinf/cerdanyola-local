@@ -518,6 +518,72 @@
    "url": "https://cido.diba.cat/oposicions/22626209"
   },
   {
+   "end": "2026-12-22",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Filologia Espanyola",
+   "url": "https://cido.diba.cat/oposicions/22661563"
+  },
+  {
+   "end": "2026-12-22",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Filosofia",
+   "url": "https://cido.diba.cat/oposicions/22661420"
+  },
+  {
+   "end": "2026-12-22",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic superior de suport a la recerca amb destinació al Centre per a l'Estudi de les Organitzacions i les Decisions Econòmiques (CODE)",
+   "url": "https://cido.diba.cat/oposicions/22661177"
+  },
+  {
+   "end": "2026-12-22",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic superior de suport a la recerca amb destinació al Departament de Ciència Política i Dret Públic",
+   "url": "https://cido.diba.cat/oposicions/22661546"
+  },
+  {
+   "end": "2026-12-22",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic superior de suport a la recerca amb destinació al Departament de Ciència Política i Dret Públic",
+   "url": "https://cido.diba.cat/oposicions/22661553"
+  },
+  {
+   "end": "2026-12-22",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic superior de suport a la recerca amb destinació al Departament de Ciència Política i Dret Públic",
+   "url": "https://cido.diba.cat/oposicions/22661558"
+  },
+  {
    "end": "2026-12-23",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -672,6 +738,39 @@
    "url": "https://cido.diba.cat/oposicions/22594706"
   },
   {
+   "end": "2026-12-30",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 6.7,
+   "org": "Coordinació Logística Sanitària, AIE",
+   "places": 2,
+   "pool": false,
+   "title": "2 places de Mosso de magatzem",
+   "url": "https://cido.diba.cat/oposicions/22663483"
+  },
+  {
+   "end": "2026-12-30",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 9.8,
+   "org": "Sabadell Gent Gran, Centre de Serveis, SA",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Infermer",
+   "url": "https://cido.diba.cat/oposicions/22661169"
+  },
+  {
+   "end": "2026-12-30",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic mitjà de suport a la recerca amb destinació a l'Institut de Neurociències",
+   "url": "https://cido.diba.cat/oposicions/22661172"
+  },
+  {
    "end": "2026-12-31",
    "group": "Agrupacions professionals",
    "kind": "Laboral temporal",
@@ -802,6 +901,28 @@
    "pool": true,
    "title": "Borsa de treball de places d'Administratiu per a les oficines i per al dipòsit",
    "url": "https://cido.diba.cat/oposicions/22580108"
+  },
+  {
+   "end": "2027-01-11",
+   "group": "A2",
+   "kind": "Funcionari",
+   "km": 5.1,
+   "org": "Ajuntament de Sant Cugat del Vallès",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Cap de Secció de Ciutadania, adscrit a l'àrea de drets, dinamització de la ciutat, comerç i seguretat",
+   "url": "https://cido.diba.cat/oposicions/22131166"
+  },
+  {
+   "end": "2027-01-11",
+   "group": "A2",
+   "kind": "Funcionari",
+   "km": 5.1,
+   "org": "Ajuntament de Sant Cugat del Vallès",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Cap de la Secció d'Igualtat i feminismes, adscrit a l'Àrea de Drets, Dinamització de la ciutat, Comerç i Seguretat",
+   "url": "https://cido.diba.cat/oposicions/22131133"
   },
   {
    "end": "2027-01-14",
@@ -1233,5 +1354,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-16T02:15:25+01:00"
+ "fetched": "2026-12-16T17:00:22+01:00"
 }
