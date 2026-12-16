@@ -573,22 +573,6 @@
     "kind": "closed",
     "name": "WOLF SHOP S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-158-08"
-   },
-   {
-    "activity": "Desarrollo, diseño, explotacion, y comercializacion de software, plataformas saas, apis y servicios web. edicion,…",
-    "capital": 3005.0,
-    "date": "2026-08-17",
-    "id": "2026-08-17-380598-new",
-    "kind": "new",
-    "name": "NUNTIA LABS. S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-157-08"
-   },
-   {
-    "date": "2026-08-17",
-    "id": "2026-08-17-380541-moved_in",
-    "kind": "moved_in",
-    "name": "LACABA ABOGADOS SLP",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-157-08"
    }
   ],
   "known": {
@@ -787,8 +771,8 @@
    "B 9475": "ESTRUCTURAS Y OBRAS CERDANYOLA SA",
    "B 96163": "OLIMPIC CHUS SL"
   },
-  "last": "2026-12-14",
+  "last": "2026-12-15",
   "since": "2025-10-25"
  },
- "fetched": "2026-12-14T23:45:38+01:00"
+ "fetched": "2026-12-16T02:15:25+01:00"
 }

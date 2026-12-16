@@ -102,36 +102,6 @@
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
    },
    {
-    "category": "Infància",
-    "end": "2026-12-14",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-14",
-    "time": "18:00",
-    "title": "Taller infantil 'Laboratori de sorpreses científiques'",
-    "url": "https://www.cerdanyola.cat/agenda/taller-infantil-laboratori-de-sorpreses-cientifiques"
-   },
-   {
-    "category": "Cursos i tallers",
-    "end": "2026-12-14",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-14",
-    "time": "18:00",
-    "title": "Xerrada de l'Escola de famílies 'Fins on he de témer les pantalles?'",
-    "url": "https://www.cerdanyola.cat/agenda/xerrada-de-lescola-de-families-fins-he-de-temer-les-pantalles"
-   },
-   {
-    "category": "",
-    "end": "2026-12-15",
-    "place": "Sala Cinema UAB",
-    "source": "uab",
-    "start": "2026-12-15",
-    "time": "15:00",
-    "title": "Projecció del film Gladiator, de Ridley Scott (2000)",
-    "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/projeccio-del-film-gladiator-de-ridley-scott-2000-1345828727816.html?detid=1346000387117"
-   },
-   {
     "category": "Esports",
     "end": "2026-12-16",
     "place": "",
@@ -262,6 +232,16 @@
     "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-3"
    },
    {
+    "category": "Altres activitats",
+    "end": "2026-12-18",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-18",
+    "time": "17:00",
+    "title": "El Nadal amb la Marató de 3Cat. Escola FEDAC Cerdanyola",
+    "url": "https://www.cerdanyola.cat/agenda/el-nadal-amb-la-marato-de-3cat-escola-fedac-cerdanyola-0"
+   },
+   {
     "category": "Infància",
     "end": "2026-12-18",
     "place": "",
@@ -349,6 +329,16 @@
     "source": "ajuntament",
     "start": "2026-12-20",
     "time": "11:00",
+    "title": "Espectacle familiar 'El misteri de les bombolles'",
+    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-el-misteri-de-les-bombolles"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-20",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-20",
+    "time": "11:00",
     "title": "Espectacle familiar 'Toc, Toc! Qui hi ha?'",
     "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-toc-toc-qui-hi-ha"
    },
@@ -391,6 +381,16 @@
     "time": "15:00",
     "title": "'Sardanyoelada' Solidària",
     "url": "https://www.cerdanyola.cat/agenda/sardanyoelada-solidaria-0"
+   },
+   {
+    "category": "Esports",
+    "end": "2026-12-20",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-20",
+    "time": "17:30",
+    "title": "Gala Benèfica de Patinatge Artístic",
+    "url": "https://www.cerdanyola.cat/agenda/gala-benefica-de-patinatge-artistic"
    },
    {
     "category": "Música",
@@ -551,6 +551,16 @@
     "time": "19:00",
     "title": "Concert de Ginestà",
     "url": "https://www.cerdanyola.cat/agenda/concert-de-ginesta"
+   },
+   {
+    "category": "",
+    "end": "2027-01-11",
+    "place": "Auditori UAB (Facultat de Filosofia i Lletres)",
+    "source": "uab",
+    "start": "2027-01-11",
+    "time": "19:00",
+    "title": "Concert d'Any Nou de les Facultats i l'Escola de la UAB",
+    "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/concert-d-any-nou-de-les-facultats-i-l-escola-de-la-uab-1345828727816.html?detid=1346011480468"
    },
    {
     "category": "",
@@ -747,10 +757,10 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
+    "place": "Museu d'Art de Cerdanyola",
     "source": "gencat",
-    "title": "Cerdanyola, terra d’Ibers",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
+    "title": "Relats compartits. Diàlegs d'art",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
    },
    {
     "category": "Exposicions",
@@ -763,12 +773,12 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu d'Art de Cerdanyola",
+    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
     "source": "gencat",
-    "title": "Relats compartits. Diàlegs d'art",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
+    "title": "Cerdanyola, terra d’Ibers",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
    }
   ]
  },
- "fetched": "2026-12-14T23:45:38+01:00"
+ "fetched": "2026-12-16T02:15:25+01:00"
 }

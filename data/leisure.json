@@ -2057,18 +2057,18 @@
   },
   {
    "address": "Avinguda de les Corts Catalanes",
-   "cuisine": "",
+   "cuisine": "spanish",
    "group": "eat",
-   "hours": "",
+   "hours": "Mo-Th 00:00-01:00,13:00-24:00; Fr-Su 00:00-01:00,10:00-24:00",
    "km": "",
    "lat": 41.4760794,
    "lon": 2.0992533,
    "name": "Restaurant Casa Fuster",
    "osm": "way/126081101",
-   "phone": "",
+   "phone": "+34 935 893 445",
    "ref": "",
    "type": "restaurant",
-   "web": ""
+   "web": "https://casafuster.net/masia"
   },
   {
    "address": "Carretera de Bellaterra 58",
@@ -3766,5 +3766,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-14T23:45:38+01:00"
+ "fetched": "2026-12-16T02:15:25+01:00"
 }

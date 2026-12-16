@@ -1,6 +1,124 @@
 {
  "data": [
   {
+   "amount": 87350.0,
+   "date": "2026-12-14",
+   "deadline": "2026-10-22T12:00",
+   "id": "208043/IFAE-2026/19",
+   "lots": 0,
+   "organ": "Consorci Institut de Física d'Altes Energies",
+   "phase": "Formalització",
+   "title": "Suministro de un horno de plasma para el institut de física d’altes energies (ifae).",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/415002bd-da16-4f7f-a294-e25e152f7185/300969396",
+   "winners": [
+    "ANAME S.L."
+   ]
+  },
+  {
+   "amount": 4350.0,
+   "date": "2026-12-14",
+   "deadline": "2026-09-30T12:00",
+   "id": "208043/IFAE-2026/18",
+   "lots": 0,
+   "organ": "Consorci Institut de Física d'Altes Energies",
+   "phase": "Adjudicació",
+   "title": "Servei de manteniment de la sala de refrigeració líquida al mòdul del magatzem de l'edifici d del pic de l'institut de física d'altes energies (ifae).",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/25a14e57-e2ab-486f-8285-9e8dee6f1eb9/300969371",
+   "winners": [
+    "INTEGRAL REY S.L."
+   ]
+  },
+  {
+   "amount": 46793.0,
+   "date": "2026-12-14",
+   "deadline": "2026-11-17T12:00",
+   "id": "208043/IFAE-2026/17",
+   "lots": 0,
+   "organ": "Consorci Institut de Física d'Altes Energies",
+   "phase": "Adjudicació",
+   "title": "Subministrament de 5 servidors de gestió de tiering de dades del port d’informació científica (pic) de l’institut de física d’altes energies (ifae)",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/19ef0d9d-83c9-4fb2-b6ea-69aa3197143e/300969304",
+   "winners": [
+    "CATALANA DE INFORMATICA 90, SL."
+   ]
+  },
+  {
+   "amount": 6900.0,
+   "date": "2026-12-14",
+   "deadline": "2026-09-18T12:00",
+   "id": "208043/IFAE-2026/07",
+   "lots": 0,
+   "organ": "Consorci Institut de Física d'Altes Energies",
+   "phase": "Formalització",
+   "title": "Contractació d’una plataforma per la gestió integral de la prevenció de riscos laborals a l'institut de física d'altes energies (ifae).",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/25b8886e-b045-4f62-a6a0-487959d60e44/300969342",
+   "winners": [
+    "TALENTIS ORGANIZACION Y PROCESOS, S.L.U."
+   ]
+  },
+  {
+   "amount": 2961478.5,
+   "date": "2026-12-14",
+   "deadline": "2026-12-11T13:00",
+   "id": "203633/PE+OP. CGB-25345",
+   "lots": 0,
+   "organ": "Infraestructures de la Generalitat de Catalunya, SAU",
+   "phase": "Expedient en avaluació",
+   "title": "Contracte per a la redacció del projecte bàsic, el projecte executiu, i la posterior execució de les obres d'ampliació i redistribució de la Comissaria ABP de Cerdanyola del Vallès, Regió Policial Metropolitana Nord. Clau: CGB-25345",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f35be03a-ae04-40c1-947b-cd56b4534c58/300968413",
+   "winners": []
+  },
+  {
+   "amount": 21904.8,
+   "date": "2026-12-14",
+   "deadline": "2026-10-28T14:00",
+   "id": "16138154/153/2026/0022.",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Subministrament de contenidors higiènics",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d84188a3-4f2a-4132-bd41-5b70ae6ccf19/300969783",
+   "winners": [
+    "PROANDRE, SL"
+   ]
+  },
+  {
+   "amount": 79798.0,
+   "date": "2026-12-14",
+   "deadline": "2026-11-02T09:08",
+   "id": "11061850/CONTR-46/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Formalització",
+   "title": "Subministrament de l’equip de genotipat Open Array Quantstudio 12KFlex amb Accufill per al Departament de Ciència Animal i dels Aliments",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/02906eb4-6866-47b0-b720-4f769040dbf8/300968758",
+   "winners": [
+    "Life Technologies SA"
+   ]
+  },
+  {
+   "amount": 64275.47,
+   "date": "2026-12-14",
+   "deadline": "2026-10-09T09:00",
+   "id": "11061850/CONTR-42/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Adjudicació",
+   "title": "Subministrament d’un analitzador elemental orgànic FLASH SMART de Thermo Fisher Scientific per al Servei d’Anàlisi Química",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/95bea675-e8a0-4af6-b548-4b091df37a63/300968898",
+   "winners": [
+    "THERMO FISHER SCIENTIFIC SLU"
+   ]
+  },
+  {
    "amount": 154785.0,
    "date": "2026-12-11",
    "deadline": "2026-12-28T14:00",
@@ -184,21 +302,6 @@
    "type": "Subministraments",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/db01ca0c-0859-425e-8033-34cc96b1b2e7/300964227",
    "winners": []
-  },
-  {
-   "amount": 79798.0,
-   "date": "2026-12-10",
-   "deadline": "2026-11-02T09:08",
-   "id": "11061850/CONTR-46/2026",
-   "lots": 0,
-   "organ": "Universitat Autònoma de Barcelona",
-   "phase": "Adjudicació",
-   "title": "Subministrament de l’equip de genotipat Open Array Quantstudio 12KFlex amb Accufill per al Departament de Ciència Animal i dels Aliments",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/02906eb4-6866-47b0-b720-4f769040dbf8/300965552",
-   "winners": [
-    "Life Technologies SA"
-   ]
   },
   {
    "amount": 46914.56,
@@ -568,19 +671,6 @@
    "title": "Contractació d’un compressor d’heli per criogenia per l'institut de física d'altes energies (ifae).",
    "type": "Subministraments",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/140455b1-41b9-48e2-9a10-c56cd7eda507/300953318",
-   "winners": []
-  },
-  {
-   "amount": 60000.0,
-   "date": "2026-11-27",
-   "deadline": "2026-11-17T12:00",
-   "id": "208043/IFAE-2026/17",
-   "lots": 0,
-   "organ": "Consorci Institut de Física d'Altes Energies",
-   "phase": "Expedient en avaluació",
-   "title": "Subministrament de 5 servidors de gestió de tiering de dades del port d’informació científica (pic) de l’institut de física d’altes energies (ifae)",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/19ef0d9d-83c9-4fb2-b6ea-69aa3197143e/300953500",
    "winners": []
   },
   {
@@ -1093,21 +1183,6 @@
    ]
   },
   {
-   "amount": 87350.0,
-   "date": "2026-11-16",
-   "deadline": "2026-10-22T12:00",
-   "id": "208043/IFAE-2026/19",
-   "lots": 0,
-   "organ": "Consorci Institut de Física d'Altes Energies",
-   "phase": "Adjudicació",
-   "title": "Suministro de un horno de plasma para el institut de física d’altes energies (ifae).",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/415002bd-da16-4f7f-a294-e25e152f7185/300939647",
-   "winners": [
-    "ANAME S.L."
-   ]
-  },
-  {
    "amount": 326989.04,
    "date": "2026-11-13",
    "deadline": "",
@@ -1291,34 +1366,6 @@
    "winners": []
   },
   {
-   "amount": 6900.0,
-   "date": "2026-11-06",
-   "deadline": "2026-09-18T12:00",
-   "id": "208043/IFAE-2026/07",
-   "lots": 0,
-   "organ": "Consorci Institut de Física d'Altes Energies",
-   "phase": "Adjudicació",
-   "title": "Contractació d’una plataforma per la gestió integral de la prevenció de riscos laborals a l'institut de física d'altes energies (ifae).",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/25b8886e-b045-4f62-a6a0-487959d60e44/300931211",
-   "winners": [
-    "TALENTIS ORGANIZACION Y PROCESOS, S.L.U."
-   ]
-  },
-  {
-   "amount": 2961478.5,
-   "date": "2026-11-06",
-   "deadline": "2026-12-11T13:00",
-   "id": "203633/PE+OP. CGB-25345",
-   "lots": 0,
-   "organ": "Infraestructures de la Generalitat de Catalunya, SAU",
-   "phase": "Anunci de licitació",
-   "title": "Contracte per a la redacció del projecte bàsic, el projecte executiu, i la posterior execució de les obres d'ampliació i redistribució de la Comissaria ABP de Cerdanyola del Vallès, Regió Policial Metropolitana Nord. Clau: CGB-25345",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f35be03a-ae04-40c1-947b-cd56b4534c58/300931689",
-   "winners": []
-  },
-  {
    "amount": 696193.01,
    "date": "2026-11-06",
    "deadline": "2026-09-25T14:00",
@@ -1345,8 +1392,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/153bf142-cdaa-45fc-b3ba-f0c908a9f1e8/300929299",
    "winners": [
-    "GRUP CARLES, GESTIÓ I PROJECTES, SL",
-    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8"
+    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8",
+    "GRUP CARLES, GESTIÓ I PROJECTES, SL"
    ]
   },
   {
@@ -1475,8 +1522,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/35176519-81f9-460d-bfeb-2c3ca22972c2/300927023",
    "winners": [
-    "ASSOCIACIO PLASTICFREEWARE",
-    "FUNBRAIN, SL"
+    "FUNBRAIN, SL",
+    "ASSOCIACIO PLASTICFREEWARE"
    ]
   },
   {
@@ -1811,19 +1858,6 @@
    "winners": [
     "PLUS ARTS. ORGANIZACIÓN DE EVENTOS, SL"
    ]
-  },
-  {
-   "amount": 23071.2,
-   "date": "2026-10-19",
-   "deadline": "2026-10-28T14:00",
-   "id": "16138154/153/2026/0022.",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Subministrament de contenidors higiènics",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d84188a3-4f2a-4132-bd41-5b70ae6ccf19/300911942",
-   "winners": []
   },
   {
    "amount": 511250.0,
@@ -2315,19 +2349,6 @@
    "winners": [
     "INSCLIMA S.A"
    ]
-  },
-  {
-   "amount": 4500.0,
-   "date": "2026-09-14",
-   "deadline": "2026-09-30T12:00",
-   "id": "208043/IFAE-2026/18",
-   "lots": 0,
-   "organ": "Consorci Institut de Física d'Altes Energies",
-   "phase": "Anunci de licitació",
-   "title": "Servei de manteniment de la sala de refrigeració líquida al mòdul del magatzem de l'edifici d del pic de l'institut de física d'altes energies (ifae).",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/25a14e57-e2ab-486f-8285-9e8dee6f1eb9/300880178",
-   "winners": []
   },
   {
    "amount": 37050.0,
@@ -5662,21 +5683,6 @@
    ]
   },
   {
-   "amount": 1090900.0,
-   "date": "2025-11-10",
-   "deadline": "2025-09-08T13:00",
-   "id": "11061850/CONTR-76/2025",
-   "lots": 0,
-   "organ": "Universitat Autònoma de Barcelona",
-   "phase": "Formalització",
-   "title": "Subministrament, instal·lació i posada a punt d’un espectròmetre de RMN de 400 MHz, i d’una criosonda refrigerada amb heli i una consola de radiofreqüència per a un espectròmetre de RMN de 600 MHz, amb destinació al Servei de RMN de la Univ",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/a39f28d1-de01-4ca8-91dc-fe6405bf3bef/300613034",
-   "winners": [
-    "BRUKER ESPAÑOLA S.A"
-   ]
-  },
-  {
    "amount": 3000000.0,
    "date": "2025-09-02",
    "deadline": "2029-10-01T17:00",
@@ -5703,5 +5709,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-14T23:45:38+01:00"
+ "fetched": "2026-12-16T02:15:25+01:00"
 }
