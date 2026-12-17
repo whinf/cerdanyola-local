@@ -102,46 +102,6 @@
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
    },
    {
-    "category": "Esports",
-    "end": "2026-12-16",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-16",
-    "time": "10:00",
-    "title": "16a Trobada Inclusiva de Bàsquet de Cerdanyola del Vallès",
-    "url": "https://www.cerdanyola.cat/agenda/16a-trobada-inclusiva-de-basquet-de-cerdanyola-del-valles"
-   },
-   {
-    "category": "",
-    "end": "2026-12-16",
-    "place": "Sala Cinema UAB",
-    "source": "uab",
-    "start": "2026-12-16",
-    "time": "15:00",
-    "title": "Projecció del documental \"El evangelio de la revolución\"",
-    "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/projeccio-del-documental-el-evangelio-de-la-revolucion-1345828727816.html?detid=1346011307278"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-16",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-16",
-    "time": "17:00",
-    "title": "Taller de musicoteràpia per a adults",
-    "url": "https://www.cerdanyola.cat/agenda/taller-de-musicoterapia-adults"
-   },
-   {
-    "category": "Actes literaris",
-    "end": "2026-12-16",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-16",
-    "time": "18:00",
-    "title": "Presentació llibre 'Niño de noche'",
-    "url": "https://www.cerdanyola.cat/agenda/presentacio-llibre-nino-de-noche"
-   },
-   {
     "category": "",
     "end": "2026-12-17",
     "place": "Ateneu de Cerdanyola",
@@ -358,19 +318,19 @@
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-20",
-    "time": "12:00",
-    "title": "Itinerari Modernista",
-    "url": "https://www.cerdanyola.cat/agenda/itinerari-modernista-0"
+    "time": "11:00",
+    "title": "Taller familiar 'El solstici d’hivern a Ca n’Oliver: Decorem l’hivern com els ibers'",
+    "url": "https://www.cerdanyola.cat/agenda/taller-familiar-el-solstici-dhivern-ca-noliver-decorem-lhivern-com-els-ibers"
    },
    {
-    "category": "Altres activitats",
+    "category": "Activitats del Servei de Patrimoni",
     "end": "2026-12-20",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-20",
     "time": "12:00",
-    "title": "Vermut Solidari musical",
-    "url": "https://www.cerdanyola.cat/agenda/vermut-solidari-musical"
+    "title": "Itinerari Modernista",
+    "url": "https://www.cerdanyola.cat/agenda/itinerari-modernista-0"
    },
    {
     "category": "Altres activitats",
@@ -787,10 +747,10 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu d'Art de Cerdanyola",
+    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
     "source": "gencat",
-    "title": "Relats compartits. Diàlegs d'art",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
+    "title": "Cerdanyola, terra d’Ibers",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
    },
    {
     "category": "Exposicions",
@@ -803,12 +763,12 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
+    "place": "Museu d'Art de Cerdanyola",
     "source": "gencat",
-    "title": "Cerdanyola, terra d’Ibers",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
+    "title": "Relats compartits. Diàlegs d'art",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
    }
   ]
  },
- "fetched": "2026-12-16T17:00:22+01:00"
+ "fetched": "2026-12-17T01:57:12+01:00"
 }

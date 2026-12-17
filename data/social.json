@@ -23,7 +23,7 @@
     "published": "2026-03-21",
     "short": true,
     "title": "Torrente en Cataluña 🔥 #humor",
-    "views": 5469
+    "views": 5470
    },
    {
     "channel": "cerdanyola-fc",
@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2575
+    "views": 2579
    },
    {
     "channel": "propera-parada",
@@ -39,7 +39,7 @@
     "published": "2026-04-03",
     "short": true,
     "title": "¿KEBAB = FAST FOOD? #kebab #fastfood #burgerking #mcdonalds",
-    "views": 2522
+    "views": 2524
    },
    {
     "channel": "propera-parada",
@@ -47,7 +47,7 @@
     "published": "2026-05-10",
     "short": true,
     "title": "¿Quién escribe mejor 'Jordi Wild' o 'Arturo Pérez Reverte'?",
-    "views": 2215
+    "views": 2217
    },
    {
     "channel": "cerdanyola-fc",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 1971
+    "views": 1996
    },
    {
     "channel": "propera-parada",
@@ -71,7 +71,7 @@
     "published": "2026-07-09",
     "short": true,
     "title": "La canción para NO PAGAR a medias 🎤🎶",
-    "views": 1370
+    "views": 1371
    },
    {
     "channel": "alba",
@@ -95,7 +95,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 578
+    "views": 581
    },
    {
     "channel": "propera-parada",
@@ -159,7 +159,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 171
+    "views": 173
    },
    {
     "channel": "uab",
@@ -175,7 +175,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "A new harmonic RF system for ALBA",
-    "views": 169
+    "views": 170
    },
    {
     "channel": "uab",
@@ -191,7 +191,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Promoure la pau en un món amb més guerres - Veus UAB",
-    "views": 154
+    "views": 158
    },
    {
     "channel": "uab",
@@ -235,11 +235,19 @@
    },
    {
     "channel": "uab",
+    "id": "K7TvqFn8NCk",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "Cor Comunitari Art i Benestar - Documental",
+    "views": 96
+   },
+   {
+    "channel": "uab",
     "id": "RIe5OdlDmAM",
     "published": "2026-12-11",
     "short": false,
     "title": "Mirades UAB",
-    "views": 89
+    "views": 91
    },
    {
     "channel": "propera-parada",
@@ -258,20 +266,20 @@
     "views": 87
    },
    {
-    "channel": "uab",
-    "id": "K7TvqFn8NCk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "Cor Comunitari Art i Benestar - Documental",
-    "views": 84
-   },
-   {
     "channel": "propera-parada",
     "id": "cU6HVe5Rh3c",
     "published": "2026-04-09",
     "short": false,
     "title": "Todos hemos visto Torrente | 4x11 | Propera Parada",
     "views": 75
+   },
+   {
+    "channel": "alba",
+    "id": "hnfvGIkJmjk",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "ALBA Open Day 2026",
+    "views": 74
    },
    {
     "channel": "uab",
@@ -282,19 +290,19 @@
     "views": 61
    },
    {
-    "channel": "alba",
-    "id": "I2N3SZe6om0",
-    "published": "2026-07-22",
-    "short": false,
-    "title": "ALBA Workshop | Technology services for semiconductor industries and quantum technologies",
-    "views": 56
-   },
-   {
     "channel": "propera-parada",
     "id": "URyckXmR-8Y",
     "published": "2026-03-17",
     "short": true,
     "title": "Canción educativa para usar protección 😇",
+    "views": 57
+   },
+   {
+    "channel": "alba",
+    "id": "I2N3SZe6om0",
+    "published": "2026-07-22",
+    "short": false,
+    "title": "ALBA Workshop | Technology services for semiconductor industries and quantum technologies",
     "views": 56
    },
    {
@@ -311,15 +319,7 @@
     "published": "2026-11-24",
     "short": true,
     "title": "Resum dels Jocs Esportius de la UAB 2026!! 💪🤩",
-    "views": 54
-   },
-   {
-    "channel": "alba",
-    "id": "hnfvGIkJmjk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "ALBA Open Day 2026",
-    "views": 53
+    "views": 55
    },
    {
     "channel": "propera-parada",
@@ -371,6 +371,30 @@
    },
    {
     "channel": "ajuntament",
+    "id": "F8Vf6Y6o-t4",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
+    "views": 8
+   },
+   {
+    "channel": "ajuntament",
+    "id": "54gSE95ilzw",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC39 - CULTURA INFANTIL COLLADO HISTORIA TVC",
+    "views": 7
+   },
+   {
+    "channel": "ajuntament",
+    "id": "k1_LNFopLIQ",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
+    "views": 7
+   },
+   {
+    "channel": "ajuntament",
     "id": "8NSrE9hapZQ",
     "published": "2026-11-24",
     "short": false,
@@ -379,11 +403,11 @@
    },
    {
     "channel": "ajuntament",
-    "id": "F8Vf6Y6o-t4",
+    "id": "n-QSoL6-qg8",
     "published": "2026-12-16",
     "short": false,
-    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
-    "views": 4
+    "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
+    "views": 6
    },
    {
     "channel": "ajuntament",
@@ -391,31 +415,7 @@
     "published": "2026-12-16",
     "short": false,
     "title": "TVC38 - ESPORTS HOQUEI RAFA CELES",
-    "views": 2
-   },
-   {
-    "channel": "ajuntament",
-    "id": "54gSE95ilzw",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC39 - CULTURA INFANTIL COLLADO HISTORIA TVC",
-    "views": 1
-   },
-   {
-    "channel": "ajuntament",
-    "id": "k1_LNFopLIQ",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
-    "views": 1
-   },
-   {
-    "channel": "ajuntament",
-    "id": "n-QSoL6-qg8",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
-    "views": 1
+    "views": 4
    },
    {
     "channel": "ajuntament",
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-16T17:00:22+01:00"
+ "fetched": "2026-12-17T01:57:12+01:00"
 }
