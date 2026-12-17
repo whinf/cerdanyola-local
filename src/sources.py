@@ -978,7 +978,7 @@ def fetch_offers(now):
 
 
 # ---------- carburantes (Ministerio para la Transición Ecológica; reutilización libre citando la fuente) ----------
-FUEL_API = ("https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/"
+FUEL_API = ("https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/"
             "EstacionesTerrestres/FiltroMunicipio/{}")
 FUEL_TOWNS = {931: "Cerdanyola del Vallès", 1046: "Ripollet", 994: "Montcada i Reixac", 876: "Badia del Vallès",
               880: "Barberà del Vallès", 1067: "Sant Cugat del Vallès"}
