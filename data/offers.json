@@ -649,32 +649,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634798"
   },
   {
-   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-11",
-   "hours": "Jornada completa",
-   "salary": [
-    1900,
-    2500
-   ],
-   "title": "Técnico/a prl + gestión de personas",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330526"
-  },
-  {
-   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-11",
-   "hours": "Jornada completa",
-   "salary": [
-    2500,
-    3500
-   ],
-   "title": "Técnico/a de costes (sector industrial)",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330547"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-11",
@@ -815,19 +789,6 @@
    "title": "Técnico/a calidad alimentaria",
    "town": "MONTCADA I REIXAC",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329629"
-  },
-  {
-   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-25",
-   "hours": "Jornada completa",
-   "salary": [
-    2500,
-    3100
-   ],
-   "title": "Controller industrial",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329654"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -1973,5 +1934,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327081"
   }
  ],
- "fetched": "2026-12-17T12:43:21+01:00"
+ "fetched": "2026-12-17T20:45:38+01:00"
 }

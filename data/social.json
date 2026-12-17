@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2000
+    "views": 2007
    },
    {
     "channel": "propera-parada",
@@ -103,7 +103,7 @@
     "published": "2026-04-16",
     "short": false,
     "title": "Jaume Torres: Autor de 'Julio y el Cubo' | 4x12 | Propera Parada",
-    "views": 424
+    "views": 430
    },
    {
     "channel": "ajuntament",
@@ -111,7 +111,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 419
+    "views": 422
    },
    {
     "channel": "alba",
@@ -135,15 +135,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Tots els camins portaven a Roma? La xarxa que va transformar un imperi - Veus UAB",
-    "views": 208
-   },
-   {
-    "channel": "ajuntament",
-    "id": "HU2fKwO9934",
-    "published": "2026-11-26",
-    "short": false,
-    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 26- Novembre- 2026",
-    "views": 195
+    "views": 210
    },
    {
     "channel": "uab",
@@ -159,7 +151,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 174
+    "views": 176
    },
    {
     "channel": "uab",
@@ -167,7 +159,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "La vida secreta d’una bossa de sang - Veus UAB",
-    "views": 171
+    "views": 172
    },
    {
     "channel": "alba",
@@ -175,7 +167,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "A new harmonic RF system for ALBA",
-    "views": 170
+    "views": 171
    },
    {
     "channel": "uab",
@@ -223,7 +215,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "De l’euro al joule. Alfabetització energètica - Veus UAB",
-    "views": 125
+    "views": 126
    },
    {
     "channel": "uab",
@@ -231,7 +223,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "Cor Comunitari Art i Benestar - Documental",
-    "views": 99
+    "views": 110
    },
    {
     "channel": "uab",
@@ -242,19 +234,19 @@
     "views": 95
    },
    {
-    "channel": "propera-parada",
-    "id": "M61WQAPUto4",
-    "published": "2026-06-29",
-    "short": false,
-    "title": "THE LAST SHOW: Se acabó | 4x16 | Propera Parada",
-    "views": 88
-   },
-   {
     "channel": "alba",
     "id": "hnfvGIkJmjk",
     "published": "2026-12-14",
     "short": false,
     "title": "ALBA Open Day 2026",
+    "views": 93
+   },
+   {
+    "channel": "propera-parada",
+    "id": "M61WQAPUto4",
+    "published": "2026-06-29",
+    "short": false,
+    "title": "THE LAST SHOW: Se acabó | 4x16 | Propera Parada",
     "views": 88
    },
    {
@@ -272,6 +264,22 @@
     "short": false,
     "title": "Todos hemos visto Torrente | 4x11 | Propera Parada",
     "views": 75
+   },
+   {
+    "channel": "ajuntament",
+    "id": "2O4ZXtPBjP4",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
+    "views": 74
+   },
+   {
+    "channel": "ajuntament",
+    "id": "cjfVQkSyVao",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
+    "views": 67
    },
    {
     "channel": "uab",
@@ -298,20 +306,20 @@
     "views": 56
    },
    {
+    "channel": "uab",
+    "id": "ad59-RAi28A",
+    "published": "2026-11-24",
+    "short": true,
+    "title": "Resum dels Jocs Esportius de la UAB 2026!! 💪🤩",
+    "views": 56
+   },
+   {
     "channel": "propera-parada",
     "id": "vVP9XsTJXOM",
     "published": "2026-04-30",
     "short": false,
     "title": "Especial Sant Jordi a la Cervesería 134 | 4x13 | Propera Parada",
     "views": 56
-   },
-   {
-    "channel": "uab",
-    "id": "ad59-RAi28A",
-    "published": "2026-11-24",
-    "short": true,
-    "title": "Resum dels Jocs Esportius de la UAB 2026!! 💪🤩",
-    "views": 55
    },
    {
     "channel": "propera-parada",
@@ -323,34 +331,18 @@
    },
    {
     "channel": "ajuntament",
-    "id": "XfQO7imjwlw",
-    "published": "2026-11-24",
-    "short": false,
-    "title": "TVC34 - ESPORTS SALILLAS FRAGMENTS TEATRE",
-    "views": 31
-   },
-   {
-    "channel": "ajuntament",
-    "id": "DF7Wcp8PfoU",
-    "published": "2026-11-24",
-    "short": false,
-    "title": "TVC32 - PEPE COLLADO XANE XAVI GORDO JOSE LUIS RODRIGUEZ",
-    "views": 22
-   },
-   {
-    "channel": "ajuntament",
-    "id": "fodaFWc0IrE",
-    "published": "2026-11-24",
-    "short": false,
-    "title": "TVC33 - ESPORTS SALILLAS OTRO LOCUTOR MITICO",
-    "views": 19
-   },
-   {
-    "channel": "ajuntament",
     "id": "54gSE95ilzw",
     "published": "2026-12-16",
     "short": false,
     "title": "TVC39 - CULTURA INFANTIL COLLADO HISTORIA TVC",
+    "views": 11
+   },
+   {
+    "channel": "uab",
+    "id": "v4qNR9hE1Nc",
+    "published": "2026-12-17",
+    "short": true,
+    "title": "Jornada de Portes Obertes de la UAB 2027!!!🌳📚🙌",
     "views": 9
    },
    {
@@ -371,10 +363,26 @@
    },
    {
     "channel": "ajuntament",
+    "id": "ek9VqJUZ984",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC44",
+    "views": 6
+   },
+   {
+    "channel": "ajuntament",
     "id": "n-QSoL6-qg8",
     "published": "2026-12-16",
     "short": false,
     "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
+    "views": 6
+   },
+   {
+    "channel": "ajuntament",
+    "id": "tZ_YvEIpyG4",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC43 - Esports Eleccions",
     "views": 6
    },
    {
@@ -386,36 +394,12 @@
     "views": 5
    },
    {
-    "channel": "uab",
-    "id": "v4qNR9hE1Nc",
-    "published": "2026-12-17",
-    "short": true,
-    "title": "Jornada de Portes Obertes de la UAB 2027!!!🌳📚🙌",
-    "views": 2
-   },
-   {
     "channel": "ajuntament",
-    "id": "tZ_YvEIpyG4",
+    "id": "VDLRMxxsEag",
     "published": "2026-12-17",
     "short": false,
-    "title": "TVC43 - Esports Eleccions",
-    "views": 1
-   },
-   {
-    "channel": "ajuntament",
-    "id": "2O4ZXtPBjP4",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
-    "views": 0
-   },
-   {
-    "channel": "ajuntament",
-    "id": "Cet398EFZKk",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC41 - 23nov86 y 30dic86 - TONI ALVARO NADAL ESPORTS CORAL CERDANYOLA",
-    "views": 0
+    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
+    "views": 3
    },
    {
     "channel": "ajuntament",
@@ -423,14 +407,30 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC42 - Esports Antonio Lopez",
-    "views": 0
+    "views": 3
    },
    {
     "channel": "ajuntament",
-    "id": "ek9VqJUZ984",
+    "id": "gMLN5-FBlms",
     "published": "2026-12-17",
     "short": false,
-    "title": "TVC44",
+    "title": "TVC46 - 15maig86 - PTV CELES MARAGALL TONI ALVARO CARMEN MARTINEZ ROSER QUIJADA",
+    "views": 2
+   },
+   {
+    "channel": "ajuntament",
+    "id": "oRz3aXuZibg",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC45 - Roser de Maig 86 FLAMENCO",
+    "views": 1
+   },
+   {
+    "channel": "ajuntament",
+    "id": "Cet398EFZKk",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC41 - 23nov86 y 30dic86 - TONI ALVARO NADAL ESPORTS CORAL CERDANYOLA",
     "views": 0
    },
    {
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-17T12:43:21+01:00"
+ "fetched": "2026-12-17T20:45:38+01:00"
 }

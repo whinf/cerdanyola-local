@@ -122,7 +122,7 @@
     "url": "https://www.cerdanyola.cat/agenda/ple-municipal-de-desembre-de-2026"
    },
    {
-    "category": "Cinema",
+    "category": "",
     "end": "2026-12-17",
     "place": "",
     "source": "ajuntament",
@@ -190,6 +190,16 @@
     "time": "17:00",
     "title": "El Nadal amb la Marató de 3Cat. Escola FEDAC Cerdanyola",
     "url": "https://www.cerdanyola.cat/agenda/el-nadal-amb-la-marato-de-3cat-escola-fedac-cerdanyola-0"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2026-12-20",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-18",
+    "time": "17:00",
+    "title": "Trenet de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-5"
    },
    {
     "category": "Infància",
@@ -291,16 +301,6 @@
     "time": "10:00",
     "title": "Fireta de Nadal a Les Fontetes",
     "url": "https://www.cerdanyola.cat/agenda/fireta-de-nadal-les-fontetes"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-20",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-20",
-    "time": "11:00",
-    "title": "Espectacle familiar 'El misteri de les bombolles'",
-    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-el-misteri-de-les-bombolles"
    },
    {
     "category": "Infància",
@@ -479,8 +479,18 @@
     "source": "ajuntament",
     "start": "2026-12-27",
     "time": "10:30",
-    "title": "Contacontes al Domo de Nadal - Parc del Turonet",
-    "url": "https://www.cerdanyola.cat/agenda/contacontes-al-domo-de-nadal-parc-del-turonet-0"
+    "title": "Contacontes al Domo del Parc de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/contacontes-al-domo-del-parc-de-nadal-0"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-27",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-27",
+    "time": "17:00",
+    "title": "El Laboratori de la Fada Alba",
+    "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-4"
    },
    {
     "category": "Infància",
@@ -491,6 +501,16 @@
     "time": "10:00",
     "title": "Tallers científics al Domo de Nadal",
     "url": "https://www.cerdanyola.cat/agenda/tallers-cientifics-al-domo-de-nadal"
+   },
+   {
+    "category": "Festes populars",
+    "end": "2026-12-29",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-29",
+    "time": "19:00",
+    "title": "Presentació de la revista dels Tres Tombs 2027 i Pas de Banderes",
+    "url": "https://www.cerdanyola.cat/agenda/presentacio-de-la-revista-dels-tres-tombs-2027-i-pas-de-banderes"
    },
    {
     "category": "Infància",
@@ -543,6 +563,16 @@
     "url": "https://www.cerdanyola.cat/agenda/festa-de-cap-dany-amb-dj-0"
    },
    {
+    "category": "Infància",
+    "end": "2027-01-02",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-02",
+    "time": "17:00",
+    "title": "Ambaixada Reial",
+    "url": "https://www.cerdanyola.cat/agenda/ambaixada-reial-6"
+   },
+   {
     "category": "Joventut",
     "end": "2027-01-03",
     "place": "",
@@ -561,6 +591,16 @@
     "time": "19:00",
     "title": "Concert d'Any Nou de les Facultats i l'Escola de la UAB",
     "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/concert-d-any-nou-de-les-facultats-i-l-escola-de-la-uab-1345828727816.html?detid=1346011480468"
+   },
+   {
+    "category": "",
+    "end": "2027-01-14",
+    "place": "Sala Teatre UAB",
+    "source": "uab",
+    "start": "2027-01-14",
+    "time": "13:45",
+    "title": "Concert d'Hivern de la UAB",
+    "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/concert-d-hivern-de-la-uab-1345828727816.html?detid=1346011480587"
    },
    {
     "category": "",
@@ -757,10 +797,10 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu d'Art de Cerdanyola",
+    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
     "source": "gencat",
-    "title": "Relats compartits. Diàlegs d'art",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
+    "title": "Cerdanyola, terra d’Ibers",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
    },
    {
     "category": "Exposicions",
@@ -773,12 +813,12 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
+    "place": "Museu d'Art de Cerdanyola",
     "source": "gencat",
-    "title": "Cerdanyola, terra d’Ibers",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
+    "title": "Relats compartits. Diàlegs d'art",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
    }
   ]
  },
- "fetched": "2026-12-17T12:43:21+01:00"
+ "fetched": "2026-12-17T20:45:38+01:00"
 }
