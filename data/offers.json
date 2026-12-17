@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "Empresa Sector Empresarial",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-17",
+   "hours": "Jornada completa",
+   "salary": [
+    1800,
+    2000
+   ],
+   "title": "Tècnic/a d'administració",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330867"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral temporal (3 mesos)",
    "date": "2026-12-16",
@@ -571,6 +584,45 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327233"
   },
   {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-17",
+   "hours": "Jornada completa",
+   "salary": [
+    2071,
+    2071
+   ],
+   "title": "Personal electromecànic de manteniment industrial",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635020"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-17",
+   "hours": "Jornada completa",
+   "salary": [
+    2071,
+    2071
+   ],
+   "title": "Personal tècnic mecanic en manteniment industrial",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635026"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-17",
+   "hours": "Jornada completa",
+   "salary": [
+    2071,
+    2071
+   ],
+   "title": "Personal tècnic en manteniment industrial d'equips elèctrics",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634992"
+  },
+  {
    "company": "",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-16",
@@ -1051,6 +1103,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328256"
   },
   {
+   "company": "EMPRESA SECTOR INDUSTRIAL",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-17",
+   "hours": "Jornada parcial (8 hores - jornada diaria)",
+   "salary": [
+    1682,
+    1682
+   ],
+   "title": "Ayudante laboratorio",
+   "town": "BARBERÀ DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330832"
+  },
+  {
    "company": "PRODILLE ESPECTACLES SL",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-16",
@@ -1363,6 +1428,32 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630634"
   },
   {
+   "company": "Construcció I Restauració Viñas Sl",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-17",
+   "hours": "Jornada intensiva",
+   "salary": [
+    2300,
+    2800
+   ],
+   "title": "ENCARGADO/A DE OBRA (OFICIAL/OFICIALA 1ª PALETA)",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330865"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-17",
+   "hours": "Jornada completa",
+   "salary": [
+    1285,
+    1285
+   ],
+   "title": "Auxiliar tècnic/a de gestió de dispositius informàtics-35033",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635033"
+  },
+  {
    "company": "GROWING UP HR SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-15",
@@ -1400,19 +1491,6 @@
    "title": "Recepcionista restaurant events.213 (h/d)",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330648"
-  },
-  {
-   "company": "GROWING UP HR SL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-11",
-   "hours": "Jornada completa",
-   "salary": [
-    1500,
-    1500
-   ],
-   "title": "Recepcionista restaurant events.213 (h/d)",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330507"
   },
   {
    "company": "Empresa del sector de Recursos Humans",
@@ -1895,5 +1973,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327081"
   }
  ],
- "fetched": "2026-12-17T01:57:12+01:00"
+ "fetched": "2026-12-17T12:43:21+01:00"
 }

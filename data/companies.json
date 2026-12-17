@@ -2,6 +2,15 @@
  "data": {
   "events": [
    {
+    "activity": "Otras actividades de construccion especializada n",
+    "capital": 3000.0,
+    "date": "2026-12-17",
+    "id": "2026-12-17-568368-new",
+    "kind": "new",
+    "name": "HABITAT PROJECTS & ENERGY S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-240-08"
+   },
+   {
     "date": "2026-12-14",
     "id": "2026-12-14-559920-moved_in",
     "kind": "moved_in",
@@ -759,13 +768,14 @@
    "B 667954": "TRES MARIAS JC S.L.",
    "B 667974": "KARMAS ELITE EQUITY S.L.",
    "B 668033": "SYSTHERMIA S.L.",
+   "B 668336": "HABITAT PROJECTS & ENERGY S.L.",
    "B 69842": "TORRAGABE SA",
    "B 7054": "XR 66 SA",
    "B 9475": "ESTRUCTURAS Y OBRAS CERDANYOLA SA",
    "B 96163": "OLIMPIC CHUS SL"
   },
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "since": "2025-10-25"
  },
- "fetched": "2026-12-17T01:57:12+01:00"
+ "fetched": "2026-12-17T12:43:21+01:00"
 }

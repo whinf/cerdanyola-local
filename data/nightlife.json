@@ -55,24 +55,6 @@
    "web": "https://www.facebook.com/771195829419597"
   },
   {
-   "address": "Carrer de Portugal, 2A",
-   "cuisine": "",
-   "group": "night",
-   "hours": "",
-   "km": "",
-   "lat": 41.491514,
-   "lon": 2.133037,
-   "name": "Bar Xtre",
-   "osm": "",
-   "phone": "+34 622 551 888",
-   "ref": "",
-   "src": [
-    "meta"
-   ],
-   "type": "pub",
-   "web": "https://www.facebook.com/232977436745816"
-  },
-  {
    "address": "Carrer de les Flors 28",
    "cuisine": "",
    "group": "night",
@@ -109,6 +91,42 @@
    "web": ""
   },
   {
+   "address": "V, Carrer de Montcada, 4",
+   "cuisine": "",
+   "group": "night",
+   "hours": "",
+   "km": "",
+   "lat": 41.50055,
+   "lon": 2.135612,
+   "name": "Discoteca Hidden",
+   "osm": "",
+   "phone": "+34 673 446 665",
+   "ref": "",
+   "src": [
+    "meta"
+   ],
+   "type": "nightclub",
+   "web": "https://www.facebook.com/146331225546616"
+  },
+  {
+   "address": "Carrer de Can Mitjans, 4",
+   "cuisine": "",
+   "group": "night",
+   "hours": "",
+   "km": "",
+   "lat": 41.502455,
+   "lon": 2.136648,
+   "name": "Discoteca Latín World",
+   "osm": "",
+   "phone": "",
+   "ref": "",
+   "src": [
+    "meta"
+   ],
+   "type": "nightclub",
+   "web": "https://www.facebook.com/1863665350515520"
+  },
+  {
    "address": "Carrer de la Bona-Sort 24",
    "cuisine": "",
    "group": "night",
@@ -125,24 +143,6 @@
    ],
    "type": "cocktail_bar",
    "web": ""
-  },
-  {
-   "address": "Carrer de Can Mitjans, 4",
-   "cuisine": "",
-   "group": "night",
-   "hours": "",
-   "km": "",
-   "lat": 41.502077,
-   "lon": 2.135966,
-   "name": "Gabana Disco Show",
-   "osm": "",
-   "phone": "+34 647 723 775",
-   "ref": "",
-   "src": [
-    "meta"
-   ],
-   "type": "nightclub",
-   "web": "https://www.facebook.com/162283157242708"
   },
   {
    "address": "Carrer del Torrent, 16",
@@ -168,8 +168,8 @@
    "group": "night",
    "hours": "",
    "km": "",
-   "lat": 41.490618,
-   "lon": 2.140038,
+   "lat": 41.490931,
+   "lon": 2.139899,
    "name": "INOX La Galeria",
    "osm": "",
    "phone": "+34 609 720 102",
@@ -187,17 +187,17 @@
    "group": "night",
    "hours": "",
    "km": "",
-   "lat": 41.486861,
-   "lon": 2.138225,
-   "name": "Jamaica Cerdanyola",
+   "lat": 41.501531,
+   "lon": 2.133864,
+   "name": "Jangueo Cerdanyola",
    "osm": "",
-   "phone": "+34 651 513 781",
+   "phone": "+34 644 648 918",
    "ref": "",
    "src": [
-    "BrightQuery"
+    "meta"
    ],
    "type": "nightclub",
-   "web": ""
+   "web": "https://www.facebook.com/206790626742523"
   },
   {
    "address": "Plaza Goya 1",
@@ -255,42 +255,6 @@
    "web": "https://www.facebook.com/405901316252856"
   },
   {
-   "address": "Carretera de Barcelona, 190",
-   "cuisine": "",
-   "group": "night",
-   "hours": "",
-   "km": "",
-   "lat": 41.494676,
-   "lon": 2.146368,
-   "name": "La LLUNA CAFE Concierto",
-   "osm": "",
-   "phone": "+34 698 423 271",
-   "ref": "",
-   "src": [
-    "meta"
-   ],
-   "type": "music_venue",
-   "web": "https://www.facebook.com/661477997379059"
-  },
-  {
-   "address": "Carrer del Bosc Tancat, 2",
-   "cuisine": "",
-   "group": "night",
-   "hours": "",
-   "km": "",
-   "lat": 41.50055,
-   "lon": 2.135612,
-   "name": "Mesié",
-   "osm": "",
-   "phone": "",
-   "ref": "",
-   "src": [
-    "meta"
-   ],
-   "type": "nightclub",
-   "web": "https://www.facebook.com/312435572710456"
-  },
-  {
    "address": "Carrer de Portugal 33",
    "cuisine": "",
    "group": "night",
@@ -324,7 +288,7 @@
     "BrightQuery",
     "meta"
    ],
-   "type": "music_venue",
+   "type": "nightclub",
    "web": "https://www.facebook.com/255680121447593"
   },
   {
@@ -437,5 +401,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-16T02:15:25+01:00"
+ "fetched": "2026-12-17T12:43:21+01:00"
 }
