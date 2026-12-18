@@ -3,36 +3,6 @@
   "events": [
    {
     "category": "",
-    "end": "2026-12-20",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-09-18",
-    "time": "18:00",
-    "title": "Programació tardor-hivern Teatre Ateneu",
-    "url": "https://www.cerdanyola.cat/agenda/programacio-tardor-hivern-teatre-ateneu"
-   },
-   {
-    "category": "",
-    "end": "2026-12-30",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-09-30",
-    "time": "18:30",
-    "title": "Tardor Solidària 2026",
-    "url": "https://www.cerdanyola.cat/agenda/tardor-solidaria-2026"
-   },
-   {
-    "category": "",
-    "end": "2027-06-30",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-10-09",
-    "time": "08:00",
-    "title": "Sala de lectura i estudi a l'Ateneu",
-    "url": "https://www.cerdanyola.cat/agenda/sala-de-lectura-i-estudi-lateneu"
-   },
-   {
-    "category": "",
     "end": "2027-01-05",
     "place": "",
     "source": "ajuntament",
@@ -132,8 +102,8 @@
     "url": "https://www.cerdanyola.cat/agenda/xii-cursa-solidaria-institut-forat-del-vent"
    },
    {
-    "category": "Infància",
-    "end": "2026-12-18",
+    "category": "",
+    "end": "2026-12-20",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-18",
@@ -152,7 +122,7 @@
     "url": "https://www.cerdanyola.cat/agenda/el-nadal-amb-la-marato-de-3cat-escola-fedac-cerdanyola-0"
    },
    {
-    "category": "Altres activitats",
+    "category": "",
     "end": "2026-12-20",
     "place": "",
     "source": "ajuntament",
@@ -193,7 +163,7 @@
     "url": ""
    },
    {
-    "category": "Joventut",
+    "category": "",
     "end": "2026-12-18",
     "place": "",
     "source": "ajuntament",
@@ -203,7 +173,7 @@
     "url": "https://www.cerdanyola.cat/agenda/concert-solidari-de-musica-urbana-0"
    },
    {
-    "category": "Teatre i dansa",
+    "category": "",
     "end": "2026-12-18",
     "place": "",
     "source": "ajuntament",
@@ -228,7 +198,7 @@
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-19",
-    "time": "17:00",
+    "time": "16:30",
     "title": "Espectacles de Dansa i de Gimnàstica Rítmica",
     "url": "https://www.cerdanyola.cat/agenda/espectacles-de-dansa-i-de-gimnastica-ritmica"
    },
@@ -790,5 +760,5 @@
    }
   ]
  },
- "fetched": "2026-12-18T12:23:08+01:00"
+ "fetched": "2026-12-18T20:47:28+01:00"
 }

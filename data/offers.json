@@ -610,6 +610,55 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330961"
   },
   {
+   "company": "Associació Educativa Tropezando con Suerte",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-18",
+   "hours": "Jornada parcial tarda (3 hores - jornada setmanal)",
+   "salary": [
+    100
+   ],
+   "title": "Monitor/a para extraescolar de cocina",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331007"
+  },
+  {
+   "company": "Associació Educativa Tropezando con Suerte",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-18",
+   "hours": "Jornada parcial tarda (3 hores - jornada setmanal)",
+   "salary": [
+    100
+   ],
+   "title": "Monitor/a deportivo/a para extraescolar de korfbal",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331014"
+  },
+  {
+   "company": "Associació Educativa Tropezando con Suerte",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-18",
+   "hours": "Jornada parcial tarda (4 hores - jornada setmanal)",
+   "salary": [
+    122
+   ],
+   "title": "Monitor/a deportivo/a para extraescolar de voley femenino",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331016"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-18",
+   "hours": "Jornada completa",
+   "salary": [
+    1500,
+    1500
+   ],
+   "title": "Oficial/a de manteniment i arrenjaments de jardineres i espai urbà",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634855"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-17",
@@ -2023,5 +2072,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327081"
   }
  ],
- "fetched": "2026-12-18T12:23:08+01:00"
+ "fetched": "2026-12-18T20:47:28+01:00"
 }

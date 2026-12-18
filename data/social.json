@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2581
+    "views": 2582
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2014
+    "views": 2023
    },
    {
     "channel": "propera-parada",
@@ -127,7 +127,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Entendre l’univers mitjançant els neutrins - Veus UAB",
-    "views": 240
+    "views": 241
    },
    {
     "channel": "ajuntament",
@@ -135,7 +135,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
-    "views": 218
+    "views": 225
    },
    {
     "channel": "uab",
@@ -151,7 +151,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Noves formes de radioteràpia: més enllà de la dosi - Veus UAB",
-    "views": 185
+    "views": 186
    },
    {
     "channel": "uab",
@@ -159,7 +159,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 177
+    "views": 179
    },
    {
     "channel": "alba",
@@ -167,7 +167,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "A new harmonic RF system for ALBA",
-    "views": 173
+    "views": 175
    },
    {
     "channel": "uab",
@@ -175,7 +175,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "La vida secreta d’una bossa de sang - Veus UAB",
-    "views": 172
+    "views": 173
    },
    {
     "channel": "uab",
@@ -183,7 +183,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
-    "views": 164
+    "views": 165
    },
    {
     "channel": "uab",
@@ -191,7 +191,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Promoure la pau en un món amb més guerres - Veus UAB",
-    "views": 161
+    "views": 162
    },
    {
     "channel": "uab",
@@ -210,6 +210,14 @@
     "views": 136
    },
    {
+    "channel": "ajuntament",
+    "id": "2O4ZXtPBjP4",
+    "published": "2026-12-18",
+    "short": false,
+    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
+    "views": 133
+   },
+   {
     "channel": "alba",
     "id": "2CSWFN9W6iY",
     "published": "2026-04-17",
@@ -226,20 +234,12 @@
     "views": 126
    },
    {
-    "channel": "ajuntament",
-    "id": "2O4ZXtPBjP4",
-    "published": "2026-12-18",
-    "short": false,
-    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
-    "views": 120
-   },
-   {
     "channel": "uab",
     "id": "K7TvqFn8NCk",
     "published": "2026-12-14",
     "short": false,
     "title": "Cor Comunitari Art i Benestar - Documental",
-    "views": 115
+    "views": 117
    },
    {
     "channel": "alba",
@@ -247,7 +247,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "ALBA Open Day 2026",
-    "views": 106
+    "views": 109
    },
    {
     "channel": "uab",
@@ -255,7 +255,7 @@
     "published": "2026-12-11",
     "short": false,
     "title": "Mirades UAB",
-    "views": 103
+    "views": 105
    },
    {
     "channel": "propera-parada",
@@ -330,19 +330,27 @@
     "views": 49
    },
    {
-    "channel": "ajuntament",
-    "id": "tZ_YvEIpyG4",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC43 - Esports Eleccions",
-    "views": 15
-   },
-   {
     "channel": "uab",
     "id": "v4qNR9hE1Nc",
     "published": "2026-12-17",
     "short": true,
     "title": "Jornada de Portes Obertes de la UAB 2027!!!🌳📚🙌",
+    "views": 18
+   },
+   {
+    "channel": "ajuntament",
+    "id": "ek9VqJUZ984",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC44",
+    "views": 15
+   },
+   {
+    "channel": "ajuntament",
+    "id": "tZ_YvEIpyG4",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC43 - Esports Eleccions",
     "views": 15
    },
    {
@@ -352,14 +360,6 @@
     "short": false,
     "title": "TVC39 - CULTURA INFANTIL COLLADO HISTORIA TVC",
     "views": 11
-   },
-   {
-    "channel": "ajuntament",
-    "id": "ek9VqJUZ984",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC44",
-    "views": 10
    },
    {
     "channel": "ajuntament",
@@ -395,19 +395,19 @@
    },
    {
     "channel": "ajuntament",
+    "id": "VDLRMxxsEag",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
+    "views": 5
+   },
+   {
+    "channel": "ajuntament",
     "id": "gMLN5-FBlms",
     "published": "2026-12-17",
     "short": false,
     "title": "TVC46 - 15maig86 - PTV CELES MARAGALL TONI ALVARO CARMEN MARTINEZ ROSER QUIJADA",
     "views": 5
-   },
-   {
-    "channel": "ajuntament",
-    "id": "VDLRMxxsEag",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
-    "views": 4
    },
    {
     "channel": "ajuntament",
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-18T12:23:08+01:00"
+ "fetched": "2026-12-18T20:47:28+01:00"
 }

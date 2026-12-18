@@ -507,6 +507,17 @@
    "url": "https://cido.diba.cat/oposicions/22329273"
   },
   {
+   "end": "2026-12-27",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Psicologia Clínica i de la Salut",
+   "url": "https://cido.diba.cat/oposicions/22682612"
+  },
+  {
    "end": "2026-12-28",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -725,6 +736,17 @@
    "pool": false,
    "title": "1 plaça de Cap de la Secció d'Igualtat i feminismes, adscrit a l'Àrea de Drets, Dinamització de la ciutat, Comerç i Seguretat",
    "url": "https://cido.diba.cat/oposicions/22131133"
+  },
+  {
+   "end": "2027-01-13",
+   "group": "C1",
+   "kind": "Laboral",
+   "km": 6.7,
+   "org": "Coordinació Logística Sanitària, AIE",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Contramestre/coordinador (Santa Perpètua de Mogoda)",
+   "url": "https://cido.diba.cat/oposicions/22682666"
   },
   {
    "end": "2027-01-14",
@@ -1167,5 +1189,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-18T12:23:08+01:00"
+ "fetched": "2026-12-18T20:47:28+01:00"
 }
