@@ -2,6 +2,15 @@
  "data": {
   "events": [
    {
+    "activity": "La explotacion, gestion y administracion de gimnasios, centros deportivos, instalaciones de entrenamiento fisico,…",
+    "capital": 43390.0,
+    "date": "2026-12-18",
+    "id": "2026-12-18-571365-new",
+    "kind": "new",
+    "name": "FITNESS DONA CERDANYOLA S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-241-08"
+   },
+   {
     "activity": "Otras actividades de construccion especializada n",
     "capital": 3000.0,
     "date": "2026-12-17",
@@ -769,13 +778,14 @@
    "B 667974": "KARMAS ELITE EQUITY S.L.",
    "B 668033": "SYSTHERMIA S.L.",
    "B 668336": "HABITAT PROJECTS & ENERGY S.L.",
+   "B 668405": "FITNESS DONA CERDANYOLA S.L.",
    "B 69842": "TORRAGABE SA",
    "B 7054": "XR 66 SA",
    "B 9475": "ESTRUCTURAS Y OBRAS CERDANYOLA SA",
    "B 96163": "OLIMPIC CHUS SL"
   },
-  "last": "2026-12-17",
+  "last": "2026-12-18",
   "since": "2025-10-25"
  },
- "fetched": "2026-12-17T21:05:24+01:00"
+ "fetched": "2026-12-18T12:23:08+01:00"
 }

@@ -584,6 +584,32 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327233"
   },
   {
+   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-18",
+   "hours": "Jornada completa",
+   "salary": [
+    1800,
+    3000
+   ],
+   "title": "Técnico/a prl + igualdad (junior)",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330951"
+  },
+  {
+   "company": "GROWING UP HR SL",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-18",
+   "hours": "Jornada completa",
+   "salary": [
+    1850,
+    2160
+   ],
+   "title": "Tècnic/a de maquinària d'hostaleria - montcada i reixac - 220",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330961"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-17",
@@ -1064,6 +1090,30 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328256"
   },
   {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-18",
+   "hours": "Jornada completa",
+   "salary": [
+    1700
+   ],
+   "title": "Cuiner/a de col·lectivitats",
+   "town": "BARBERÀ DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635099"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-18",
+   "hours": "Jornada parcial matí (2 hores - jornada diaria)",
+   "salary": [
+    560
+   ],
+   "title": "Monitor/a d'educació i temps lliure",
+   "town": "BARBERÀ DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635122"
+  },
+  {
    "company": "EMPRESA SECTOR INDUSTRIAL",
    "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-12-17",
@@ -1387,6 +1437,45 @@
    "title": "Mosso/a de magatzem-repartidor/a",
    "town": "BARBERÀ DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630634"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-18",
+   "hours": "Jornada completa",
+   "salary": [
+    1700,
+    1700
+   ],
+   "title": "Cuiner/a_35184",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635184"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (2 mesos)",
+   "date": "2026-12-18",
+   "hours": "Jornada parcial tarda (6 hores - jornada diaria)",
+   "salary": [
+    1800,
+    1800
+   ],
+   "title": "Conductors de camió_35128",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635128"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-18",
+   "hours": "Jornada completa",
+   "salary": [
+    1500,
+    1500
+   ],
+   "title": "Auxiliar de cuina_35199",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635199"
   },
   {
    "company": "Construcció I Restauració Viñas Sl",
@@ -1934,5 +2023,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327081"
   }
  ],
- "fetched": "2026-12-17T20:45:38+01:00"
+ "fetched": "2026-12-18T12:23:08+01:00"
 }

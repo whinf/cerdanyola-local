@@ -1,6 +1,92 @@
 {
  "data": [
   {
+   "amount": 67867.08,
+   "date": "2026-12-17",
+   "deadline": "2026-11-20T23:59",
+   "id": "29827823/242/2026",
+   "lots": 0,
+   "organ": "Centre de Recerca Agrigenòmica (CRAG)",
+   "phase": "Adjudicació",
+   "title": "Subministrament d’actualizació de la maquinaria de tres cambres climàtiques de creixement de plantes del centre de recerca en agrigenòmica csic-irta-uab-ub (crag)",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d9ba9c3c-fdb2-4ee7-9fdd-23f924f14efb/300974708",
+   "winners": [
+    "INSTALACIONES COMERCIAL REDONDO, S.L."
+   ]
+  },
+  {
+   "amount": 14657.2,
+   "date": "2026-12-17",
+   "deadline": "2026-11-26T14:11",
+   "id": "23584847/CUCDCV-2026-19",
+   "lots": 0,
+   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
+   "phase": "Formalització",
+   "title": "Ampliació xarxa de gas del projecte H1 Àmbit de Can Costa",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/40bd1fe5-1627-4eb9-8d29-341e8384e528/300973496",
+   "winners": [
+    "NEDGIA CATALUNYA, S.A."
+   ]
+  },
+  {
+   "amount": 25506.58,
+   "date": "2026-12-17",
+   "deadline": "2026-12-09T14:00",
+   "id": "16138154/153/2026/0029",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament de bidons i ampolles d'aigua",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c5392f90-47f6-4c44-aa7e-caa790d40a92/300973513",
+   "winners": []
+  },
+  {
+   "amount": 104850.0,
+   "date": "2026-12-17",
+   "deadline": "2026-09-22T14:00",
+   "id": "16138154/153/2026/0024",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Formalització",
+   "title": "Subministrament d’un domo geodèsic",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/05624700-ecc2-4a1d-bed7-4775d9ac5a75/300973698",
+   "winners": [
+    "FINT VARK, SL"
+   ]
+  },
+  {
+   "amount": 53000.0,
+   "date": "2026-12-17",
+   "deadline": "2027-01-19T14:00",
+   "id": "11712677/4/2026",
+   "lots": 0,
+   "organ": "Fundació Hospital Clínic Veterinari MP",
+   "phase": "Anunci de licitació",
+   "title": "Contracte de subministrament d’una torre de laparoscòpia amb fluorescència",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/84bfa359-981d-457a-b440-fd93fef02edf/300968549",
+   "winners": []
+  },
+  {
+   "amount": 65200.0,
+   "date": "2026-12-17",
+   "deadline": "2026-10-22T10:43",
+   "id": "11061850/CONTR-43/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Formalització",
+   "title": "Subministrament d’un sistema làser multifotó Chameleon Ultra II de polsos ultracurts remanufacturat.",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/df3ea60e-879a-4ae7-b049-58ae60673f63/300974311",
+   "winners": [
+    "COHERENT EUROPE B.V."
+   ]
+  },
+  {
    "amount": 16528.93,
    "date": "2026-12-16",
    "deadline": "2026-09-18T14:00",
@@ -399,21 +485,6 @@
    "winners": []
   },
   {
-   "amount": 65200.0,
-   "date": "2026-12-11",
-   "deadline": "2026-10-22T10:43",
-   "id": "11061850/CONTR-43/2026",
-   "lots": 0,
-   "organ": "Universitat Autònoma de Barcelona",
-   "phase": "Adjudicació",
-   "title": "Subministrament d’un sistema làser multifotó Chameleon Ultra II de polsos ultracurts remanufacturat.",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/df3ea60e-879a-4ae7-b049-58ae60673f63/300967041",
-   "winners": [
-    "COHERENT EUROPE B.V."
-   ]
-  },
-  {
    "amount": 116280.0,
    "date": "2026-12-10",
    "deadline": "",
@@ -652,19 +723,6 @@
    "winners": []
   },
   {
-   "amount": 75000.0,
-   "date": "2026-12-03",
-   "deadline": "2026-11-20T23:59",
-   "id": "29827823/242/2026",
-   "lots": 0,
-   "organ": "Centre de Recerca Agrigenòmica (CRAG)",
-   "phase": "Expedient en avaluació",
-   "title": "Subministrament d’actualizació de la maquinaria de tres cambres climàtiques de creixement de plantes del centre de recerca en agrigenòmica csic-irta-uab-ub (crag)",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d9ba9c3c-fdb2-4ee7-9fdd-23f924f14efb/300959471",
-   "winners": []
-  },
-  {
    "amount": 49900.0,
    "date": "2026-12-02",
    "deadline": "2026-11-03T11:00",
@@ -743,21 +801,6 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/02e72e97-c561-4a3f-826f-880da96f7b43/300954038",
    "winners": []
-  },
-  {
-   "amount": 14657.2,
-   "date": "2026-11-30",
-   "deadline": "2026-11-26T14:11",
-   "id": "23584847/CUCDCV-2026-19",
-   "lots": 0,
-   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
-   "phase": "Adjudicació",
-   "title": "Ampliació xarxa de gas del projecte H1 Àmbit de Can Costa",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/40bd1fe5-1627-4eb9-8d29-341e8384e528/300955169",
-   "winners": [
-    "Oferta Nedgia"
-   ]
   },
   {
    "amount": 12038.4,
@@ -1040,21 +1083,6 @@
    ]
   },
   {
-   "amount": 104850.0,
-   "date": "2026-11-24",
-   "deadline": "2026-09-22T14:00",
-   "id": "16138154/153/2026/0024",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Adjudicació",
-   "title": "Subministrament d’un domo geodèsic",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/05624700-ecc2-4a1d-bed7-4775d9ac5a75/300948341",
-   "winners": [
-    "FINT VARK, SL"
-   ]
-  },
-  {
    "amount": 66416.63,
    "date": "2026-11-24",
    "deadline": "2026-09-17T14:00",
@@ -1093,19 +1121,6 @@
    "title": "Transport en autocar per als desplaçaments associats a diverses activitats",
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a3225a56-84a5-4315-9254-5c3823ff6070/300944492",
-   "winners": []
-  },
-  {
-   "amount": 25506.58,
-   "date": "2026-11-23",
-   "deadline": "2026-12-09T14:00",
-   "id": "16138154/153/2026/0029",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Subministrament de bidons i ampolles d'aigua",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c5392f90-47f6-4c44-aa7e-caa790d40a92/300937276",
    "winners": []
   },
   {
@@ -1465,8 +1480,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/153bf142-cdaa-45fc-b3ba-f0c908a9f1e8/300929299",
    "winners": [
-    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8",
-    "GRUP CARLES, GESTIÓ I PROJECTES, SL"
+    "GRUP CARLES, GESTIÓ I PROJECTES, SL",
+    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8"
    ]
   },
   {
@@ -1595,8 +1610,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/35176519-81f9-460d-bfeb-2c3ca22972c2/300927023",
    "winners": [
-    "FUNBRAIN, SL",
-    "ASSOCIACIO PLASTICFREEWARE"
+    "ASSOCIACIO PLASTICFREEWARE",
+    "FUNBRAIN, SL"
    ]
   },
   {
@@ -5715,19 +5730,6 @@
    ]
   },
   {
-   "amount": 30000.0,
-   "date": "2025-11-12",
-   "deadline": "2025-07-21T14:00",
-   "id": "11712474/2/2025",
-   "lots": 0,
-   "organ": "Fundació Universitat Autònoma de Barcelona MP",
-   "phase": "Anul·lació",
-   "title": "Contracte del servei de gestió, seguiment analític, monitorització i optimització de campanyes publicitàries en cercadors web, mitjans digitals i xarxes socials",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c8498f1c-9a47-44f2-8cd5-d9c15687e1c8/300615556",
-   "winners": []
-  },
-  {
    "amount": 3000000.0,
    "date": "2025-09-02",
    "deadline": "2029-10-01T17:00",
@@ -5754,5 +5756,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-17T20:45:38+01:00"
+ "fetched": "2026-12-18T12:23:08+01:00"
 }

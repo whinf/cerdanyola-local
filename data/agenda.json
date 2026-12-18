@@ -92,46 +92,6 @@
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
    },
    {
-    "category": "",
-    "end": "2026-12-17",
-    "place": "Ateneu de Cerdanyola",
-    "source": "afocer",
-    "start": "2026-12-17",
-    "time": "18:30",
-    "title": "Trobada de Nadal",
-    "url": "https://afocer.cat/event/trobada-de-nadal-2/"
-   },
-   {
-    "category": "Actes literaris",
-    "end": "2026-12-17",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-17",
-    "time": "19:00",
-    "title": "Cafè amb lletres amb Oriol Mitjà",
-    "url": "https://www.cerdanyola.cat/agenda/cafe-amb-lletres-amb-oriol-mitja"
-   },
-   {
-    "category": "Activitats polítiques",
-    "end": "2026-12-17",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-17",
-    "time": "19:30",
-    "title": "Ple Municipal de desembre de 2026",
-    "url": "https://www.cerdanyola.cat/agenda/ple-municipal-de-desembre-de-2026"
-   },
-   {
-    "category": "",
-    "end": "2026-12-17",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-17",
-    "time": "20:30",
-    "title": "Cinema: Lapönia",
-    "url": "https://www.cerdanyola.cat/agenda/cinema-laponia"
-   },
-   {
     "category": "Altres activitats",
     "end": "2026-12-18",
     "place": "",
@@ -301,6 +261,16 @@
     "time": "10:00",
     "title": "Fireta de Nadal a Les Fontetes",
     "url": "https://www.cerdanyola.cat/agenda/fireta-de-nadal-les-fontetes"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-20",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-20",
+    "time": "11:00",
+    "title": "Espectacle familiar 'El misteri de les bombolles'",
+    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-el-misteri-de-les-bombolles"
    },
    {
     "category": "Infància",
@@ -820,5 +790,5 @@
    }
   ]
  },
- "fetched": "2026-12-17T21:05:24+01:00"
+ "fetched": "2026-12-18T12:23:08+01:00"
 }

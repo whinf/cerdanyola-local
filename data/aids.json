@@ -3,7 +3,7 @@
   "calls": {
    "874462": {
     "budget": 7016166.15,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "874462",
     "level": "LOCAL",
@@ -23,7 +23,7 @@
    },
    "874975": {
     "budget": 8990000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "874975",
     "level": "AUTONOMICA",
@@ -41,7 +41,7 @@
    },
    "878606": {
     "budget": 47775000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "878606",
     "level": "ESTADO",
@@ -59,7 +59,7 @@
    },
    "882433": {
     "budget": 74804047,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "882433",
     "level": "AUTONOMICA",
@@ -77,7 +77,7 @@
    },
    "882497": {
     "budget": 360000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "882497",
     "level": "AUTONOMICA",
@@ -95,7 +95,7 @@
    },
    "882964": {
     "budget": 8388600,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "882964",
     "level": "ESTADO",
@@ -113,7 +113,7 @@
    },
    "882970": {
     "budget": 5000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "882970",
     "level": "ESTADO",
@@ -131,7 +131,7 @@
    },
    "883044": {
     "budget": 1800000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883044",
     "level": "AUTONOMICA",
@@ -149,7 +149,7 @@
    },
    "883045": {
     "budget": 2300000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883045",
     "level": "AUTONOMICA",
@@ -167,7 +167,7 @@
    },
    "883049": {
     "budget": 717000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883049",
     "level": "AUTONOMICA",
@@ -185,7 +185,7 @@
    },
    "883050": {
     "budget": 3061329.02,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883050",
     "level": "AUTONOMICA",
@@ -203,7 +203,7 @@
    },
    "883051": {
     "budget": 5550000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883051",
     "level": "AUTONOMICA",
@@ -221,7 +221,7 @@
    },
    "883052": {
     "budget": 9500000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883052",
     "level": "AUTONOMICA",
@@ -239,7 +239,7 @@
    },
    "883053": {
     "budget": 1490000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883053",
     "level": "AUTONOMICA",
@@ -257,7 +257,7 @@
    },
    "883055": {
     "budget": 6400000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883055",
     "level": "AUTONOMICA",
@@ -275,7 +275,7 @@
    },
    "883063": {
     "budget": 100000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883063",
     "level": "AUTONOMICA",
@@ -293,7 +293,7 @@
    },
    "883081": {
     "budget": 50000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883081",
     "level": "AUTONOMICA",
@@ -311,7 +311,7 @@
    },
    "883082": {
     "budget": 1450000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883082",
     "level": "AUTONOMICA",
@@ -329,7 +329,7 @@
    },
    "883210": {
     "budget": 141713753.29,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883210",
     "level": "AUTONOMICA",
@@ -347,7 +347,7 @@
    },
    "883212": {
     "budget": 267245789.2,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883212",
     "level": "AUTONOMICA",
@@ -365,7 +365,7 @@
    },
    "883316": {
     "budget": 4275000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-04-01",
     "id": "883316",
     "level": "ESTADO",
@@ -383,7 +383,7 @@
    },
    "883323": {
     "budget": 135000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-04-01",
     "id": "883323",
     "level": "ESTADO",
@@ -401,7 +401,7 @@
    },
    "883338": {
     "budget": 90000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-04-01",
     "id": "883338",
     "level": "ESTADO",
@@ -419,7 +419,7 @@
    },
    "883436": {
     "budget": 76308884.86,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883436",
     "level": "AUTONOMICA",
@@ -437,7 +437,7 @@
    },
    "883439": {
     "budget": 6000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883439",
     "level": "AUTONOMICA",
@@ -455,7 +455,7 @@
    },
    "883463": {
     "budget": 2200000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883463",
     "level": "AUTONOMICA",
@@ -473,7 +473,7 @@
    },
    "883464": {
     "budget": 2276.4,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "883464",
     "level": "AUTONOMICA",
@@ -491,7 +491,7 @@
    },
    "884066": {
     "budget": 6250.4,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "884066",
     "level": "AUTONOMICA",
@@ -509,7 +509,7 @@
    },
    "884068": {
     "budget": 2566714.86,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "884068",
     "level": "AUTONOMICA",
@@ -527,7 +527,7 @@
    },
    "884078": {
     "budget": 273575.2,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "884078",
     "level": "AUTONOMICA",
@@ -545,7 +545,7 @@
    },
    "885902": {
     "budget": 425000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "885902",
     "level": "AUTONOMICA",
@@ -563,7 +563,7 @@
    },
    "886334": {
     "budget": 315000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-07-31",
     "id": "886334",
     "level": "ESTADO",
@@ -581,7 +581,7 @@
    },
    "886525": {
     "budget": 121460245.44,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "886525",
     "level": "AUTONOMICA",
@@ -599,7 +599,7 @@
    },
    "886526": {
     "budget": 11853700.61,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "886526",
     "level": "AUTONOMICA",
@@ -617,7 +617,7 @@
    },
    "887240": {
     "budget": 31992.03,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "887240",
     "level": "LOCAL",
@@ -635,7 +635,7 @@
    },
    "888922": {
     "budget": 280000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2029-04-01",
     "id": "888922",
     "level": "ESTADO",
@@ -653,7 +653,7 @@
    },
    "889337": {
     "budget": 323644.2,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "889337",
     "level": "AUTONOMICA",
@@ -671,7 +671,7 @@
    },
    "889350": {
     "budget": 39251.89,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "889350",
     "level": "AUTONOMICA",
@@ -691,7 +691,7 @@
    },
    "889351": {
     "budget": 2935467.55,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "889351",
     "level": "AUTONOMICA",
@@ -709,7 +709,7 @@
    },
    "889362": {
     "budget": 30451.12,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "889362",
     "level": "AUTONOMICA",
@@ -727,7 +727,7 @@
    },
    "890274": {
     "budget": 300000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "890274",
     "level": "ESTADO",
@@ -745,7 +745,7 @@
    },
    "890279": {
     "budget": 115000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "890279",
     "level": "ESTADO",
@@ -763,7 +763,7 @@
    },
    "890282": {
     "budget": 50000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "890282",
     "level": "ESTADO",
@@ -781,7 +781,7 @@
    },
    "890285": {
     "budget": 5000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "890285",
     "level": "ESTADO",
@@ -799,7 +799,7 @@
    },
    "890291": {
     "budget": 750000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "890291",
     "level": "ESTADO",
@@ -817,7 +817,7 @@
    },
    "890292": {
     "budget": 260000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "890292",
     "level": "ESTADO",
@@ -835,7 +835,7 @@
    },
    "890300": {
     "budget": 900000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "890300",
     "level": "ESTADO",
@@ -853,7 +853,7 @@
    },
    "890304": {
     "budget": 800000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "890304",
     "level": "ESTADO",
@@ -871,7 +871,7 @@
    },
    "891205": {
     "budget": 500000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2029-12-18",
     "id": "891205",
     "level": "AUTONOMICA",
@@ -889,7 +889,7 @@
    },
    "891207": {
     "budget": 500000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2029-12-18",
     "id": "891207",
     "level": "AUTONOMICA",
@@ -907,7 +907,7 @@
    },
    "891856": {
     "budget": 120000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "891856",
     "level": "LOCAL",
@@ -927,7 +927,7 @@
    },
    "891858": {
     "budget": 110000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "891858",
     "level": "LOCAL",
@@ -947,7 +947,7 @@
    },
    "903505": {
     "budget": 2665230291.03,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-30",
     "id": "903505",
     "level": "AUTONOMICA",
@@ -966,7 +966,7 @@
    },
    "904575": {
     "budget": 30000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "904575",
     "level": "AUTONOMICA",
@@ -984,7 +984,7 @@
    },
    "910930": {
     "budget": 65000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "910930",
     "level": "LOCAL",
@@ -1004,7 +1004,7 @@
    },
    "911185": {
     "budget": 140000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-03-01",
     "id": "911185",
     "level": "AUTONOMICA",
@@ -1022,7 +1022,7 @@
    },
    "911796": {
     "budget": 28986255.24,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "911796",
     "level": "LOCAL",
@@ -1040,7 +1040,7 @@
    },
    "912767": {
     "budget": 2423800,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "912767",
     "level": "AUTONOMICA",
@@ -1058,7 +1058,7 @@
    },
    "915158": {
     "budget": 67500000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-09-30",
     "id": "915158",
     "level": "ESTADO",
@@ -1076,7 +1076,7 @@
    },
    "915162": {
     "budget": 3750000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-09-30",
     "id": "915162",
     "level": "ESTADO",
@@ -1094,7 +1094,7 @@
    },
    "915163": {
     "budget": 3750000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-09-30",
     "id": "915163",
     "level": "ESTADO",
@@ -1112,7 +1112,7 @@
    },
    "915198": {
     "budget": 197943224.4,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-09-30",
     "id": "915198",
     "level": "ESTADO",
@@ -1130,7 +1130,7 @@
    },
    "915199": {
     "budget": 10996845.8,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-09-30",
     "id": "915199",
     "level": "ESTADO",
@@ -1148,7 +1148,7 @@
    },
    "915204": {
     "budget": 10996845.8,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-09-30",
     "id": "915204",
     "level": "ESTADO",
@@ -1166,7 +1166,7 @@
    },
    "916806": {
     "budget": 1046100,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-10-15",
     "id": "916806",
     "level": "AUTONOMICA",
@@ -1184,7 +1184,7 @@
    },
    "917685": {
     "budget": 200000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-02-26",
     "id": "917685",
     "level": "AUTONOMICA",
@@ -1200,28 +1200,9 @@
      "people"
     ]
    },
-   "920887": {
-    "budget": 700000,
-    "checked": "2026-12-11",
-    "end": "2026-12-17",
-    "id": "920887",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT D'EMPRESA I TREBALL  ",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-07-22",
-    "region": "CATALUÑA",
-    "start": "2026-11-23",
-    "term": "",
-    "title": "Subvenciones a las entidades organizadoras de actividades feriales para mejorar la competitivdtad del sector fierial catalán 2027 (convocatoria anticipada)",
-    "title_ca": "Subvencions a les entitats organitzadores d'activitats firals per millorar la competitivitat del sector firal català 2027 (convocatòria anticipada)",
-    "who": [
-     "business",
-     "entities"
-    ]
-   },
    "921964": {
     "budget": 60000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "921964",
     "level": "ESTADO",
@@ -1240,7 +1221,7 @@
    },
    "922053": {
     "budget": 11500,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "922053",
     "level": "AUTONOMICA",
@@ -1259,7 +1240,7 @@
    },
    "922490": {
     "budget": 32000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "922490",
     "level": "AUTONOMICA",
@@ -1277,7 +1258,7 @@
    },
    "922783": {
     "budget": 350000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "922783",
     "level": "ESTADO",
@@ -1295,7 +1276,7 @@
    },
    "928059": {
     "budget": 5000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-10-07",
     "id": "928059",
     "level": "AUTONOMICA",
@@ -1313,7 +1294,7 @@
    },
    "931088": {
     "budget": 50000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "931088",
     "level": "ESTADO",
@@ -1331,7 +1312,7 @@
    },
    "933756": {
     "budget": 1590813.9,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2030-09-26",
     "id": "933756",
     "level": "AUTONOMICA",
@@ -1349,7 +1330,7 @@
    },
    "934800": {
     "budget": 1000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "934800",
     "level": "ESTADO",
@@ -1367,7 +1348,7 @@
    },
    "934857": {
     "budget": 200000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "934857",
     "level": "ESTADO",
@@ -1385,7 +1366,7 @@
    },
    "937289": {
     "budget": 37628660.23,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-03-02",
     "id": "937289",
     "level": "AUTONOMICA",
@@ -1403,7 +1384,7 @@
    },
    "938077": {
     "budget": 57000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-12-31",
     "id": "938077",
     "level": "ESTADO",
@@ -1421,7 +1402,7 @@
    },
    "938086": {
     "budget": 1800000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-12-31",
     "id": "938086",
     "level": "ESTADO",
@@ -1439,7 +1420,7 @@
    },
    "938087": {
     "budget": 1200000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2028-12-31",
     "id": "938087",
     "level": "ESTADO",
@@ -1457,7 +1438,7 @@
    },
    "938389": {
     "budget": 80000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-10-04",
     "id": "938389",
     "level": "ESTADO",
@@ -1475,7 +1456,7 @@
    },
    "938391": {
     "budget": 32900,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-02-19",
     "id": "938391",
     "level": "ESTADO",
@@ -1493,7 +1474,7 @@
    },
    "938394": {
     "budget": 135000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-07-12",
     "id": "938394",
     "level": "ESTADO",
@@ -1511,7 +1492,7 @@
    },
    "938401": {
     "budget": 38700,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-07-09",
     "id": "938401",
     "level": "ESTADO",
@@ -1529,7 +1510,7 @@
    },
    "938404": {
     "budget": 36300,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-02-15",
     "id": "938404",
     "level": "ESTADO",
@@ -1547,7 +1528,7 @@
    },
    "938414": {
     "budget": 55000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-09-06",
     "id": "938414",
     "level": "ESTADO",
@@ -1565,7 +1546,7 @@
    },
    "938420": {
     "budget": 50000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-02-12",
     "id": "938420",
     "level": "ESTADO",
@@ -1583,7 +1564,7 @@
    },
    "938422": {
     "budget": 23800,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-04-20",
     "id": "938422",
     "level": "ESTADO",
@@ -1601,7 +1582,7 @@
    },
    "938482": {
     "budget": 60000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-15",
     "id": "938482",
     "level": "ESTADO",
@@ -1619,7 +1600,7 @@
    },
    "938504": {
     "budget": 100000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-15",
     "id": "938504",
     "level": "ESTADO",
@@ -1637,7 +1618,7 @@
    },
    "938566": {
     "budget": 50000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-15",
     "id": "938566",
     "level": "ESTADO",
@@ -1655,7 +1636,7 @@
    },
    "938586": {
     "budget": 35000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-03-19",
     "id": "938586",
     "level": "ESTADO",
@@ -1673,7 +1654,7 @@
    },
    "938587": {
     "budget": 40000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-06-30",
     "id": "938587",
     "level": "ESTADO",
@@ -1691,7 +1672,7 @@
    },
    "938592": {
     "budget": 42700,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-15",
     "id": "938592",
     "level": "ESTADO",
@@ -1709,7 +1690,7 @@
    },
    "939377": {
     "budget": 379390.9,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-31",
     "id": "939377",
     "level": "AUTONOMICA",
@@ -1723,43 +1704,6 @@
     "title_ca": "Reemborsament prestació d'orfanesa 2026",
     "who": [
      "people"
-    ]
-   },
-   "940640": {
-    "budget": 669016,
-    "checked": "2026-12-16",
-    "end": "2026-12-17",
-    "id": "940640",
-    "level": "AUTONOMICA",
-    "organ": "AGÈNCIA DE RESIDUS DE CATALUNYA",
-    "purpose": "Otras actuaciones de carácter económico",
-    "received": "2026-11-09",
-    "region": "CATALUÑA",
-    "start": "2026-11-17",
-    "term": "",
-    "title": "Subvenciones destinadas a la limpieza, la retirada, el transporte y el tratamiento de los residuos deamianto a causa de episodios meteorológicos excepcionales ocatastróficos informados por el Servicio Meteorológico de Cataluña (Meteocat)",
-    "title_ca": "Subvencions destinades a la neteja, la retirada, el transport i el tractament dels residus d'amiant(fibrociment) a causa d'episodis meteorològics excepcionals o catastròfics informatspel Servei Meteorològic de Catalunya (Meteocat)",
-    "who": [
-     "business",
-     "entities"
-    ]
-   },
-   "940893": {
-    "budget": 3740000,
-    "checked": "2026-12-16",
-    "end": "2026-12-17",
-    "id": "940893",
-    "level": "AUTONOMICA",
-    "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
-    "purpose": "Cultura",
-    "received": "2026-11-09",
-    "region": "CATALUÑA",
-    "start": "2026-11-17",
-    "term": "",
-    "title": "Convocatoria de subvenciones en especie para la adquisición de novedades editoriales en catalán o en occitano destinadas a las bibliotecas del Sistema de Lectura Pública de Cataluña",
-    "title_ca": "Convocatòria de subvencions en espècie per a l'adquisició de novetats editorials en català o en occità destinades a les biblioteques del Sistema de Lectura Pública de Catalunya",
-    "who": [
-     "entities"
     ]
    },
    "941145": {
@@ -1816,24 +1760,6 @@
      "business"
     ]
    },
-   "941599": {
-    "budget": 400000,
-    "checked": "2026-12-17",
-    "end": "2026-12-17",
-    "id": "941599",
-    "level": "AUTONOMICA",
-    "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
-    "purpose": "Cultura",
-    "received": "2026-11-12",
-    "region": "CATALUÑA",
-    "start": "2026-11-19",
-    "term": "",
-    "title": "Convocatoria de subvenciones para la adquisición de fondos bibliográficos o documentales destinados a bibliotecas del Sistema de Lectura Pública de Cataluña en ferias o mercados especializados",
-    "title_ca": "Convocatòria de subvencions per a l'adquisició de fons bibliogràfics o documentals destinats a biblioteques del Sistema de Lectura Pública de Catalunya en fires o mercats especialitzats",
-    "who": [
-     "entities"
-    ]
-   },
    "941791": {
     "budget": 30000,
     "checked": "2026-12-17",
@@ -1854,7 +1780,7 @@
    },
    "941902": {
     "budget": 2349930,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-28",
     "id": "941902",
     "level": "LOCAL",
@@ -1872,7 +1798,7 @@
    },
    "941903": {
     "budget": 900000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-21",
     "id": "941903",
     "level": "AUTONOMICA",
@@ -1890,7 +1816,7 @@
    },
    "941955": {
     "budget": 1000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-04-16",
     "id": "941955",
     "level": "ESTADO",
@@ -1908,7 +1834,7 @@
    },
    "942060": {
     "budget": 7222222.22,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "942060",
     "level": "AUTONOMICA",
@@ -1960,24 +1886,6 @@
      "entities"
     ]
    },
-   "942500": {
-    "budget": 80000,
-    "checked": "2026-12-16",
-    "end": "",
-    "id": "942500",
-    "level": "LOCAL",
-    "organ": "ÀREA METROPOLITANA DE BARCELONA",
-    "purpose": "Cultura",
-    "received": "2026-11-17",
-    "region": "AREA METROPOLITANA DE BARCELONA",
-    "start": "",
-    "term": "",
-    "title": "Subvención a favor de la UPC para la exposición 'La construcción de la Metrópoli. Planes urbanísticos y realidad territorial en la Región urbana de Barcelona 1859-2026' (Exp. 2026/902326)",
-    "title_ca": "Subvenció a favor de la UPC per a l'exposició \"La constracció de la Metròpoli. Plans urbanístic i realitat territorial a la Regió urbana de Barcelona 1859-2026\" (Exp. 2026/902326)",
-    "who": [
-     "entities"
-    ]
-   },
    "942531": {
     "budget": 5600000,
     "checked": "2026-12-16",
@@ -1994,24 +1902,6 @@
     "title_ca": "Ajuts per a les inversions per a les installacions de transformació i i comercialització vitivinícoles 2023-2027",
     "who": [
      "business"
-    ]
-   },
-   "942542": {
-    "budget": 30000,
-    "checked": "2026-12-16",
-    "end": "",
-    "id": "942542",
-    "level": "LOCAL",
-    "organ": "ÀREA METROPOLITANA DE BARCELONA",
-    "purpose": "Servicios Sociales y Promoción Social",
-    "received": "2026-11-17",
-    "region": "AREA METROPOLITANA DE BARCELONA",
-    "start": "",
-    "term": "",
-    "title": "Subvención a favor de Taula d’Entitats del Tercer Sector Social de Catalunya para la promoción de las entidades sociales metropolitanas así como incidir de manera estructural en ámbitos estratégicos como el derecho a la vivienda y el envejecimiento (Exp.",
-    "title_ca": "Subvenció a favor de Taula d’Entitats del Tercer Sector Social de Catalunya per a la promoció de les entitats socials metropolitanes així com incidir de manera estructural en àmbits estratègics com el dret a l’habitatge i l’envelliment (Exp. 2026/90385)",
-    "who": [
-     "entities"
     ]
    },
    "942560": {
@@ -2032,46 +1922,9 @@
      "business"
     ]
    },
-   "942577": {
-    "budget": 44693.34,
-    "checked": "2026-12-16",
-    "end": "",
-    "id": "942577",
-    "level": "LOCAL",
-    "organ": "ÀREA METROPOLITANA DE BARCELONA",
-    "purpose": "Sanidad",
-    "received": "2026-11-17",
-    "region": "AREA METROPOLITANA DE BARCELONA",
-    "start": "",
-    "term": "",
-    "title": "Subvención a favor del Consejo Comarcal del Baix Llobregat para la financiación de las actividades del Servicio de Control de Mosquitos de la campaña de 2026 (Exp. 2026/903904)",
-    "title_ca": "Subvenció a favor del Consell Comarcal del Baix Llobregat per al finançament de les activitats del Servei de Control de Mosquits de la campanya de 2026 (Exp. 2026/903904)",
-    "who": [
-     "entities"
-    ]
-   },
-   "943016": {
-    "budget": 1750000,
-    "checked": "2026-12-16",
-    "end": "2026-12-17",
-    "id": "943016",
-    "level": "AUTONOMICA",
-    "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
-    "purpose": "Cultura",
-    "received": "2026-11-18",
-    "region": "CATALUÑA",
-    "start": "2026-11-26",
-    "term": "",
-    "title": "Convocatoria de subvenciones para la organización de acontecimientos de contenido cultural digital en Cataluña",
-    "title_ca": "Convocatòria de subvencions per a l'organització d'esdeveniments de contingut cultural digital a Catalunya",
-    "who": [
-     "business",
-     "people"
-    ]
-   },
    "943723": {
     "budget": 23127236.93,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-18",
     "id": "943723",
     "level": "AUTONOMICA",
@@ -2090,7 +1943,7 @@
    },
    "943739": {
     "budget": 57500,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "943739",
     "level": "LOCAL",
@@ -2453,7 +2306,7 @@
    },
    "944949": {
     "budget": 1000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "944949",
     "level": "AUTONOMICA",
@@ -2471,7 +2324,7 @@
    },
    "945017": {
     "budget": 1800000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-07-20",
     "id": "945017",
     "level": "AUTONOMICA",
@@ -2489,7 +2342,7 @@
    },
    "945034": {
     "budget": 12000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2026-12-29",
     "id": "945034",
     "level": "AUTONOMICA",
@@ -2503,25 +2356,6 @@
     "title_ca": "L'objecte de l'ajut Carnet Jove de Còmic és fomentar i promoure l'accés al món professional dels joves dibuixants i guionistes de vinyetes.",
     "who": [
      "people"
-    ]
-   },
-   "945036": {
-    "budget": 280000,
-    "checked": "2026-12-11",
-    "end": "",
-    "id": "945036",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT D'EDUCACIÓ I FORMACIÓ PROFESSIONAL",
-    "purpose": "Educación",
-    "received": "2026-11-26",
-    "region": "CATALUÑA",
-    "start": "",
-    "term": "10 Dies Hàbils",
-    "title": "Subvencionar a centros privados concertados en el marco del Plan para la mejora de las oportunidades educativas,con un índice de complejidad igual o superior a 2 recogidos en la Classificació de complejidad 2021 del Consejo Superior de Evaluación",
-    "title_ca": "Subvencionar als centres privats concertats en el marc del Pla de millora d'oportunitats educatives, amb un índex de complexitat igual o superior a 2 recollits a la Classificació de complexitat 2021 del Consell Superior d'Avaluació del Sistema Educatiu.",
-    "who": [
-     "business",
-     "entities"
     ]
    },
    "945161": {
@@ -2819,7 +2653,7 @@
    },
    "946721": {
     "budget": 425000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-01-28",
     "id": "946721",
     "level": "AUTONOMICA",
@@ -2837,7 +2671,7 @@
    },
    "946945": {
     "budget": 4500,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-02-05",
     "id": "946945",
     "level": "LOCAL",
@@ -2855,7 +2689,7 @@
    },
    "946952": {
     "budget": 60000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "946952",
     "level": "ESTADO",
@@ -2874,7 +2708,7 @@
    },
    "946956": {
     "budget": 344358,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "946956",
     "level": "ESTADO",
@@ -2892,7 +2726,7 @@
    },
    "947012": {
     "budget": 77446.69,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "947012",
     "level": "AUTONOMICA",
@@ -2900,7 +2734,7 @@
     "purpose": "Servicios Sociales y Promoción Social",
     "received": "2026-12-04",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-16",
     "term": "1 Mesos",
     "title": "Resolución por la que se abre la convocatoria para la concesión de subvenciones a entidades sin ánimo de lucro que lleven a cabo actuaciones cívicas, sociales, educativas, lúdicas, culturales y deportivas en el barrio de la Mina, en Sant Adrià de Besòs, p",
     "title_ca": "Resolució per la qual s'obre la convocatòria per a la concessió de subvencions a entitats sense ànim de lucre que duguin a terme actuacions cíviques, socials, educatives, lúdiques, culturals i esportives al barri de la Mina, a Sant Adrià de Besòs, per a l",
@@ -2928,7 +2762,7 @@
    },
    "947369": {
     "budget": 42000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "947369",
     "level": "ESTADO",
@@ -2983,7 +2817,7 @@
    },
    "947638": {
     "budget": 125000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "947638",
     "level": "AUTONOMICA",
@@ -2991,7 +2825,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-12-10",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-15",
     "term": "15 Dies Hàbils",
     "title": "Ayudas al fomento de las razas autóctonas para el año 2027",
     "title_ca": "Ajuts al foment de les races autòctones per a l'any 2027",
@@ -3001,7 +2835,7 @@
    },
    "947662": {
     "budget": 10137814.8,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "2027-02-24",
     "id": "947662",
     "level": "AUTONOMICA",
@@ -3021,7 +2855,7 @@
    },
    "948002": {
     "budget": 3000000,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "end": "",
     "id": "948002",
     "level": "ESTADO",
@@ -3274,18 +3108,63 @@
     "who": [
      "people"
     ]
+   },
+   "949639": {
+    "budget": 125000,
+    "checked": "2026-12-18",
+    "end": "",
+    "id": "949639",
+    "level": "AUTONOMICA",
+    "organ": "INSTITUT PER AL DESENVOLUPAMENT I LA PROMOCIÓ DE L'ALT PIRINEU I ARAN (IDAPA)",
+    "purpose": "Otras actuaciones de carácter económico",
+    "received": "2026-12-17",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "20 Dies Naturals",
+    "title": "Elaboración y actualización del inventario municipal de caminos",
+    "title_ca": "Elaboració i actualització de l’inventari municipal de camins.",
+    "who": [
+     "entities"
+    ]
+   },
+   "949642": {
+    "budget": 600000,
+    "checked": "2026-12-18",
+    "end": "2027-02-18",
+    "id": "949642",
+    "level": "LOCAL",
+    "organ": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+    "purpose": "Otras Prestaciones económicas",
+    "received": "2026-12-17",
+    "region": "DIPUTACIÓN PROV. DE BARCELONA",
+    "start": "2027-01-15",
+    "term": "",
+    "title": "Concesión de subvenciones a favor de personas jurídicas privadas sin ánimo de lucro para conmemoraciones de acontecimientos, para conmemoraciones aprobadas por parte de la generalitat de cataluña para actividades excepcionales y/o singulares - 2027",
+    "title_ca": "Concessió de subvencions a favor de persones jurídiques privades sense ànim de lucre per commemoracions d'esdeveniments, per a commemoracions aprovades per part de la generalitat de catalunya i per activitats excepcionals i/o singulars - 2027",
+    "who": [
+     "entities"
+    ]
+   },
+   "949651": {
+    "budget": 700000,
+    "checked": "2026-12-18",
+    "end": "2027-02-12",
+    "id": "949651",
+    "level": "LOCAL",
+    "organ": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+    "purpose": "Servicios Sociales y Promoción Social",
+    "received": "2026-12-17",
+    "region": "DIPUTACIÓN PROV. DE BARCELONA",
+    "start": "2026-12-28",
+    "term": "",
+    "title": "Concesión de subvenciones en régimen de concurrencia competitiva del área de feminismos e igualdad a favor de entidades sin ánimo de lucro para el año 2027.",
+    "title_ca": "Concessió de subvencions en règim de concurrència competitiva de l’àrea de feminismes i igualtat a favor d’entitats sense finalitat de lucre per a l’any 2027",
+    "who": [
+     "entities"
+    ]
    }
   },
   "closed": [
-   "875810",
-   "875820",
-   "875825",
-   "875833",
-   "875839",
-   "875849",
-   "875964",
-   "875971",
-   "876033",
    "876213",
    "876258",
    "876282",
@@ -4581,6 +4460,7 @@
    "920776",
    "920778",
    "920886",
+   "920887",
    "920944",
    "921017",
    "921019",
@@ -5037,6 +4917,7 @@
    "940566",
    "940567",
    "940568",
+   "940640",
    "940645",
    "940650",
    "940653",
@@ -5046,6 +4927,7 @@
    "940869",
    "940875",
    "940881",
+   "940893",
    "940897",
    "941319",
    "941322",
@@ -5059,6 +4941,7 @@
    "941561",
    "941562",
    "941563",
+   "941599",
    "941797",
    "941905",
    "941997",
@@ -5087,9 +4970,12 @@
    "942289",
    "942321",
    "942478",
+   "942500",
    "942515",
+   "942542",
    "942551",
    "942557",
+   "942577",
    "942599",
    "942607",
    "942608",
@@ -5113,6 +4999,7 @@
    "942880",
    "942893",
    "942999",
+   "943016",
    "943150",
    "943246",
    "943247",
@@ -5168,6 +5055,7 @@
    "944809",
    "944814",
    "944853",
+   "945036",
    "945086",
    "945255",
    "945390",
@@ -5304,5 +5192,5 @@
    "949621"
   ]
  },
- "fetched": "2026-12-17T21:05:24+01:00"
+ "fetched": "2026-12-18T12:23:08+01:00"
 }

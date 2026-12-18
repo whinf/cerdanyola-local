@@ -1,50 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-17",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.4,
-   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Data Scientist",
-   "url": "https://cido.diba.cat/oposicions/22624278"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador postdoctoral amb destinació a l'Institut de Neurociències",
-   "url": "https://cido.diba.cat/oposicions/22645675"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Ciència Animal i dels Aliments",
-   "url": "https://cido.diba.cat/oposicions/22645703"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Química",
-   "url": "https://cido.diba.cat/oposicions/22645655"
-  },
-  {
    "end": "2026-12-18",
    "group": "A1",
    "kind": "Laboral",
@@ -782,6 +738,17 @@
    "url": "https://cido.diba.cat/oposicions/22629069"
   },
   {
+   "end": "2027-01-17",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 7.4,
+   "org": "Fundació Institut d'Investigació i Innovació Parc Taulí (I3PT)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic de suport per al departament d'innovació",
+   "url": "https://cido.diba.cat/oposicions/22678065"
+  },
+  {
    "end": "2027-01-31",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -1200,5 +1167,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-17T21:05:24+01:00"
+ "fetched": "2026-12-18T12:23:08+01:00"
 }
