@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2582
+    "views": 2584
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2025
+    "views": 2028
    },
    {
     "channel": "propera-parada",
@@ -127,7 +127,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
-    "views": 253
+    "views": 259
    },
    {
     "channel": "uab",
@@ -135,7 +135,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Entendre l’univers mitjançant els neutrins - Veus UAB",
-    "views": 241
+    "views": 243
    },
    {
     "channel": "uab",
@@ -143,7 +143,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Tots els camins portaven a Roma? La xarxa que va transformar un imperi - Veus UAB",
-    "views": 210
+    "views": 211
    },
    {
     "channel": "uab",
@@ -183,7 +183,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
-    "views": 166
+    "views": 167
    },
    {
     "channel": "uab",
@@ -207,7 +207,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
-    "views": 143
+    "views": 147
    },
    {
     "channel": "alba",
@@ -247,7 +247,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "ALBA Open Day 2026",
-    "views": 111
+    "views": 114
    },
    {
     "channel": "uab",
@@ -255,7 +255,7 @@
     "published": "2026-12-11",
     "short": false,
     "title": "Mirades UAB",
-    "views": 106
+    "views": 107
    },
    {
     "channel": "propera-parada",
@@ -343,7 +343,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC43 - Esports Eleccions",
-    "views": 18
+    "views": 19
    },
    {
     "channel": "ajuntament",
@@ -351,7 +351,15 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC44",
-    "views": 15
+    "views": 16
+   },
+   {
+    "channel": "ajuntament",
+    "id": "n-QSoL6-qg8",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
+    "views": 12
    },
    {
     "channel": "ajuntament",
@@ -363,18 +371,18 @@
    },
    {
     "channel": "ajuntament",
-    "id": "n-QSoL6-qg8",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
-    "views": 10
-   },
-   {
-    "channel": "ajuntament",
     "id": "k1_LNFopLIQ",
     "published": "2026-12-16",
     "short": false,
     "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
+    "views": 9
+   },
+   {
+    "channel": "ajuntament",
+    "id": "oPDgGbda_O8",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC38 - ESPORTS HOQUEI RAFA CELES",
     "views": 9
    },
    {
@@ -391,7 +399,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC46 - 15maig86 - PTV CELES MARAGALL TONI ALVARO CARMEN MARTINEZ ROSER QUIJADA",
-    "views": 7
+    "views": 8
    },
    {
     "channel": "ajuntament",
@@ -399,15 +407,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
-    "views": 6
-   },
-   {
-    "channel": "ajuntament",
-    "id": "oPDgGbda_O8",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC38 - ESPORTS HOQUEI RAFA CELES",
-    "views": 6
+    "views": 7
    },
    {
     "channel": "ajuntament",
@@ -415,7 +415,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC42 - Esports Antonio Lopez",
-    "views": 4
+    "views": 5
    },
    {
     "channel": "ajuntament",
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-19T11:48:29+01:00"
+ "fetched": "2026-12-19T23:12:58+01:00"
 }
