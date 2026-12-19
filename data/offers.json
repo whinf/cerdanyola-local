@@ -325,19 +325,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327290"
   },
   {
-   "company": "EMPRESA DE SERVICIOS",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-19",
-   "hours": "Jornada completa",
-   "salary": [
-    1300,
-    1500
-   ],
-   "title": "Auxiliar de servicios cerdanyola del valles(h/m)",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327075"
-  },
-  {
    "company": "Activatic Invest s.l",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-16",
@@ -1072,32 +1059,6 @@
    "title": "Formador/a socorrisme",
    "town": "MONTCADA I REIXAC",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327388"
-  },
-  {
-   "company": "INSTALACIONES",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-19",
-   "hours": "Jornada completa",
-   "salary": [
-    2300,
-    2300
-   ],
-   "title": "Instal·ladors/es",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327088"
-  },
-  {
-   "company": "Empresa de telecomunicacions",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-19",
-   "hours": "Jornada completa",
-   "salary": [
-    2300,
-    2400
-   ],
-   "title": "Electricista(h/d)",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327099"
   },
   {
    "company": "Nascor Formación SLU",
@@ -2057,20 +2018,7 @@
    "title": "Infermer/a residència",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327316"
-  },
-  {
-   "company": "Centre de Formació",
-   "contract": "Contracte laboral temporal (8 mesos)",
-   "date": "2026-10-19",
-   "hours": "Jornada intensiva",
-   "salary": [
-    1221,
-    1265
-   ],
-   "title": "Personal de neteja",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327081"
   }
  ],
- "fetched": "2026-12-18T20:47:28+01:00"
+ "fetched": "2026-12-19T11:48:29+01:00"
 }

@@ -15,7 +15,7 @@
     "published": "2026-04-05",
     "short": true,
     "title": "¿Es verdad que el padre de Omar Montes introdujo el kebab en España? 🤔",
-    "views": 22599
+    "views": 22600
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2023
+    "views": 2025
    },
    {
     "channel": "propera-parada",
@@ -103,7 +103,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 430
+    "views": 435
    },
    {
     "channel": "propera-parada",
@@ -122,20 +122,20 @@
     "views": 281
    },
    {
+    "channel": "ajuntament",
+    "id": "cjfVQkSyVao",
+    "published": "2026-12-18",
+    "short": false,
+    "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
+    "views": 253
+   },
+   {
     "channel": "uab",
     "id": "A0Wvav7l9tg",
     "published": "2026-11-09",
     "short": false,
     "title": "Entendre l’univers mitjançant els neutrins - Veus UAB",
     "views": 241
-   },
-   {
-    "channel": "ajuntament",
-    "id": "cjfVQkSyVao",
-    "published": "2026-12-18",
-    "short": false,
-    "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
-    "views": 225
    },
    {
     "channel": "uab",
@@ -167,7 +167,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "A new harmonic RF system for ALBA",
-    "views": 175
+    "views": 178
    },
    {
     "channel": "uab",
@@ -183,7 +183,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
-    "views": 165
+    "views": 166
    },
    {
     "channel": "uab",
@@ -202,20 +202,20 @@
     "views": 153
    },
    {
+    "channel": "ajuntament",
+    "id": "2O4ZXtPBjP4",
+    "published": "2026-12-18",
+    "short": false,
+    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
+    "views": 143
+   },
+   {
     "channel": "alba",
     "id": "QXM20Kgepjg",
     "published": "2025-12-04",
     "short": false,
     "title": "ALBA Hackathon: talento, ciencia y empresa para solucionar retos industriales",
     "views": 136
-   },
-   {
-    "channel": "ajuntament",
-    "id": "2O4ZXtPBjP4",
-    "published": "2026-12-18",
-    "short": false,
-    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
-    "views": 133
    },
    {
     "channel": "alba",
@@ -239,7 +239,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "Cor Comunitari Art i Benestar - Documental",
-    "views": 117
+    "views": 120
    },
    {
     "channel": "alba",
@@ -247,7 +247,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "ALBA Open Day 2026",
-    "views": 109
+    "views": 111
    },
    {
     "channel": "uab",
@@ -255,7 +255,7 @@
     "published": "2026-12-11",
     "short": false,
     "title": "Mirades UAB",
-    "views": 105
+    "views": 106
    },
    {
     "channel": "propera-parada",
@@ -335,6 +335,14 @@
     "published": "2026-12-17",
     "short": true,
     "title": "Jornada de Portes Obertes de la UAB 2027!!!🌳📚🙌",
+    "views": 22
+   },
+   {
+    "channel": "ajuntament",
+    "id": "tZ_YvEIpyG4",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC43 - Esports Eleccions",
     "views": 18
    },
    {
@@ -347,19 +355,27 @@
    },
    {
     "channel": "ajuntament",
-    "id": "tZ_YvEIpyG4",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC43 - Esports Eleccions",
-    "views": 15
-   },
-   {
-    "channel": "ajuntament",
     "id": "54gSE95ilzw",
     "published": "2026-12-16",
     "short": false,
     "title": "TVC39 - CULTURA INFANTIL COLLADO HISTORIA TVC",
     "views": 11
+   },
+   {
+    "channel": "ajuntament",
+    "id": "n-QSoL6-qg8",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
+    "views": 10
+   },
+   {
+    "channel": "ajuntament",
+    "id": "k1_LNFopLIQ",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
+    "views": 9
    },
    {
     "channel": "ajuntament",
@@ -371,19 +387,19 @@
    },
    {
     "channel": "ajuntament",
-    "id": "k1_LNFopLIQ",
-    "published": "2026-12-16",
+    "id": "gMLN5-FBlms",
+    "published": "2026-12-17",
     "short": false,
-    "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
-    "views": 8
+    "title": "TVC46 - 15maig86 - PTV CELES MARAGALL TONI ALVARO CARMEN MARTINEZ ROSER QUIJADA",
+    "views": 7
    },
    {
     "channel": "ajuntament",
-    "id": "n-QSoL6-qg8",
-    "published": "2026-12-16",
+    "id": "VDLRMxxsEag",
+    "published": "2026-12-17",
     "short": false,
-    "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
-    "views": 7
+    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
+    "views": 6
    },
    {
     "channel": "ajuntament",
@@ -392,22 +408,6 @@
     "short": false,
     "title": "TVC38 - ESPORTS HOQUEI RAFA CELES",
     "views": 6
-   },
-   {
-    "channel": "ajuntament",
-    "id": "VDLRMxxsEag",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
-    "views": 5
-   },
-   {
-    "channel": "ajuntament",
-    "id": "gMLN5-FBlms",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC46 - 15maig86 - PTV CELES MARAGALL TONI ALVARO CARMEN MARTINEZ ROSER QUIJADA",
-    "views": 5
    },
    {
     "channel": "ajuntament",
@@ -423,7 +423,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC45 - Roser de Maig 86 FLAMENCO",
-    "views": 3
+    "views": 4
    },
    {
     "channel": "ajuntament",
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-18T20:47:28+01:00"
+ "fetched": "2026-12-19T11:48:29+01:00"
 }

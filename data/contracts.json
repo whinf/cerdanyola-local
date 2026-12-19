@@ -1,6 +1,161 @@
 {
  "data": [
   {
+   "amount": 14085.0,
+   "date": "2026-12-18",
+   "deadline": "2026-11-16T11:00",
+   "id": "208087/2026-22 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Adjudicació",
+   "title": "Servei de gestió de residus perillosos i no perillosos generats a l'institut català de nanociència i nanotecnologia (icn2)",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/0a2e616b-7bdc-460c-8efc-ee7c9482224c/300975981",
+   "winners": [
+    "TECNOLOGÍA MEDIO AMBIENTE, GRUPO F. SÁNCHEZ, S.L."
+   ]
+  },
+  {
+   "amount": 313710.0,
+   "date": "2026-12-18",
+   "deadline": "2026-12-21T14:00",
+   "id": "208087/2026-20 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Anunci de licitació",
+   "title": "Suministro instalación y puesta en marcha de sistema de nanolitografía térmica sonda de barrido adaptado para integración en caja de guantes",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/469fd771-e2a2-4f5d-85fe-22d0717ee464/300973054",
+   "winners": []
+  },
+  {
+   "amount": 795000.0,
+   "date": "2026-12-18",
+   "deadline": "2026-12-22T11:00",
+   "id": "208087/2026-17 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Anunci de licitació",
+   "title": "Suministro, instalación y puesta en marcha de un difractómetro de rayos X de ultra-alto brillo y gran sensibilidad.",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2e1d560c-2384-42b2-a448-214b50dae4b9/300973049",
+   "winners": []
+  },
+  {
+   "amount": 46793.0,
+   "date": "2026-12-18",
+   "deadline": "2026-11-17T12:00",
+   "id": "208043/IFAE-2026/17",
+   "lots": 0,
+   "organ": "Consorci Institut de Física d'Altes Energies",
+   "phase": "Formalització",
+   "title": "Subministrament de 5 servidors de gestió de tiering de dades del port d’informació científica (pic) de l’institut de física d’altes energies (ifae)",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/19ef0d9d-83c9-4fb2-b6ea-69aa3197143e/300975352",
+   "winners": [
+    "CATALANA DE INFORMATICA 90, SL."
+   ]
+  },
+  {
+   "amount": 751563.54,
+   "date": "2026-12-18",
+   "deadline": "2026-06-15T20:00",
+   "id": "202184/ED-2026-128",
+   "lots": 1,
+   "organ": "Departament d'Educació i Formació Professional",
+   "phase": "Adjudicació",
+   "title": "La prestació del servei de les unitats d'escolarització compartida (UEC) per als cursos escolars 2026-2027 i 2027-2028",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/95b088a0-c1df-40ae-b33e-3f1478fe9859/300974885",
+   "winners": [
+    "Fundación Privada Main"
+   ]
+  },
+  {
+   "amount": 344284.32,
+   "date": "2026-12-18",
+   "deadline": "2026-12-18T14:00",
+   "id": "16138154/153/2026/0023",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Subministrament rènting màquines fitness",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f26bc53d-22b7-4145-b37f-936749c4c16b/300975489",
+   "winners": []
+  },
+  {
+   "amount": 17500.0,
+   "date": "2026-12-18",
+   "deadline": "",
+   "id": "16138154/153/2026/0015",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Contracte basat en l'acord marc de subministrament i subscripcions de programari.",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/8706be9a-63f6-46aa-9b3b-b876dc54ff16/300975849",
+   "winners": [
+    "CONSULTORIA TÈCNICA NEXUS GEOGRÀFICS, SL"
+   ]
+  },
+  {
+   "amount": 57978.59,
+   "date": "2026-12-18",
+   "deadline": "2027-01-22T13:00",
+   "id": "11061850/CONTR-82/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Anunci de licitació",
+   "title": "Obres de construcció de búnquer de residus per a l’Institut de Biotecnologia i de Biomedicina (IBB) al Campus Bellaterra de la Universitat Autònoma de Barcelona",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/6c68dbde-7a7e-42c6-9c16-20c70f3d0663/300975367",
+   "winners": []
+  },
+  {
+   "amount": 507935.23,
+   "date": "2026-12-18",
+   "deadline": "2027-01-25T13:00",
+   "id": "11061850/CONTR-61/2026",
+   "lots": 4,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Anunci de licitació",
+   "title": "Serveis d’assistència tècnica per a la regularització ambiental de diferents edificis de la Universitat Autònoma de Barcelona. fase I: anàlisi, propostes d’actuació i redacció de projectes d’activitats i ambientals",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d0b74b56-ca25-4202-a923-01114b33fd31/300970403",
+   "winners": []
+  },
+  {
+   "amount": 64840.52,
+   "date": "2026-12-18",
+   "deadline": "2026-11-12T10:10",
+   "id": "11061850/CONTR-53/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Adjudicació",
+   "title": "Subministrament de l’analitzador de N2O i H2O portàtil amb bateries model LI-7820 LICOR per a l’Institut de Ciència i Tecnologia Ambientals",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/b89094b0-d815-45a3-8f27-47784244890d/300975910",
+   "winners": [
+    "DILUS INSTRUMENTACION Y S"
+   ]
+  },
+  {
+   "amount": 28898.2,
+   "date": "2026-12-18",
+   "deadline": "2026-11-04T14:00",
+   "id": "100000101/08037292/2027/01",
+   "lots": 0,
+   "organ": "Centres educatius - Serveis Territorials al Vallès Occidental",
+   "phase": "Formalització",
+   "title": "Servei de neteja de CEEPSIR CFT Flor de Maig",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/e6e8bd60-ea9b-4953-8e92-5813c5492214/300975770",
+   "winners": [
+    "Higserguiss SL"
+   ]
+  },
+  {
    "amount": 67867.08,
    "date": "2026-12-17",
    "deadline": "2026-11-20T23:59",
@@ -310,21 +465,6 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/25a14e57-e2ab-486f-8285-9e8dee6f1eb9/300969371",
    "winners": [
     "INTEGRAL REY S.L."
-   ]
-  },
-  {
-   "amount": 46793.0,
-   "date": "2026-12-14",
-   "deadline": "2026-11-17T12:00",
-   "id": "208043/IFAE-2026/17",
-   "lots": 0,
-   "organ": "Consorci Institut de Física d'Altes Energies",
-   "phase": "Adjudicació",
-   "title": "Subministrament de 5 servidors de gestió de tiering de dades del port d’informació científica (pic) de l’institut de física d’altes energies (ifae)",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/19ef0d9d-83c9-4fb2-b6ea-69aa3197143e/300969304",
-   "winners": [
-    "CATALANA DE INFORMATICA 90, SL."
    ]
   },
   {
@@ -658,19 +798,6 @@
    ]
   },
   {
-   "amount": 15000.0,
-   "date": "2026-12-04",
-   "deadline": "2026-11-16T11:00",
-   "id": "208087/2026-22 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Expedient en avaluació",
-   "title": "Servei de gestió de residus perillosos i no perillosos generats a l'institut català de nanociència i nanotecnologia (icn2)",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/0a2e616b-7bdc-460c-8efc-ee7c9482224c/300962296",
-   "winners": []
-  },
-  {
    "amount": 40962.8,
    "date": "2026-12-04",
    "deadline": "2026-09-22T14:00",
@@ -872,19 +999,6 @@
    "winners": []
   },
   {
-   "amount": 884192.4,
-   "date": "2026-11-27",
-   "deadline": "2026-06-15T20:00",
-   "id": "202184/ED-2026-128",
-   "lots": 1,
-   "organ": "Departament d'Educació i Formació Professional",
-   "phase": "Expedient en avaluació",
-   "title": "La prestació del servei de les unitats d'escolarització compartida (UEC) per als cursos escolars 2026-2027 i 2027-2028",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/95b088a0-c1df-40ae-b33e-3f1478fe9859/300846504",
-   "winners": []
-  },
-  {
    "amount": 76820.0,
    "date": "2026-11-27",
    "deadline": "",
@@ -1038,21 +1152,6 @@
    "winners": []
   },
   {
-   "amount": 28898.2,
-   "date": "2026-11-25",
-   "deadline": "2026-11-04T14:00",
-   "id": "100000101/08037292/2027/01",
-   "lots": 0,
-   "organ": "Centres educatius - Serveis Territorials al Vallès Occidental",
-   "phase": "Adjudicació",
-   "title": "Servei de neteja de CEEPSIR CFT Flor de Maig",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/e6e8bd60-ea9b-4953-8e92-5813c5492214/300950262",
-   "winners": [
-    "Higserguiss SL"
-   ]
-  },
-  {
    "amount": 2854.29,
    "date": "2026-11-24",
    "deadline": "2026-11-19T23:59",
@@ -1137,19 +1236,6 @@
    "winners": []
   },
   {
-   "amount": 344284.32,
-   "date": "2026-11-20",
-   "deadline": "2026-12-18T14:00",
-   "id": "16138154/153/2026/0023",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Subministrament rènting màquines fitness",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f26bc53d-22b7-4145-b37f-936749c4c16b/300945069",
-   "winners": []
-  },
-  {
    "amount": 12000.0,
    "date": "2026-11-20",
    "deadline": "2026-12-04T23:59",
@@ -1173,32 +1259,6 @@
    "title": "Suministro, instalación y puesta en marcha de un sistema de deposición térmica en alto/ultraalto vacío de materiales orgánicos y metales, con load-lock en caja de guantes",
    "type": "Subministraments",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/3258b0a6-ae2c-4233-9a2a-c293d99304fd/300942633",
-   "winners": []
-  },
-  {
-   "amount": 313710.0,
-   "date": "2026-11-19",
-   "deadline": "2026-12-21T14:00",
-   "id": "208087/2026-20 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Anunci de licitació",
-   "title": "Suministro instalación y puesta en marcha de sistema de nanolitografía térmica sonda de barrido adaptado para integración en caja de guantes",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/469fd771-e2a2-4f5d-85fe-22d0717ee464/300942816",
-   "winners": []
-  },
-  {
-   "amount": 795000.0,
-   "date": "2026-11-19",
-   "deadline": "2026-12-18T14:00",
-   "id": "208087/2026-17 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Anunci de licitació",
-   "title": "Suministro, instalación y puesta en marcha de un difractómetro de rayos X de ultra-alto brillo y gran sensibilidad.",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2e1d560c-2384-42b2-a448-214b50dae4b9/300942762",
    "winners": []
   },
   {
@@ -1480,8 +1540,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/153bf142-cdaa-45fc-b3ba-f0c908a9f1e8/300929299",
    "winners": [
-    "GRUP CARLES, GESTIÓ I PROJECTES, SL",
-    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8"
+    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8",
+    "GRUP CARLES, GESTIÓ I PROJECTES, SL"
    ]
   },
   {
@@ -1610,8 +1670,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/35176519-81f9-460d-bfeb-2c3ca22972c2/300927023",
    "winners": [
-    "ASSOCIACIO PLASTICFREEWARE",
-    "FUNBRAIN, SL"
+    "FUNBRAIN, SL",
+    "ASSOCIACIO PLASTICFREEWARE"
    ]
   },
   {
@@ -5756,5 +5816,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-18T20:47:28+01:00"
+ "fetched": "2026-12-19T11:48:29+01:00"
 }

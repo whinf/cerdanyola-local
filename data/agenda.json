@@ -3,6 +3,26 @@
   "events": [
    {
     "category": "",
+    "end": "2026-12-30",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-09-30",
+    "time": "18:30",
+    "title": "Tardor Solidària 2026",
+    "url": "https://www.cerdanyola.cat/agenda/tardor-solidaria-2026"
+   },
+   {
+    "category": "",
+    "end": "2027-06-30",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-10-09",
+    "time": "08:00",
+    "title": "Sala de lectura i estudi a l'Ateneu",
+    "url": "https://www.cerdanyola.cat/agenda/sala-de-lectura-i-estudi-lateneu"
+   },
+   {
+    "category": "",
     "end": "2027-01-05",
     "place": "",
     "source": "ajuntament",
@@ -62,46 +82,6 @@
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
    },
    {
-    "category": "Altres activitats",
-    "end": "2026-12-18",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-18",
-    "time": "09:00",
-    "title": "Oficina mòbil d'Aigües de Barcelona",
-    "url": "https://www.cerdanyola.cat/agenda/oficina-mobil-daigues-de-barcelona-31"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-18",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-18",
-    "time": "09:30",
-    "title": "Donació de sang i plasma",
-    "url": "https://www.cerdanyola.cat/agenda/donacio-de-sang-i-plasma-39"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-18",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-18",
-    "time": "10:00",
-    "title": "Una Nit d'Il·lusió per a Tothom als mercats municipals",
-    "url": "https://www.cerdanyola.cat/agenda/una-nit-dillusio-tothom-als-mercats-municipals-7"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-18",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-18",
-    "time": "10:15",
-    "title": "XII Cursa Solidària Institut Forat del Vent",
-    "url": "https://www.cerdanyola.cat/agenda/xii-cursa-solidaria-institut-forat-del-vent"
-   },
-   {
     "category": "",
     "end": "2026-12-20",
     "place": "",
@@ -112,16 +92,6 @@
     "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-3"
    },
    {
-    "category": "Altres activitats",
-    "end": "2026-12-18",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-18",
-    "time": "17:00",
-    "title": "El Nadal amb la Marató de 3Cat. Escola FEDAC Cerdanyola",
-    "url": "https://www.cerdanyola.cat/agenda/el-nadal-amb-la-marato-de-3cat-escola-fedac-cerdanyola-0"
-   },
-   {
     "category": "",
     "end": "2026-12-20",
     "place": "",
@@ -130,57 +100,6 @@
     "time": "17:00",
     "title": "Trenet de Nadal",
     "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-5"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-18",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-18",
-    "time": "17:30",
-    "title": "Hora dels nadons",
-    "url": "https://www.cerdanyola.cat/agenda/hora-dels-nadons-0"
-   },
-   {
-    "category": "Activitats del Servei de Patrimoni",
-    "end": "2026-12-18",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-18",
-    "time": "18:00",
-    "title": "XXII Camí de Justícia",
-    "url": "https://www.cerdanyola.cat/agenda/xxii-cami-de-justicia"
-   },
-   {
-    "category": "Teatre i dansa",
-    "end": "2026-12-18",
-    "free": false,
-    "place": "Ateneu de Cerdanyola",
-    "source": "gencat",
-    "start": "2026-12-18",
-    "time": "20 h",
-    "title": "Loop",
-    "url": ""
-   },
-   {
-    "category": "",
-    "end": "2026-12-18",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-18",
-    "time": "20:00",
-    "title": "Concert solidari de Música Urbana",
-    "url": "https://www.cerdanyola.cat/agenda/concert-solidari-de-musica-urbana-0"
-   },
-   {
-    "category": "",
-    "end": "2026-12-18",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-18",
-    "time": "20:00",
-    "title": "Monòleg 'Los hijos adolescentes'",
-    "url": "https://www.cerdanyola.cat/agenda/monoleg-los-hijos-adolescentes"
    },
    {
     "category": "",
@@ -760,5 +679,5 @@
    }
   ]
  },
- "fetched": "2026-12-18T20:47:28+01:00"
+ "fetched": "2026-12-19T11:48:29+01:00"
 }
