@@ -1,72 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-19",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Ajudant de l'Oficina de gestió de projectes pel contracte Programa 2026-2029",
-   "url": "https://cido.diba.cat/oposicions/22644116"
-  },
-  {
-   "end": "2026-12-19",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador al grup de recerca GOBI",
-   "url": "https://cido.diba.cat/oposicions/22644032"
-  },
-  {
-   "end": "2026-12-19",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador als projectes LPI-Cat, HARMON, Coordinació de l'Oficina Tècnica, Avaluació Ocells Delta Llobregat i PDU-AMB",
-   "url": "https://cido.diba.cat/oposicions/22644069"
-  },
-  {
-   "end": "2026-12-19",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Responsable tècnic dels projectes LPI-Cat, HARMON, Coordinació de l'Oficina Tècnica, Avaluació Ocells Delta Llobregat i PDU-AMB",
-   "url": "https://cido.diba.cat/oposicions/22644021"
-  },
-  {
-   "end": "2026-12-19",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic qualificat al projecte Educació Ambiental i Ciència Ciutadana",
-   "url": "https://cido.diba.cat/oposicions/22644164"
-  },
-  {
-   "end": "2026-12-19",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Postdoctoral researcher (MAIAMI) - Machine-guided Discovery of High Entropy Allows for Electrocatalysis: From first-principles simulations to feature extraction",
-   "url": "https://cido.diba.cat/oposicions/22529140"
-  },
-  {
    "end": "2026-12-20",
    "group": "C1",
    "kind": "Laboral temporal",
@@ -1035,5 +969,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-19T23:12:58+01:00"
+ "fetched": "2026-12-20T11:52:19+01:00"
 }

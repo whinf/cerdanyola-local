@@ -1423,32 +1423,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327459"
   },
   {
-   "company": "LA PANERA DEL PA SLU",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-20",
-   "hours": "Jornada parcial (20 hores - jornada setmanal)",
-   "salary": [
-    500,
-    700
-   ],
-   "title": "Dependiente/a fin de semana barberà del valles",
-   "town": "BARBERÀ DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327188"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-20",
-   "hours": "Jornada completa",
-   "salary": [
-    1830,
-    1830
-   ],
-   "title": "Mosso/a de magatzem-repartidor/a",
-   "town": "BARBERÀ DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630634"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-12-18",
@@ -2020,5 +1994,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327316"
   }
  ],
- "fetched": "2026-12-19T23:12:58+01:00"
+ "fetched": "2026-12-20T11:52:19+01:00"
 }
