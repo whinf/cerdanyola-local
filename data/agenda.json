@@ -82,16 +82,6 @@
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
    },
    {
-    "category": "",
-    "end": "2026-12-20",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-18",
-    "time": "17:00",
-    "title": "El Laboratori de la Fada Alba",
-    "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-3"
-   },
-   {
     "category": "Altres activitats",
     "end": "2026-12-20",
     "place": "",
@@ -162,7 +152,7 @@
     "url": "https://www.cerdanyola.cat/agenda/sardanyoelada-solidaria-0"
    },
    {
-    "category": "",
+    "category": "Esports",
     "end": "2026-12-20",
     "place": "",
     "source": "ajuntament",
@@ -629,5 +619,5 @@
    }
   ]
  },
- "fetched": "2026-12-20T17:11:01+01:00"
+ "fetched": "2026-12-20T23:27:27+01:00"
 }

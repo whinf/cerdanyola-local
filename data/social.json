@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2585
+    "views": 2586
    },
    {
     "channel": "propera-parada",
@@ -71,7 +71,7 @@
     "published": "2026-07-09",
     "short": true,
     "title": "La canción para NO PAGAR a medias 🎤🎶",
-    "views": 1372
+    "views": 1371
    },
    {
     "channel": "alba",
@@ -151,7 +151,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Noves formes de radioteràpia: més enllà de la dosi - Veus UAB",
-    "views": 187
+    "views": 189
    },
    {
     "channel": "uab",
@@ -159,7 +159,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 179
+    "views": 180
    },
    {
     "channel": "alba",
@@ -199,7 +199,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
-    "views": 155
+    "views": 158
    },
    {
     "channel": "uab",
@@ -234,6 +234,14 @@
     "views": 127
    },
    {
+    "channel": "alba",
+    "id": "hnfvGIkJmjk",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "ALBA Open Day 2026",
+    "views": 121
+   },
+   {
     "channel": "uab",
     "id": "K7TvqFn8NCk",
     "published": "2026-12-14",
@@ -242,20 +250,12 @@
     "views": 120
    },
    {
-    "channel": "alba",
-    "id": "hnfvGIkJmjk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "ALBA Open Day 2026",
-    "views": 118
-   },
-   {
     "channel": "uab",
     "id": "RIe5OdlDmAM",
     "published": "2026-12-11",
     "short": false,
     "title": "Mirades UAB",
-    "views": 108
+    "views": 109
    },
    {
     "channel": "propera-parada",
@@ -335,7 +335,7 @@
     "published": "2026-12-17",
     "short": true,
     "title": "Jornada de Portes Obertes de la UAB 2027!!!🌳📚🙌",
-    "views": 24
+    "views": 31
    },
    {
     "channel": "ajuntament",
@@ -344,6 +344,14 @@
     "short": false,
     "title": "TVC43 - Esports Eleccions",
     "views": 20
+   },
+   {
+    "channel": "ajuntament",
+    "id": "oPDgGbda_O8",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC38 - ESPORTS HOQUEI RAFA CELES",
+    "views": 18
    },
    {
     "channel": "ajuntament",
@@ -359,15 +367,7 @@
     "published": "2026-12-16",
     "short": false,
     "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
-    "views": 14
-   },
-   {
-    "channel": "ajuntament",
-    "id": "oPDgGbda_O8",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC38 - ESPORTS HOQUEI RAFA CELES",
-    "views": 12
+    "views": 16
    },
    {
     "channel": "ajuntament",
@@ -376,6 +376,14 @@
     "short": false,
     "title": "TVC39 - CULTURA INFANTIL COLLADO HISTORIA TVC",
     "views": 11
+   },
+   {
+    "channel": "ajuntament",
+    "id": "VDLRMxxsEag",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
+    "views": 9
    },
    {
     "channel": "ajuntament",
@@ -403,19 +411,11 @@
    },
    {
     "channel": "ajuntament",
-    "id": "VDLRMxxsEag",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
-    "views": 7
-   },
-   {
-    "channel": "ajuntament",
     "id": "atLdod5t5E8",
     "published": "2026-12-17",
     "short": false,
     "title": "TVC42 - Esports Antonio Lopez",
-    "views": 5
+    "views": 6
    },
    {
     "channel": "ajuntament",
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-20T11:52:19+01:00"
+ "fetched": "2026-12-20T23:27:27+01:00"
 }
