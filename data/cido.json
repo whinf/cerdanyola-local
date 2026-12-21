@@ -1,17 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-20",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 2.8,
-   "org": "Consorci del Centre de Recerca Ecològica i Aplicacions Forestals (CREAF)",
-   "places": 2,
-   "pool": false,
-   "title": "2 places de Technical Assistant for the projects CREAF-IRBIO-Programa de Seguiment dels Hàbitats, SISEBIO, Boscos Resilients and the Life AQUA TRITO",
-   "url": "https://cido.diba.cat/oposicions/22644259"
-  },
-  {
    "end": "2026-12-21",
    "group": "C1",
    "kind": "Laboral",
@@ -496,6 +485,17 @@
    "url": "https://cido.diba.cat/oposicions/22580108"
   },
   {
+   "end": "2027-01-10",
+   "group": "Agrupacions professionals",
+   "kind": "Laboral",
+   "km": 17.1,
+   "org": "Ajuntament de Viladecavalls",
+   "places": 3,
+   "pool": true,
+   "title": "3 places de Peó de la brigada municipal d'obres i serveis",
+   "url": "https://cido.diba.cat/oposicions/21038389"
+  },
+  {
    "end": "2027-01-11",
    "group": "A2",
    "kind": "Funcionari",
@@ -549,6 +549,17 @@
    "pool": false,
    "title": "1 plaça de Tècnic de suport per al departament d'innovació",
    "url": "https://cido.diba.cat/oposicions/22678065"
+  },
+  {
+   "end": "2027-01-21",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 5.1,
+   "org": "Ajuntament de Sant Cugat del Vallès",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic superior (ciències de l'activitat física i de l'esport)",
+   "url": "https://cido.diba.cat/oposicions/22620179"
   },
   {
    "end": "2027-01-31",
@@ -969,5 +980,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-20T23:27:27+01:00"
+ "fetched": "2026-12-21T14:03:02+01:00"
 }

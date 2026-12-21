@@ -1922,27 +1922,9 @@
      "business"
     ]
    },
-   "943739": {
-    "budget": 57500,
-    "checked": "2026-12-18",
-    "end": "",
-    "id": "943739",
-    "level": "LOCAL",
-    "organ": "ÀREA METROPOLITANA DE BARCELONA",
-    "purpose": "Investigación, desarrollo e innovación",
-    "received": "2026-11-20",
-    "region": "AREA METROPOLITANA DE BARCELONA",
-    "start": "",
-    "term": "",
-    "title": "Subvención a favor del CREAF para el fomento de la gestión de los sistemas agroforestales y fluviales metropolitanos y de acciones de mitigación y adaptación al cambio climático (exp. 2026/903946)",
-    "title_ca": "Subvenció a favor del CREAF per al foment de la gestió dels sistemes agroforestals i fluvials metropolitans i d’accions de mitigació i adaptació al canvi climàtic (exp. 2026/903946)",
-    "who": [
-     "entities"
-    ]
-   },
    "943899": {
     "budget": 1000000,
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "end": "",
     "id": "943899",
     "level": "ESTADO",
@@ -1960,7 +1942,7 @@
    },
    "944127": {
     "budget": 5878800,
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "end": "2027-01-26",
     "id": "944127",
     "level": "AUTONOMICA",
@@ -2450,7 +2432,7 @@
    },
    "945551": {
     "budget": 150000,
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "end": "2027-01-26",
     "id": "945551",
     "level": "AUTONOMICA",
@@ -2818,7 +2800,7 @@
    },
    "948287": {
     "budget": 6000000,
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "end": "",
     "id": "948287",
     "level": "ESTADO",
@@ -2836,7 +2818,7 @@
    },
    "948312": {
     "budget": 250000,
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "end": "2027-03-02",
     "id": "948312",
     "level": "AUTONOMICA",
@@ -2856,7 +2838,7 @@
    },
    "948378": {
     "budget": 8960000,
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "end": "2027-12-31",
     "id": "948378",
     "level": "AUTONOMICA",
@@ -2864,7 +2846,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-12-14",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-18",
     "term": "",
     "title": "Ayudas a las líneas del Plan de seguros agrarios 2026 (Agroseguro)",
     "title_ca": "Ajuts a les línies del Pla d'assegurances agràries 2026 (Agroseguro)",
@@ -2874,7 +2856,7 @@
    },
    "948397": {
     "budget": 10000000,
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "end": "2027-01-29",
     "id": "948397",
     "level": "AUTONOMICA",
@@ -2892,7 +2874,7 @@
    },
    "948444": {
     "budget": 130000,
-    "checked": "2026-12-14",
+    "checked": "2026-12-21",
     "end": "2027-01-28",
     "id": "948444",
     "level": "AUTONOMICA",
@@ -2900,7 +2882,7 @@
     "purpose": "Investigación, desarrollo e innovación",
     "received": "2026-12-14",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-18",
     "term": "",
     "title": "Ayudas para proyectos de innovación para la mejora de la calidad docente en materia de violencia de género (INDOVIG 26)",
     "title_ca": "Ajuts per a projectes d'innovació per a la millora de qualitat docent en màteria de violència de gènere (INDOVIG 26)",
@@ -5327,6 +5309,7 @@
    "943547",
    "943548",
    "943723",
+   "943739",
    "943812",
    "943813",
    "943863",
@@ -5513,5 +5496,5 @@
    "949959"
   ]
  },
- "fetched": "2026-12-20T23:27:27+01:00"
+ "fetched": "2026-12-21T14:03:02+01:00"
 }

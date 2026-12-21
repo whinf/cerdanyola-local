@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2586
+    "views": 2587
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2030
+    "views": 2037
    },
    {
     "channel": "propera-parada",
@@ -127,7 +127,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
-    "views": 264
+    "views": 268
    },
    {
     "channel": "uab",
@@ -159,7 +159,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 180
+    "views": 181
    },
    {
     "channel": "alba",
@@ -183,7 +183,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
-    "views": 167
+    "views": 169
    },
    {
     "channel": "uab",
@@ -199,7 +199,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
-    "views": 158
+    "views": 162
    },
    {
     "channel": "uab",
@@ -226,6 +226,14 @@
     "views": 130
    },
    {
+    "channel": "alba",
+    "id": "hnfvGIkJmjk",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "ALBA Open Day 2026",
+    "views": 128
+   },
+   {
     "channel": "uab",
     "id": "k3JISxK3Mts",
     "published": "2026-11-09",
@@ -234,20 +242,12 @@
     "views": 127
    },
    {
-    "channel": "alba",
-    "id": "hnfvGIkJmjk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "ALBA Open Day 2026",
-    "views": 121
-   },
-   {
     "channel": "uab",
     "id": "K7TvqFn8NCk",
     "published": "2026-12-14",
     "short": false,
     "title": "Cor Comunitari Art i Benestar - Documental",
-    "views": 120
+    "views": 126
    },
    {
     "channel": "uab",
@@ -255,7 +255,7 @@
     "published": "2026-12-11",
     "short": false,
     "title": "Mirades UAB",
-    "views": 109
+    "views": 110
    },
    {
     "channel": "propera-parada",
@@ -271,7 +271,7 @@
     "published": "2026-06-18",
     "short": false,
     "title": "Casal Popular LA FLAMA: Papa Lleó XIV | 4x15 | Propera Parada",
-    "views": 87
+    "views": 88
    },
    {
     "channel": "propera-parada",
@@ -347,6 +347,14 @@
    },
    {
     "channel": "ajuntament",
+    "id": "ek9VqJUZ984",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC44",
+    "views": 18
+   },
+   {
+    "channel": "ajuntament",
     "id": "oPDgGbda_O8",
     "published": "2026-12-16",
     "short": false,
@@ -355,19 +363,11 @@
    },
    {
     "channel": "ajuntament",
-    "id": "ek9VqJUZ984",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC44",
-    "views": 17
-   },
-   {
-    "channel": "ajuntament",
     "id": "n-QSoL6-qg8",
     "published": "2026-12-16",
     "short": false,
     "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
-    "views": 16
+    "views": 17
    },
    {
     "channel": "ajuntament",
@@ -423,7 +423,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC45 - Roser de Maig 86 FLAMENCO",
-    "views": 4
+    "views": 5
    },
    {
     "channel": "ajuntament",
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-20T23:27:27+01:00"
+ "fetched": "2026-12-21T14:03:02+01:00"
 }

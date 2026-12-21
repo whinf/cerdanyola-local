@@ -1,6 +1,31 @@
 {
  "data": [
   {
+   "company": "COOPERATIVA DOBLE VIA SCCL",
+   "contract": "Contracte laboral temporal (4 mesos)",
+   "date": "2026-12-21",
+   "hours": "Jornada parcial (35 hores - jornada setmanal)",
+   "salary": [
+    1800,
+    2000
+   ],
+   "title": "Personal tècnic sai a cerdanyola (h/d)",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331020"
+  },
+  {
+   "company": "J3M",
+   "contract": "Contracte mercantil (només ofertes)",
+   "date": "2026-12-21",
+   "hours": "Jornada parcial (20 hores - jornada diaria)",
+   "salary": [
+    1000
+   ],
+   "title": "Tècnid d'edició de video / dissenyador/a gràfic/a",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331028"
+  },
+  {
    "company": "Empresa Sector Empresarial",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-17",
@@ -312,19 +337,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327703"
   },
   {
-   "company": "ANAYET MUNDUS SL",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-10-21",
-   "hours": "Jornada parcial (11 hores - jornada setmanal)",
-   "salary": [
-    417,
-    417
-   ],
-   "title": "Personal de limpieza cedanyola del valles con coche",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327290"
-  },
-  {
    "company": "Activatic Invest s.l",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-16",
@@ -501,19 +513,6 @@
     2063,
     2063
    ],
-   "title": "Electricistes",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632365"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-18",
-   "hours": "Jornada completa",
-   "salary": [
-    2063,
-    2063
-   ],
    "title": "Electromecànics/electromecàniques de manteniment industrial",
    "town": "RIPOLLET",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632376"
@@ -558,17 +557,41 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631236"
   },
   {
-   "company": "Administració d'empreses",
+   "company": "Associació Educativa Tropezando con Suerte",
    "contract": "Contracte laboral indefinit",
-   "date": "2026-10-21",
-   "hours": "Jornada parcial matí (30 hores - jornada setmanal)",
+   "date": "2026-12-21",
+   "hours": "Jornada parcial (8 hores - jornada setmanal)",
    "salary": [
-    1500,
-    1650
+    483
    ],
-   "title": "Administratiu/iva comptable",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327233"
+   "title": "Monitor/a para refuerzo escolar",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331009"
+  },
+  {
+   "company": "Associació Educativa Tropezando con Suerte",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-21",
+   "hours": "Jornada parcial tarda (7 hores - jornada setmanal)",
+   "salary": [
+    423
+   ],
+   "title": "Monitor/a para refuerzo escolar de secundaria",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331013"
+  },
+  {
+   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-21",
+   "hours": "Jornada completa",
+   "salary": [
+    1800,
+    2400
+   ],
+   "title": "Controller industrial (h/m)",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331066"
   },
   {
    "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
@@ -1102,6 +1125,18 @@
   {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-21",
+   "hours": "Jornada completa",
+   "salary": [
+    1500
+   ],
+   "title": "Ajudant/ajudanta de cuina",
+   "town": "BARBERÀ DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635157"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-12-18",
    "hours": "Jornada completa",
    "salary": [
@@ -1421,6 +1456,19 @@
    "title": "Operari/ària polivalent 26.139",
    "town": "BARBERÀ DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327459"
+  },
+  {
+   "company": "EMPRESA ADMINISTRACIÓ",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-21",
+   "hours": "Jornada completa",
+   "salary": [
+    2140,
+    2850
+   ],
+   "title": "Personal tècnic d'obres i conservació d'espais verds (codi: 7888)",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331033"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -1979,20 +2027,7 @@
    "title": "Cuiner/a_30981",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630981"
-  },
-  {
-   "company": "Empresa sector sanitari",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-21",
-   "hours": "Jornada completa",
-   "salary": [
-    1500,
-    1700
-   ],
-   "title": "Infermer/a residència",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327316"
   }
  ],
- "fetched": "2026-12-20T23:27:27+01:00"
+ "fetched": "2026-12-21T14:03:02+01:00"
 }
