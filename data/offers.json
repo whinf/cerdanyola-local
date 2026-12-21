@@ -510,19 +510,6 @@
    "date": "2026-11-18",
    "hours": "Jornada completa",
    "salary": [
-    2063,
-    2063
-   ],
-   "title": "Electromecànics/electromecàniques de manteniment industrial",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632376"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-18",
-   "hours": "Jornada completa",
-   "salary": [
     2800,
     2800
    ],
@@ -1471,6 +1458,18 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331033"
   },
   {
+   "company": "EMPRESA SERVEIS MEDIAMBIENTALS",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-21",
+   "hours": "Jornada completa",
+   "salary": [
+    1577
+   ],
+   "title": "Administrativo/iva sant cugat del vallès",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331090"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-12-18",
@@ -2029,5 +2028,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630981"
   }
  ],
- "fetched": "2026-12-21T14:03:02+01:00"
+ "fetched": "2026-12-21T23:38:50+01:00"
 }

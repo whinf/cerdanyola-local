@@ -23,7 +23,7 @@
     "published": "2026-03-21",
     "short": true,
     "title": "Torrente en Cataluña 🔥 #humor",
-    "views": 5472
+    "views": 5473
    },
    {
     "channel": "cerdanyola-fc",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2037
+    "views": 2046
    },
    {
     "channel": "propera-parada",
@@ -127,7 +127,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
-    "views": 268
+    "views": 274
    },
    {
     "channel": "uab",
@@ -183,7 +183,15 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
-    "views": 169
+    "views": 171
+   },
+   {
+    "channel": "ajuntament",
+    "id": "2O4ZXtPBjP4",
+    "published": "2026-12-18",
+    "short": false,
+    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
+    "views": 168
    },
    {
     "channel": "uab",
@@ -192,14 +200,6 @@
     "short": false,
     "title": "Promoure la pau en un món amb més guerres - Veus UAB",
     "views": 163
-   },
-   {
-    "channel": "ajuntament",
-    "id": "2O4ZXtPBjP4",
-    "published": "2026-12-18",
-    "short": false,
-    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
-    "views": 162
    },
    {
     "channel": "uab",
@@ -219,19 +219,27 @@
    },
    {
     "channel": "alba",
+    "id": "hnfvGIkJmjk",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "ALBA Open Day 2026",
+    "views": 133
+   },
+   {
+    "channel": "uab",
+    "id": "K7TvqFn8NCk",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "Cor Comunitari Art i Benestar - Documental",
+    "views": 131
+   },
+   {
+    "channel": "alba",
     "id": "2CSWFN9W6iY",
     "published": "2026-04-17",
     "short": true,
     "title": "Convocatòria de pràctiques per estudiants de Grau i Màster 2026",
     "views": 130
-   },
-   {
-    "channel": "alba",
-    "id": "hnfvGIkJmjk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "ALBA Open Day 2026",
-    "views": 128
    },
    {
     "channel": "uab",
@@ -240,14 +248,6 @@
     "short": false,
     "title": "De l’euro al joule. Alfabetització energètica - Veus UAB",
     "views": 127
-   },
-   {
-    "channel": "uab",
-    "id": "K7TvqFn8NCk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "Cor Comunitari Art i Benestar - Documental",
-    "views": 126
    },
    {
     "channel": "uab",
@@ -335,7 +335,7 @@
     "published": "2026-12-17",
     "short": true,
     "title": "Jornada de Portes Obertes de la UAB 2027!!!🌳📚🙌",
-    "views": 31
+    "views": 33
    },
    {
     "channel": "ajuntament",
@@ -355,19 +355,19 @@
    },
    {
     "channel": "ajuntament",
+    "id": "n-QSoL6-qg8",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
+    "views": 18
+   },
+   {
+    "channel": "ajuntament",
     "id": "oPDgGbda_O8",
     "published": "2026-12-16",
     "short": false,
     "title": "TVC38 - ESPORTS HOQUEI RAFA CELES",
     "views": 18
-   },
-   {
-    "channel": "ajuntament",
-    "id": "n-QSoL6-qg8",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
-    "views": 17
    },
    {
     "channel": "ajuntament",
@@ -379,18 +379,18 @@
    },
    {
     "channel": "ajuntament",
-    "id": "VDLRMxxsEag",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
-    "views": 9
-   },
-   {
-    "channel": "ajuntament",
     "id": "k1_LNFopLIQ",
     "published": "2026-12-16",
     "short": false,
     "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
+    "views": 10
+   },
+   {
+    "channel": "ajuntament",
+    "id": "VDLRMxxsEag",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
     "views": 9
    },
    {
@@ -423,7 +423,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC45 - Roser de Maig 86 FLAMENCO",
-    "views": 5
+    "views": 6
    },
    {
     "channel": "ajuntament",
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-21T14:03:02+01:00"
+ "fetched": "2026-12-21T23:38:50+01:00"
 }

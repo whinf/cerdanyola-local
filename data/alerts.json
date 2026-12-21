@@ -2,6 +2,15 @@
  "data": [
   {
    "lines": [
+    "R4"
+   ],
+   "text": {
+    "ca": "Circulació amb demores que poden superar els 20 minuts a causa d'una incidència ja resolta a la infraestructura, provocada pel robatori de cables entre Sant Vicenç de Calders i el Vendrell.",
+    "es": "Circulación con demoras que pueden superar los 20 minutos, debido a una incidencia ya resuelta, en la infraestructura provocada por el robo de cables, entre St. Vicenç de Calders i El Vendrell."
+   }
+  },
+  {
+   "lines": [
     "R7"
    ],
    "text": {
@@ -10,5 +19,5 @@
    }
   }
  ],
- "fetched": "2026-12-21T14:03:02+01:00"
+ "fetched": "2026-12-21T23:38:50+01:00"
 }
