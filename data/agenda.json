@@ -82,16 +82,6 @@
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
    },
    {
-    "category": "",
-    "end": "2026-12-22",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-21",
-    "time": "17:00",
-    "title": "Pare Nöel al Domo de Nadal del Turonet",
-    "url": "https://www.cerdanyola.cat/agenda/pare-noel-al-domo-de-nadal-del-turonet"
-   },
-   {
     "category": "Activitats del Servei de Patrimoni",
     "end": "2026-12-22",
     "place": "",
@@ -130,6 +120,16 @@
     "time": "10:00",
     "title": "Nadal al mercat de Serraparera",
     "url": "https://www.cerdanyola.cat/agenda/nadal-al-mercat-de-serraparera-2"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2026-12-23",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-23",
+    "time": "10:30",
+    "title": "Trenet de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-6"
    },
    {
     "category": "Infància",
@@ -270,6 +270,16 @@
     "time": "09:30",
     "title": "Donació de sang i plasma",
     "url": "https://www.cerdanyola.cat/agenda/donacio-de-sang-i-plasma-41"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2026-12-31",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-31",
+    "time": "10:30",
+    "title": "Trenet de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-7"
    },
    {
     "category": "Infància",
@@ -589,5 +599,5 @@
    }
   ]
  },
- "fetched": "2026-12-22T13:44:27+01:00"
+ "fetched": "2026-12-22T21:52:07+01:00"
 }

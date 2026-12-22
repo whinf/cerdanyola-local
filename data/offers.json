@@ -1315,6 +1315,19 @@
   },
   {
    "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-22",
+   "hours": "Jornada parcial (5 hores - jornada setmanal)",
+   "salary": [
+    160,
+    160
+   ],
+   "title": "Monitor/a de menjador_35210",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635210"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral temporal (12 mesos)",
    "date": "2026-12-22",
    "hours": "Jornada completa",
@@ -1910,5 +1923,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630981"
   }
  ],
- "fetched": "2026-12-22T13:44:27+01:00"
+ "fetched": "2026-12-22T21:52:07+01:00"
 }

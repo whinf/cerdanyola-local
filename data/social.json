@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2596
+    "views": 2597
    },
    {
     "channel": "propera-parada",
@@ -47,7 +47,7 @@
     "published": "2026-05-10",
     "short": true,
     "title": "¿Quién escribe mejor 'Jordi Wild' o 'Arturo Pérez Reverte'?",
-    "views": 2217
+    "views": 2218
    },
    {
     "channel": "cerdanyola-fc",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2049
+    "views": 2055
    },
    {
     "channel": "propera-parada",
@@ -103,7 +103,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 436
+    "views": 437
    },
    {
     "channel": "propera-parada",
@@ -114,20 +114,20 @@
     "views": 430
    },
    {
+    "channel": "ajuntament",
+    "id": "cjfVQkSyVao",
+    "published": "2026-12-18",
+    "short": false,
+    "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
+    "views": 282
+   },
+   {
     "channel": "alba",
     "id": "69wkjCvphmI",
     "published": "2025-11-23",
     "short": false,
     "title": "InCAEM In Situ Correlative Facility for Advanced Energy Materials",
     "views": 281
-   },
-   {
-    "channel": "ajuntament",
-    "id": "cjfVQkSyVao",
-    "published": "2026-12-18",
-    "short": false,
-    "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
-    "views": 276
    },
    {
     "channel": "uab",
@@ -143,7 +143,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Tots els camins portaven a Roma? La xarxa que va transformar un imperi - Veus UAB",
-    "views": 211
+    "views": 213
    },
    {
     "channel": "uab",
@@ -159,7 +159,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 181
+    "views": 182
    },
    {
     "channel": "alba",
@@ -167,7 +167,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "A new harmonic RF system for ALBA",
-    "views": 178
+    "views": 179
    },
    {
     "channel": "uab",
@@ -175,7 +175,15 @@
     "published": "2026-11-09",
     "short": false,
     "title": "La vida secreta d’una bossa de sang - Veus UAB",
-    "views": 174
+    "views": 176
+   },
+   {
+    "channel": "ajuntament",
+    "id": "2O4ZXtPBjP4",
+    "published": "2026-12-18",
+    "short": false,
+    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
+    "views": 173
    },
    {
     "channel": "uab",
@@ -184,14 +192,6 @@
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
     "views": 171
-   },
-   {
-    "channel": "ajuntament",
-    "id": "2O4ZXtPBjP4",
-    "published": "2026-12-18",
-    "short": false,
-    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
-    "views": 169
    },
    {
     "channel": "uab",
@@ -215,7 +215,15 @@
     "published": "2026-12-14",
     "short": false,
     "title": "ALBA Open Day 2026",
-    "views": 137
+    "views": 144
+   },
+   {
+    "channel": "uab",
+    "id": "K7TvqFn8NCk",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "Cor Comunitari Art i Benestar - Documental",
+    "views": 140
    },
    {
     "channel": "alba",
@@ -224,14 +232,6 @@
     "short": false,
     "title": "ALBA Hackathon: talento, ciencia y empresa para solucionar retos industriales",
     "views": 136
-   },
-   {
-    "channel": "uab",
-    "id": "K7TvqFn8NCk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "Cor Comunitari Art i Benestar - Documental",
-    "views": 134
    },
    {
     "channel": "alba",
@@ -255,7 +255,7 @@
     "published": "2026-12-11",
     "short": false,
     "title": "Mirades UAB",
-    "views": 118
+    "views": 119
    },
    {
     "channel": "propera-parada",
@@ -343,7 +343,15 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC43 - Esports Eleccions",
-    "views": 20
+    "views": 21
+   },
+   {
+    "channel": "ajuntament",
+    "id": "ek9VqJUZ984",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC44",
+    "views": 19
    },
    {
     "channel": "ajuntament",
@@ -352,14 +360,6 @@
     "short": false,
     "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
     "views": 19
-   },
-   {
-    "channel": "ajuntament",
-    "id": "ek9VqJUZ984",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC44",
-    "views": 18
    },
    {
     "channel": "ajuntament",
@@ -395,18 +395,18 @@
    },
    {
     "channel": "ajuntament",
-    "id": "F8Vf6Y6o-t4",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
-    "views": 8
-   },
-   {
-    "channel": "ajuntament",
     "id": "gMLN5-FBlms",
     "published": "2026-12-17",
     "short": false,
     "title": "TVC46 - 15maig86 - PTV CELES MARAGALL TONI ALVARO CARMEN MARTINEZ ROSER QUIJADA",
+    "views": 9
+   },
+   {
+    "channel": "ajuntament",
+    "id": "F8Vf6Y6o-t4",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
     "views": 8
    },
    {
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-22T13:44:27+01:00"
+ "fetched": "2026-12-22T21:52:07+01:00"
 }
