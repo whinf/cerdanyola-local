@@ -1796,24 +1796,6 @@
      "entities"
     ]
    },
-   "941903": {
-    "budget": 900000,
-    "checked": "2026-12-18",
-    "end": "2026-12-21",
-    "id": "941903",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
-    "purpose": "Agricultura, Pesca y Alimentación",
-    "received": "2026-11-13",
-    "region": "CATALUÑA",
-    "start": "2026-11-30",
-    "term": "",
-    "title": "Ayudas para destinades a subvencionar la compra de productos fitosanitarios a basa de saponines en la lluita contra el Caracol manzana en el Delta del Ebro",
-    "title_ca": "Ajuts destinats a subvencionar la compra de productes fitosanitaris a base de saponines en la lluita contra el cargol poma en el delta de l'Ebre",
-    "who": [
-     "business"
-    ]
-   },
    "941955": {
     "budget": 1000000,
     "checked": "2026-12-18",
@@ -2612,25 +2594,6 @@
     "title_ca": "",
     "who": [
      "people"
-    ]
-   },
-   "946952": {
-    "budget": 60000,
-    "checked": "2026-12-18",
-    "end": "",
-    "id": "946952",
-    "level": "ESTADO",
-    "organ": "SECRETARÍA GENERAL DE FORMACIÓN PROFESIONAL",
-    "purpose": "Educación",
-    "received": "2026-12-04",
-    "region": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
-    "start": "",
-    "term": "Diez días (10) hábiles contados desde el día siguiente al de la publicación en BOE",
-    "title": "Resolución de concesión directa de una subvención a la federación española de universidades populares (feup), al amparo del real decreto 829/2026, de 14 de octubre",
-    "title_ca": "",
-    "who": [
-     "business",
-     "entities"
     ]
    },
    "946956": {
@@ -5348,6 +5311,7 @@
    "941563",
    "941599",
    "941797",
+   "941903",
    "941905",
    "941997",
    "942053",
@@ -5538,6 +5502,7 @@
    "946589",
    "946870",
    "946871",
+   "946952",
    "946980",
    "947299",
    "947344",
@@ -5639,5 +5604,5 @@
    "950552"
   ]
  },
- "fetched": "2026-12-21T23:38:50+01:00"
+ "fetched": "2026-12-22T13:44:27+01:00"
 }

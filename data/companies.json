@@ -2,6 +2,15 @@
  "data": {
   "events": [
    {
+    "activity": "Otras actividades de apoyo a la creacion artistica y a las artes escenicas",
+    "capital": 10700.0,
+    "date": "2026-12-22",
+    "id": "2026-12-22-576531-new",
+    "kind": "new",
+    "name": "ARATELOGESTIONO S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-243-08"
+   },
+   {
     "activity": "La explotacion, gestion y administracion de gimnasios, centros deportivos, instalaciones de entrenamiento fisico,…",
     "capital": 43390.0,
     "date": "2026-12-18",
@@ -779,13 +788,14 @@
    "B 668033": "SYSTHERMIA S.L.",
    "B 668336": "HABITAT PROJECTS & ENERGY S.L.",
    "B 668405": "FITNESS DONA CERDANYOLA S.L.",
+   "B 668610": "ARATELOGESTIONO S.L.",
    "B 69842": "TORRAGABE SA",
    "B 7054": "XR 66 SA",
    "B 9475": "ESTRUCTURAS Y OBRAS CERDANYOLA SA",
    "B 96163": "OLIMPIC CHUS SL"
   },
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "since": "2025-10-25"
  },
- "fetched": "2026-12-21T23:38:50+01:00"
+ "fetched": "2026-12-22T13:44:27+01:00"
 }

@@ -1,6 +1,75 @@
 {
  "data": [
   {
+   "amount": 23446.8,
+   "date": "2026-12-21",
+   "deadline": "2027-01-12T14:00",
+   "id": "28027859/911787/26",
+   "lots": 0,
+   "organ": "Àrea Metropolitana de Barcelona",
+   "phase": "Anunci de licitació",
+   "title": "Servei consistent en el seguiment ambiental del dipòsit controlat Elena de Cerdanyola del Vallès",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/d3f819e1-c8b3-43be-86a9-879ada1b6452/300973381",
+   "winners": []
+  },
+  {
+   "amount": 49900.0,
+   "date": "2026-12-21",
+   "deadline": "2026-11-03T11:00",
+   "id": "208087/CELL2026-001 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Formalització",
+   "title": "Contractació específica dels SERVEIS D’IMPLANTACIÓ DE LA PLATAFORMA DE TRAMITACIÓ INTERNA I LA PLATAFORMA DE SEGUIMENT DE CONTRACTES PER A L'INSTITUT CATALÀ DE NANOCIÈNCIA I NANOTECNOLOGIA (ICN2), que engloba la categoria 2 de l’SDA E2218 d",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/8fdf0ada-a238-47b2-97b3-65a4b5872dc5/300976007",
+   "winners": [
+    "PIXELWARE, S.A."
+   ]
+  },
+  {
+   "amount": 30000.0,
+   "date": "2026-12-21",
+   "deadline": "2026-12-15T12:00",
+   "id": "208043/IFAE-2026/22",
+   "lots": 0,
+   "organ": "Consorci Institut de Física d'Altes Energies",
+   "phase": "Expedient en avaluació",
+   "title": "Contractació d’un compressor d’heli per criogenia per l'institut de física d'altes energies (ifae).",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/140455b1-41b9-48e2-9a10-c56cd7eda507/300977645",
+   "winners": []
+  },
+  {
+   "amount": 29750.0,
+   "date": "2026-12-21",
+   "deadline": "2026-09-24T14:00",
+   "id": "16138154/153/2026/0013",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Desinfecció ultraviolada de l’aigua CEM Can Xarau",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/4e89742d-082b-402d-a535-910f831895ff/300977693",
+   "winners": [
+    "AQUATIC INGENIERIA Y PROYECTOS, SL"
+   ]
+  },
+  {
+   "amount": 1308814.65,
+   "date": "2026-12-21",
+   "deadline": "2027-01-19T13:00",
+   "id": "11061850/CONTR-45/2026",
+   "lots": 0,
+   "organ": "Universitat Autònoma de Barcelona",
+   "phase": "Anunci de licitació",
+   "title": "Servei de prevenció aliè en l’especialitat de medicina del treball de la Universitat Autònoma de Barcelona",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/02e72e97-c561-4a3f-826f-880da96f7b43/300975691",
+   "winners": []
+  },
+  {
    "amount": 14085.0,
    "date": "2026-12-18",
    "deadline": "2026-11-16T11:00",
@@ -850,21 +919,6 @@
    "winners": []
   },
   {
-   "amount": 49900.0,
-   "date": "2026-12-02",
-   "deadline": "2026-11-03T11:00",
-   "id": "208087/CELL2026-001 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Adjudicació",
-   "title": "Contractació específica dels SERVEIS D’IMPLANTACIÓ DE LA PLATAFORMA DE TRAMITACIÓ INTERNA I LA PLATAFORMA DE SEGUIMENT DE CONTRACTES PER A L'INSTITUT CATALÀ DE NANOCIÈNCIA I NANOTECNOLOGIA (ICN2), que engloba la categoria 2 de l’SDA E2218 d",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/8fdf0ada-a238-47b2-97b3-65a4b5872dc5/300958327",
-   "winners": [
-    "PIXELWARE, S.A."
-   ]
-  },
-  {
    "amount": 50967.36,
    "date": "2026-12-02",
    "deadline": "2026-12-17T14:00",
@@ -914,19 +968,6 @@
    "title": "Gestió ambulàncies i serveis sanitaris",
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/f5580613-bd2e-436c-a63c-9754803896e7/300956613",
-   "winners": []
-  },
-  {
-   "amount": 1308814.65,
-   "date": "2026-12-01",
-   "deadline": "2027-01-12T13:00",
-   "id": "11061850/CONTR-45/2026",
-   "lots": 0,
-   "organ": "Universitat Autònoma de Barcelona",
-   "phase": "Anunci de licitació",
-   "title": "Servei de prevenció aliè en l’especialitat de medicina del treball de la Universitat Autònoma de Barcelona",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/02e72e97-c561-4a3f-826f-880da96f7b43/300954038",
    "winners": []
   },
   {
@@ -984,19 +1025,6 @@
    "winners": [
     "CLANSER, S.A"
    ]
-  },
-  {
-   "amount": 30000.0,
-   "date": "2026-11-27",
-   "deadline": "2026-12-15T12:00",
-   "id": "208043/IFAE-2026/22",
-   "lots": 0,
-   "organ": "Consorci Institut de Física d'Altes Energies",
-   "phase": "Anunci de licitació",
-   "title": "Contractació d’un compressor d’heli per criogenia per l'institut de física d'altes energies (ifae).",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/140455b1-41b9-48e2-9a10-c56cd7eda507/300953318",
-   "winners": []
   },
   {
    "amount": 76820.0,
@@ -1540,8 +1568,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/153bf142-cdaa-45fc-b3ba-f0c908a9f1e8/300929299",
    "winners": [
-    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8",
-    "GRUP CARLES, GESTIÓ I PROJECTES, SL"
+    "GRUP CARLES, GESTIÓ I PROJECTES, SL",
+    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8"
    ]
   },
   {
@@ -1670,8 +1698,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/35176519-81f9-460d-bfeb-2c3ca22972c2/300927023",
    "winners": [
-    "FUNBRAIN, SL",
-    "ASSOCIACIO PLASTICFREEWARE"
+    "ASSOCIACIO PLASTICFREEWARE",
+    "FUNBRAIN, SL"
    ]
   },
   {
@@ -2484,19 +2512,6 @@
    "winners": [
     "INSCLIMA S.A"
    ]
-  },
-  {
-   "amount": 37050.0,
-   "date": "2026-09-09",
-   "deadline": "2026-09-24T14:00",
-   "id": "16138154/153/2026/0013",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Desinfecció ultraviolada de l’aigua CEM Can Xarau",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/4e89742d-082b-402d-a535-910f831895ff/300877699",
-   "winners": []
   },
   {
    "amount": 19962.56,
@@ -5801,5 +5816,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-21T23:38:50+01:00"
+ "fetched": "2026-12-22T13:44:27+01:00"
 }

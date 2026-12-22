@@ -1,72 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-21",
-   "group": "C1",
-   "kind": "Laboral",
-   "km": 13.5,
-   "org": "Ajuntament de Terrassa - Funerària de Terrassa, SA",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Funerari polivalent de recollides",
-   "url": "https://cido.diba.cat/oposicions/22627497"
-  },
-  {
-   "end": "2026-12-21",
-   "group": "C1",
-   "kind": "Laboral",
-   "km": 13.5,
-   "org": "Ajuntament de Terrassa - Funerària de Terrassa, SA",
-   "places": 2,
-   "pool": true,
-   "title": "2 places d'Auxiliar de recepció de Tanatoris",
-   "url": "https://cido.diba.cat/oposicions/22627529"
-  },
-  {
-   "end": "2026-12-21",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.8,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Metge especialista en Angiologia i Cirurgia Vascular",
-   "url": "https://cido.diba.cat/oposicions/22547669"
-  },
-  {
-   "end": "2026-12-21",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 7.8,
-   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Psicòleg Clínic (Salut mental Infanto-Juvenil)",
-   "url": "https://cido.diba.cat/oposicions/22526859"
-  },
-  {
-   "end": "2026-12-21",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 5.3,
-   "org": "Generalitat de Catalunya - Centre d'Alt Rendiment Esportiu (CAR)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic comptable (Sant Cugat del Vallès)",
-   "url": "https://cido.diba.cat/oposicions/22648568"
-  },
-  {
-   "end": "2026-12-21",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.0,
-   "org": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciència de Materials de Barcelona (ICMAB)",
-   "places": 3,
-   "pool": false,
-   "title": "3 places de PhD Opportunities - PIF2026 Predoctoral Fellowships",
-   "url": "https://cido.diba.cat/oposicions/22627062"
-  },
-  {
    "end": "2026-12-22",
    "group": "A",
    "kind": "Alta direcció",
@@ -485,6 +419,17 @@
    "url": "https://cido.diba.cat/oposicions/22580108"
   },
   {
+   "end": "2027-01-07",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 6.7,
+   "org": "Coordinació Logística Sanitària, AIE",
+   "places": 4,
+   "pool": false,
+   "title": "4 places de Mosso de magatzem a l'Hospital del Mar de Barcelona",
+   "url": "https://cido.diba.cat/oposicions/22697176"
+  },
+  {
    "end": "2027-01-10",
    "group": "Agrupacions professionals",
    "kind": "Laboral",
@@ -560,6 +505,105 @@
    "pool": true,
    "title": "1 plaça de Tècnic superior (ciències de l'activitat física i de l'esport)",
    "url": "https://cido.diba.cat/oposicions/22620179"
+  },
+  {
+   "end": "2027-01-26",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Cap d'unitat - Unitat de l'Arxiu General i Oficina d'Assistència en Matèria de Registre (F02635)",
+   "url": "https://cido.diba.cat/oposicions/22691898"
+  },
+  {
+   "end": "2027-01-26",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Cap de biblioteca - Biblioteca d'Humanitats i Cartoteca General (F02403)",
+   "url": "https://cido.diba.cat/oposicions/22691882"
+  },
+  {
+   "end": "2027-01-26",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Responsable d'àmbit - Administració de centre de Lletres i de Psicologia (F01041)",
+   "url": "https://cido.diba.cat/oposicions/22691906"
+  },
+  {
+   "end": "2027-01-26",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Responsable d'àmbit - Unitat de Gestió de PTGAS i Relacions Laborals (F04383)",
+   "url": "https://cido.diba.cat/oposicions/22691886"
+  },
+  {
+   "end": "2027-01-26",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic de gestió acadèmica - Gestió Acadèmica de Biociències (F05439)",
+   "url": "https://cido.diba.cat/oposicions/22691866"
+  },
+  {
+   "end": "2027-01-26",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic de gestió departamental - Equip tècnic (F02019)",
+   "url": "https://cido.diba.cat/oposicions/22691890"
+  },
+  {
+   "end": "2027-01-26",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic expert de contractació administrativa - Unitat de Contractació Administrativa (F05068)",
+   "url": "https://cido.diba.cat/oposicions/22691894"
+  },
+  {
+   "end": "2027-01-26",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic expert en qualitat de la Facultat de Biociències (F05016)",
+   "url": "https://cido.diba.cat/oposicions/22691902"
+  },
+  {
+   "end": "2027-01-26",
+   "group": "A2",
+   "kind": "Funcionari",
+   "km": 3.3,
+   "org": "Universitat Autònoma de Barcelona (UAB)",
+   "places": 2,
+   "pool": true,
+   "title": "2 places de Gestor projectes de recerca - Unitat de Gestió de Projectes (F05034 i F05040)",
+   "url": "https://cido.diba.cat/oposicions/22692031"
   },
   {
    "end": "2027-01-31",
@@ -980,5 +1024,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-21T23:38:50+01:00"
+ "fetched": "2026-12-22T13:44:27+01:00"
 }

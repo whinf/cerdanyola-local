@@ -82,26 +82,6 @@
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
    },
    {
-    "category": "Altres activitats",
-    "end": "2026-12-21",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-21",
-    "time": "10:30",
-    "title": "Sessió informativa sobre el programa de voluntariat del Parc Sanitari Sant Joan de Déu",
-    "url": "https://www.cerdanyola.cat/agenda/sessio-informativa-sobre-el-programa-de-voluntariat-del-parc-sanitari-sant-joan-de-deu-0"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-21",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-21",
-    "time": "16:30",
-    "title": "Donació de sang i plasma per Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/donacio-de-sang-i-plasma-nadal"
-   },
-   {
     "category": "",
     "end": "2026-12-22",
     "place": "",
@@ -110,16 +90,6 @@
     "time": "17:00",
     "title": "Pare Nöel al Domo de Nadal del Turonet",
     "url": "https://www.cerdanyola.cat/agenda/pare-noel-al-domo-de-nadal-del-turonet"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-21",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-21",
-    "time": "17:30",
-    "title": "Hora del conte menuts",
-    "url": "https://www.cerdanyola.cat/agenda/hora-del-conte-menuts-45"
    },
    {
     "category": "Activitats del Servei de Patrimoni",
@@ -168,6 +138,16 @@
     "source": "ajuntament",
     "start": "2026-12-23",
     "time": "11:00",
+    "title": "Caga Tió gegant",
+    "url": "https://www.cerdanyola.cat/agenda/caga-tio-gegant"
+   },
+   {
+    "category": "Infància",
+    "end": "2026-12-23",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-23",
+    "time": "11:00",
     "title": "Nadal al Mercat de Les Fontetes",
     "url": "https://www.cerdanyola.cat/agenda/nadal-al-mercat-de-les-fontetes-2"
    },
@@ -202,6 +182,16 @@
     "url": "https://www.cerdanyola.cat/agenda/contacontes-al-domo-del-parc-de-nadal-0"
    },
    {
+    "category": "Altres activitats",
+    "end": "2026-12-27",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-27",
+    "time": "11:00",
+    "title": "Campanades a Cal Pintxo",
+    "url": "https://www.cerdanyola.cat/agenda/campanades-cal-pintxo"
+   },
+   {
     "category": "Infància",
     "end": "2026-12-27",
     "place": "",
@@ -210,6 +200,16 @@
     "time": "17:00",
     "title": "El Laboratori de la Fada Alba",
     "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-4"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2026-12-28",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2026-12-28",
+    "time": "10:00",
+    "title": "Esmorzar i berenar solidari a la Food Truck de Creu Roja",
+    "url": "https://www.cerdanyola.cat/agenda/esmorzar-i-berenar-solidari-la-food-truck-de-creu-roja"
    },
    {
     "category": "Infància",
@@ -248,8 +248,8 @@
     "source": "ajuntament",
     "start": "2026-12-30",
     "time": "10:45",
-    "title": "Espectacle familiar al Domo de Nadal - Parc del Turonet",
-    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-al-domo-de-nadal-parc-del-turonet-0"
+    "title": "Espectacle familiar al Domo de Nadal del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-al-domo-de-nadal-del-turonet"
    },
    {
     "category": "Infància",
@@ -258,8 +258,8 @@
     "source": "ajuntament",
     "start": "2026-12-30",
     "time": "17:30",
-    "title": "Activitats de Nadal al Parc del Turonet",
-    "url": "https://www.cerdanyola.cat/agenda/activitats-de-nadal-al-parc-del-turonet-2"
+    "title": "Activitat de jocs tradicionals al Parc de Nadal del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/activitat-de-jocs-tradicionals-al-parc-de-nadal-del-turonet"
    },
    {
     "category": "Altres activitats",
@@ -312,6 +312,16 @@
     "url": "https://www.cerdanyola.cat/agenda/concert-de-ginesta"
    },
    {
+    "category": "Infància",
+    "end": "2027-01-05",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-05",
+    "time": "17:00",
+    "title": "Especial Nit de Reis i Cavalcada 2027",
+    "url": "https://www.cerdanyola.cat/agenda/especial-nit-de-reis-i-cavalcada-2027"
+   },
+   {
     "category": "",
     "end": "2027-01-11",
     "place": "Auditori UAB (Facultat de Filosofia i Lletres)",
@@ -342,6 +352,26 @@
     "url": "https://afocer.cat/event/veredicte-concurs-social-digital-i-tema-obligat-de-gener-4/"
    },
    {
+    "category": "Altres activitats",
+    "end": "2027-01-15",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-15",
+    "time": "09:00",
+    "title": "Oficina mòbil d'Aigües de Barcelona",
+    "url": "https://www.cerdanyola.cat/agenda/oficina-mobil-daigues-de-barcelona-32"
+   },
+   {
+    "category": "Actes literaris",
+    "end": "2027-01-21",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-21",
+    "time": "19:00",
+    "title": "Cafè amb lletres amb Agnès Marquès",
+    "url": "https://www.cerdanyola.cat/agenda/cafe-amb-lletres-amb-agnes-marques"
+   },
+   {
     "category": "",
     "end": "2027-01-30",
     "place": "Ateneu de Cerdanyola",
@@ -370,6 +400,16 @@
     "time": "19:00",
     "title": "Veredicte concurs social digital i tema obligat de febrer",
     "url": "https://afocer.cat/event/veredicte-concurs-social-digital-i-tema-obligat-de-febrer-3/"
+   },
+   {
+    "category": "Actes literaris",
+    "end": "2027-02-25",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-02-25",
+    "time": "19:00",
+    "title": "Cafè amb lletres amb Oriol Mitjà",
+    "url": "https://www.cerdanyola.cat/agenda/cafe-amb-lletres-amb-oriol-mitja"
    },
    {
     "category": "",
@@ -526,10 +566,10 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
+    "place": "Museu d'Art de Cerdanyola",
     "source": "gencat",
-    "title": "Cerdanyola, terra d’Ibers",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
+    "title": "Relats compartits. Diàlegs d'art",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
    },
    {
     "category": "Exposicions",
@@ -542,12 +582,12 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu d'Art de Cerdanyola",
+    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
     "source": "gencat",
-    "title": "Relats compartits. Diàlegs d'art",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
+    "title": "Cerdanyola, terra d’Ibers",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
    }
   ]
  },
- "fetched": "2026-12-21T23:38:50+01:00"
+ "fetched": "2026-12-22T13:44:27+01:00"
 }

@@ -518,32 +518,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632401"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-17",
-   "hours": "Jornada completa",
-   "salary": [
-    1700,
-    1700
-   ],
-   "title": "Tècnics/ques en fabricació de cosmètica i perfumeria",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632363"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-02",
-   "hours": "Jornada completa",
-   "salary": [
-    2000,
-    2000
-   ],
-   "title": "Conductor/a camió formigonera",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631236"
-  },
-  {
    "company": "Associació Educativa Tropezando con Suerte",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-21",
@@ -824,19 +798,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330214"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-01",
-   "hours": "Jornada completa",
-   "salary": [
-    2299,
-    2299
-   ],
-   "title": "Conductor/a maquinista d'excavadora",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633697"
-  },
-  {
    "company": "CASADEVALL BARCELONA SA",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-26",
@@ -863,19 +824,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329629"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-25",
-   "hours": "Jornada completa",
-   "salary": [
-    2475,
-    2475
-   ],
-   "title": "Tècnic/a manteniment industrial",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633053"
-  },
-  {
    "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-24",
@@ -900,45 +848,6 @@
    "title": "Tallerista de cocina (h/d)",
    "town": "MONTCADA I REIXAC",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329175"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-11-16",
-   "hours": "Jornada completa",
-   "salary": [
-    2769,
-    2770
-   ],
-   "title": "Encarregat/da d'obra",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632174"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-11-16",
-   "hours": "Jornada completa",
-   "salary": [
-    3220,
-    3221
-   ],
-   "title": "Cap d'obra",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632164"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-11-16",
-   "hours": "Jornada completa",
-   "salary": [
-    2407,
-    2407
-   ],
-   "title": "Instal·lador/a elèctric/a",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632232"
   },
   {
    "company": "Calaf Rajo y Asociados SL",
@@ -1006,19 +915,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328116"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-02",
-   "hours": "Jornada completa",
-   "salary": [
-    2002,
-    2002
-   ],
-   "title": "Tècnics/tècniques en manteniment d'equips electromecànics per treballar en entorn industrial miner",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631303"
-  },
-  {
    "company": "FUNDACIÓ TRINIJOVE",
    "contract": "Contracte laboral temporal (2 mesos)",
    "date": "2026-10-28",
@@ -1058,19 +954,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327631"
   },
   {
-   "company": "Centre de formació",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-22",
-   "hours": "Jornada completa",
-   "salary": [
-    2300,
-    2600
-   ],
-   "title": "Formador/a socorrisme",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327388"
-  },
-  {
    "company": "Nascor Formación SLU",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-15",
@@ -1108,6 +991,18 @@
    "title": "Enfermero/a centro de día (gent gran) - badia y terrassa",
    "town": "BADIA DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328256"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-22",
+   "hours": "Jornada completa",
+   "salary": [
+    2400
+   ],
+   "title": "Cap de trànsit en empresa de transport",
+   "town": "BARBERÀ DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635410"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -1248,19 +1143,6 @@
    "title": "Jefe/a de cocina",
    "town": "BARBERÀ DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329992"
-  },
-  {
-   "company": "FUNDACIÓ BARBERÀ PROMOCIÓ",
-   "contract": "Contracte laboral temporal (9 mesos)",
-   "date": "2026-11-27",
-   "hours": "Jornada completa",
-   "salary": [
-    2413,
-    2414
-   ],
-   "title": "Tècnic/a de suport a informàtica",
-   "town": "BARBERÀ DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329847"
   },
   {
    "company": "ENLAZA PLATAFORMA BARCELONA, SL",
@@ -1432,17 +1314,17 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327702"
   },
   {
-   "company": "CENTRE METAL.LÚRGIC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-22",
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (12 mesos)",
+   "date": "2026-12-22",
    "hours": "Jornada completa",
    "salary": [
-    1978,
-    1978
+    2000,
+    2000
    ],
-   "title": "Operari/ària polivalent 26.139",
-   "town": "BARBERÀ DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327459"
+   "title": "Conductors/ores de camió_35373",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635373"
   },
   {
    "company": "EMPRESA ADMINISTRACIÓ",
@@ -1491,7 +1373,7 @@
     1800,
     1800
    ],
-   "title": "Conductors de camió_35128",
+   "title": "Conductors/ores de camió_35128",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635128"
   },
@@ -2028,5 +1910,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630981"
   }
  ],
- "fetched": "2026-12-21T23:38:50+01:00"
+ "fetched": "2026-12-22T13:44:27+01:00"
 }
