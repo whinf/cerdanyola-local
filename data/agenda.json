@@ -312,6 +312,16 @@
     "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/concert-d-any-nou-de-les-facultats-i-l-escola-de-la-uab-1345828727816.html?detid=1346011480468"
    },
    {
+    "category": "Conferències",
+    "end": "2027-01-13",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-13",
+    "time": "17:30",
+    "title": "Escola de Salut. Alimentació saludable i assequible per a totes les butxaques",
+    "url": "https://www.cerdanyola.cat/agenda/escola-de-salut-alimentacio-saludable-i-assequible-totes-les-butxaques"
+   },
+   {
     "category": "",
     "end": "2027-01-14",
     "place": "Sala Teatre UAB",
@@ -569,5 +579,5 @@
    }
   ]
  },
- "fetched": "2026-12-23T13:22:28+01:00"
+ "fetched": "2026-12-23T21:43:45+01:00"
 }
