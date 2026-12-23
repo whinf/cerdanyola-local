@@ -1,94 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-22",
-   "group": "A",
-   "kind": "Alta direcció",
-   "km": 13.5,
-   "org": "Ajuntament de Terrassa - Funerària de Terrassa, SA",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Gerent",
-   "url": "https://cido.diba.cat/oposicions/22648148"
-  },
-  {
-   "end": "2026-12-22",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.1,
-   "org": "Ministerio de Ciencia, Innovación y Universidades - Consejo Superior de Investigaciones Científicas (CSIC) - Institut de Ciències Espacials (ICE)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de PhD position in Cosmology",
-   "url": "https://cido.diba.cat/oposicions/22626209"
-  },
-  {
-   "end": "2026-12-22",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Investigador postdoctoral amb destinació al Departament de Filologia Espanyola",
-   "url": "https://cido.diba.cat/oposicions/22661563"
-  },
-  {
-   "end": "2026-12-22",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic especialista de suport a la recerca amb destinació al Departament de Filosofia",
-   "url": "https://cido.diba.cat/oposicions/22661420"
-  },
-  {
-   "end": "2026-12-22",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic superior de suport a la recerca amb destinació al Centre per a l'Estudi de les Organitzacions i les Decisions Econòmiques (CODE)",
-   "url": "https://cido.diba.cat/oposicions/22661177"
-  },
-  {
-   "end": "2026-12-22",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic superior de suport a la recerca amb destinació al Departament de Ciència Política i Dret Públic",
-   "url": "https://cido.diba.cat/oposicions/22661546"
-  },
-  {
-   "end": "2026-12-22",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic superior de suport a la recerca amb destinació al Departament de Ciència Política i Dret Públic",
-   "url": "https://cido.diba.cat/oposicions/22661553"
-  },
-  {
-   "end": "2026-12-22",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 3.3,
-   "org": "Universitat Autònoma de Barcelona (UAB)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic superior de suport a la recerca amb destinació al Departament de Ciència Política i Dret Públic",
-   "url": "https://cido.diba.cat/oposicions/22661558"
-  },
-  {
    "end": "2026-12-23",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -252,6 +164,17 @@
    "pool": false,
    "title": "1 plaça de Tècnic superior de suport a la recerca amb destinació al Departament de Sociologia",
    "url": "https://cido.diba.cat/oposicions/22700869"
+  },
+  {
+   "end": "2026-12-29",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 7.8,
+   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Fisioterapeuta",
+   "url": "https://cido.diba.cat/oposicions/22705232"
   },
   {
    "end": "2026-12-30",
@@ -441,6 +364,17 @@
    "url": "https://cido.diba.cat/oposicions/22580108"
   },
   {
+   "end": "2027-01-06",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 3.1,
+   "org": "Institut de Física d'Altes Energies (IFAE)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Postdoctoral Research position in Higgs physics and machine learning in the ATLAS Group",
+   "url": "https://cido.diba.cat/oposicions/22708431"
+  },
+  {
    "end": "2027-01-07",
    "group": "C2",
    "kind": "Laboral temporal",
@@ -496,6 +430,17 @@
    "url": "https://cido.diba.cat/oposicions/22131133"
   },
   {
+   "end": "2027-01-12",
+   "group": "A2",
+   "kind": "Laboral",
+   "km": 17.1,
+   "org": "Ajuntament de Viladecavalls",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic mitjà de comunicació-periodista",
+   "url": "https://cido.diba.cat/oposicions/16654747"
+  },
+  {
    "end": "2027-01-13",
    "group": "C1",
    "kind": "Laboral",
@@ -529,6 +474,28 @@
    "url": "https://cido.diba.cat/oposicions/22678065"
   },
   {
+   "end": "2027-01-19",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 7.8,
+   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Metge especialista en Angiologia i Cirurgia Vascular",
+   "url": "https://cido.diba.cat/oposicions/22547669"
+  },
+  {
+   "end": "2027-01-19",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 7.8,
+   "org": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Metge especialista en angiologia i cirurgia vascular",
+   "url": "https://cido.diba.cat/oposicions/22705215"
+  },
+  {
    "end": "2027-01-21",
    "group": "A1",
    "kind": "Funcionari",
@@ -538,6 +505,17 @@
    "pool": true,
    "title": "1 plaça de Tècnic superior (ciències de l'activitat física i de l'esport)",
    "url": "https://cido.diba.cat/oposicions/22620179"
+  },
+  {
+   "end": "2027-01-25",
+   "group": "A1",
+   "kind": "Funcionari interí",
+   "km": 14.8,
+   "org": "Ajuntament de Castellar del Vallès",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic de Serveis Jurídics",
+   "url": "https://cido.diba.cat/oposicions/22705166"
   },
   {
    "end": "2027-01-26",
@@ -1057,5 +1035,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-22T21:52:07+01:00"
+ "fetched": "2026-12-23T13:22:28+01:00"
 }

@@ -1,6 +1,18 @@
 {
  "data": [
   {
+   "company": "David Fdez. Ttes. S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-23",
+   "hours": "Jornada completa",
+   "salary": [
+    3250
+   ],
+   "title": "Chóferes(h/m)",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331185"
+  },
+  {
    "company": "COOPERATIVA DOBLE VIA SCCL",
    "contract": "Contracte laboral temporal (4 mesos)",
    "date": "2026-12-21",
@@ -21,7 +33,7 @@
    "salary": [
     1000
    ],
-   "title": "Tècnid d'edició de video / dissenyador/a gràfic/a",
+   "title": "Tècnic/a d'edició de video / dissenyador/a gràfic/a",
    "town": "CERDANYOLA DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331028"
   },
@@ -503,19 +515,6 @@
    "title": "Administrativo/a contabilidad",
    "town": "RIPOLLET",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329219"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-18",
-   "hours": "Jornada completa",
-   "salary": [
-    2800,
-    2800
-   ],
-   "title": "Oficial / oficiala mecànic automoció",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632401"
   },
   {
    "company": "Associació Educativa Tropezando con Suerte",
@@ -1314,6 +1313,58 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327702"
   },
   {
+   "company": "Grup Mutuam",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-23",
+   "hours": "Jornada completa",
+   "salary": [
+    1500,
+    1660
+   ],
+   "title": "Terapeuta ocupacional (h/d)",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331181"
+  },
+  {
+   "company": "GROWING UP HR SL",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-23",
+   "hours": "Jornada parcial (20 hores - jornada setmanal)",
+   "salary": [
+    850,
+    850
+   ],
+   "title": "Operari/a de tren de rentat de vehicles – mitja jornada – sant cugat del vallès - 224",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331215"
+  },
+  {
+   "company": "ENDERMAR",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-23",
+   "hours": "Jornada completa",
+   "salary": [
+    1900,
+    2100
+   ],
+   "title": "Nutricionista/dietista en sant cugat (h/d)",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331217"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-23",
+   "hours": "Jornada completa",
+   "salary": [
+    1857,
+    1857
+   ],
+   "title": "Ajudant optometrista_35409",
+   "town": "SANT CUGAT DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635409"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-12-22",
@@ -1767,19 +1818,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632982"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-24",
-   "hours": "Jornada parcial (2 hores - jornada mensual)",
-   "salary": [
-    420,
-    420
-   ],
-   "title": "Monitors/ores d'educació i temps lliure_32933",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632933"
-  },
-  {
    "company": "iGuzzini",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-23",
@@ -1923,5 +1961,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630981"
   }
  ],
- "fetched": "2026-12-22T21:52:07+01:00"
+ "fetched": "2026-12-23T13:22:28+01:00"
 }

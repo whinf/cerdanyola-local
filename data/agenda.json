@@ -82,36 +82,6 @@
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
    },
    {
-    "category": "Activitats del Servei de Patrimoni",
-    "end": "2026-12-22",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-22",
-    "time": "18:30",
-    "title": "Acte 'Cerdanyola fa Memòria'",
-    "url": "https://www.cerdanyola.cat/agenda/acte-cerdanyola-fa-memoria"
-   },
-   {
-    "category": "Música",
-    "end": "2026-12-22",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-22",
-    "time": "19:00",
-    "title": "Concert de Nadal Cor Itaca i Coral Dones per la Pau",
-    "url": "https://www.cerdanyola.cat/agenda/concert-de-nadal-cor-itaca-i-coral-dones-la-pau-0"
-   },
-   {
-    "category": "Música",
-    "end": "2026-12-22",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-22",
-    "time": "19:00",
-    "title": "Teatre musical 'Do, Re, Mi, Suspendí!'",
-    "url": "https://www.cerdanyola.cat/agenda/teatre-musical-do-re-mi-suspendi"
-   },
-   {
     "category": "Infància",
     "end": "2026-12-23",
     "place": "",
@@ -122,8 +92,8 @@
     "url": "https://www.cerdanyola.cat/agenda/nadal-al-mercat-de-serraparera-2"
    },
    {
-    "category": "Altres activitats",
-    "end": "2026-12-23",
+    "category": "",
+    "end": "2026-12-24",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-23",
@@ -132,8 +102,8 @@
     "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-6"
    },
    {
-    "category": "Infància",
-    "end": "2026-12-23",
+    "category": "",
+    "end": "2026-12-24",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-23",
@@ -599,5 +569,5 @@
    }
   ]
  },
- "fetched": "2026-12-22T21:52:07+01:00"
+ "fetched": "2026-12-23T13:22:28+01:00"
 }

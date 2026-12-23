@@ -2,6 +2,13 @@
  "data": {
   "events": [
    {
+    "date": "2026-12-23",
+    "id": "2026-12-23-579533-moved_in",
+    "kind": "moved_in",
+    "name": "LORKA BCN ADVICE & SERVICE S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-244-08"
+   },
+   {
     "activity": "Otras actividades de apoyo a la creacion artistica y a las artes escenicas",
     "capital": 10700.0,
     "date": "2026-12-22",
@@ -624,6 +631,7 @@
    "B 550776": "DEEP DETECTION S.L.",
    "B 554601": "JARDINERIA BOSCH MEDIAMBIENTAL S.L.",
    "B 565119": "ONALABS INVESTMENT S.L.",
+   "B 576024": "LORKA BCN ADVICE & SERVICE S.L.",
    "B 578161": "AXANIA TRADE S.L.",
    "B 579860": "JENSUK S.L.",
    "B 589537": "CATALONIAROCK S.L.",
@@ -794,8 +802,8 @@
    "B 9475": "ESTRUCTURAS Y OBRAS CERDANYOLA SA",
    "B 96163": "OLIMPIC CHUS SL"
   },
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "since": "2025-10-25"
  },
- "fetched": "2026-12-22T21:52:07+01:00"
+ "fetched": "2026-12-23T13:22:28+01:00"
 }

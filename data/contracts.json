@@ -1,6 +1,146 @@
 {
  "data": [
   {
+   "amount": 17148.69,
+   "date": "2026-12-22",
+   "deadline": "2026-12-18T23:59",
+   "id": "29827823/255/2026",
+   "lots": 0,
+   "organ": "Centre de Recerca Agrigenòmica (CRAG)",
+   "phase": "Adjudicació",
+   "title": "Subministrament, instal·lació i configuració d’equipament per a l’ampliació de la cabina d’emmagatzematge oceanstor dorado per al centre de recerca en agrigenòmica csic-irta-uab-ub (crag).",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/61a1ed39-70ac-4abf-acae-54fb7bdf0da6/300977004",
+   "winners": [
+    "MAIN MEMORY, S.A"
+   ]
+  },
+  {
+   "amount": 35300.0,
+   "date": "2026-12-22",
+   "deadline": "2026-12-18T23:59",
+   "id": "29827823/254/2026",
+   "lots": 0,
+   "organ": "Centre de Recerca Agrigenòmica (CRAG)",
+   "phase": "Adjudicació",
+   "title": "Subministrament, instal·lació i configuració d’una solució d’emmagatzematge, còpia de seguretat (backup) i connectivitat de xarxa per al centre de recerca en agrigenòmica csic-irta-uab-ub (crag).",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/bf4e0084-bffb-47c8-863b-e840d36519ec/300977251",
+   "winners": [
+    "MAIN MEMORY, S.A"
+   ]
+  },
+  {
+   "amount": 16528.93,
+   "date": "2026-12-22",
+   "deadline": "2026-09-18T14:00",
+   "id": "28027859/905477/26",
+   "lots": 0,
+   "organ": "Àrea Metropolitana de Barcelona",
+   "phase": "Formalització",
+   "title": "Servei consistent en la direcció de les obres del projecte de descontaminació del passeig de la Riera i urbanització. Fase 1: Millora del clavegueram i asfaltat a Cerdanyola del Vallès.",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/bbd58b75-28af-4c4c-90f0-68ebe97e2837/300978323",
+   "winners": [
+    "EDDAB arquitectura SLP"
+   ]
+  },
+  {
+   "amount": 338185.32,
+   "date": "2026-12-22",
+   "deadline": "2026-12-22T12:07",
+   "id": "23584847/CUCDCV-2026-22",
+   "lots": 0,
+   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Treballs adequació xarxa de distribució elèctrica MT i BT E1",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/420c2554-55b5-4aa7-a774-ccd28df12776/300977951",
+   "winners": [
+    "Oferta EDISTRIBUCIÓN"
+   ]
+  },
+  {
+   "amount": 805000.0,
+   "date": "2026-12-22",
+   "deadline": "2026-12-03T12:00",
+   "id": "208043/IFAE-2026/20",
+   "lots": 0,
+   "organ": "Consorci Institut de Física d'Altes Energies",
+   "phase": "Expedient en avaluació",
+   "title": "Suministro de un equipo avanzado de ensamblaje e integración de circuitos microelectrónicos del institut de física d’altes energies (ifae).",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/00b25962-3a13-48c1-a2ae-c85a26979ab2/300979382",
+   "winners": []
+  },
+  {
+   "amount": 2961478.5,
+   "date": "2026-12-22",
+   "deadline": "2026-12-11T13:00",
+   "id": "203633/PE+OP. CGB-25345",
+   "lots": 0,
+   "organ": "Infraestructures de la Generalitat de Catalunya, SAU",
+   "phase": "Expedient en avaluació",
+   "title": "Contracte per a la redacció del projecte bàsic, el projecte executiu, i la posterior execució de les obres d'ampliació i redistribució de la Comissaria ABP de Cerdanyola del Vallès, Regió Policial Metropolitana Nord. Clau: CGB-25345",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f35be03a-ae04-40c1-947b-cd56b4534c58/300979874",
+   "winners": []
+  },
+  {
+   "amount": 95289.26,
+   "date": "2026-12-22",
+   "deadline": "",
+   "id": "16138154/153/2026/0030",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Contracte basat en l'acord marc de subministrament de gas natural amb destinació entitats locals de Catalunya.",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/efb837cb-9d41-4028-a7e8-faa94b94aa51/300979111",
+   "winners": [
+    "ENDESA ENERGIA, SA"
+   ]
+  },
+  {
+   "amount": 25506.58,
+   "date": "2026-12-22",
+   "deadline": "2026-12-09T14:00",
+   "id": "16138154/153/2026/0029",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament de bidons i ampolles d'aigua",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c5392f90-47f6-4c44-aa7e-caa790d40a92/300979071",
+   "winners": []
+  },
+  {
+   "amount": 344284.32,
+   "date": "2026-12-22",
+   "deadline": "2026-12-18T14:00",
+   "id": "16138154/153/2026/0023",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Subministrament rènting màquines fitness",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f26bc53d-22b7-4145-b37f-936749c4c16b/300979558",
+   "winners": []
+  },
+  {
+   "amount": 15200.0,
+   "date": "2026-12-22",
+   "deadline": "2026-12-14T14:00",
+   "id": "100000101/08031757/2026/02",
+   "lots": 0,
+   "organ": "Centres educatius - Serveis Territorials al Vallès Occidental",
+   "phase": "Expedient en avaluació",
+   "title": "Servei de Bar-Cantina de l’Institut Forat del Vent",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c3a98f8c-451b-463e-bc0b-e6f6d5eae779/300970392",
+   "winners": []
+  },
+  {
    "amount": 23446.8,
    "date": "2026-12-21",
    "deadline": "2027-01-12T14:00",
@@ -141,19 +281,6 @@
    ]
   },
   {
-   "amount": 344284.32,
-   "date": "2026-12-18",
-   "deadline": "2026-12-18T14:00",
-   "id": "16138154/153/2026/0023",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Subministrament rènting màquines fitness",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f26bc53d-22b7-4145-b37f-936749c4c16b/300975489",
-   "winners": []
-  },
-  {
    "amount": 17500.0,
    "date": "2026-12-18",
    "deadline": "",
@@ -255,19 +382,6 @@
    ]
   },
   {
-   "amount": 25506.58,
-   "date": "2026-12-17",
-   "deadline": "2026-12-09T14:00",
-   "id": "16138154/153/2026/0029",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Subministrament de bidons i ampolles d'aigua",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c5392f90-47f6-4c44-aa7e-caa790d40a92/300973513",
-   "winners": []
-  },
-  {
    "amount": 104850.0,
    "date": "2026-12-17",
    "deadline": "2026-09-22T14:00",
@@ -308,21 +422,6 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/df3ea60e-879a-4ae7-b049-58ae60673f63/300974311",
    "winners": [
     "COHERENT EUROPE B.V."
-   ]
-  },
-  {
-   "amount": 16528.93,
-   "date": "2026-12-16",
-   "deadline": "2026-09-18T14:00",
-   "id": "28027859/905477/26",
-   "lots": 0,
-   "organ": "Àrea Metropolitana de Barcelona",
-   "phase": "Adjudicació",
-   "title": "Servei consistent en la direcció de les obres del projecte de descontaminació del passeig de la Riera i urbanització. Fase 1: Millora del clavegueram i asfaltat a Cerdanyola del Vallès.",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/bbd58b75-28af-4c4c-90f0-68ebe97e2837/300972603",
-   "winners": [
-    "EDDAB arquitectura SLP"
    ]
   },
   {
@@ -427,19 +526,6 @@
    "winners": [
     "OFFSHORE TECH S.L."
    ]
-  },
-  {
-   "amount": 2961478.5,
-   "date": "2026-12-15",
-   "deadline": "2026-12-11T13:00",
-   "id": "203633/PE+OP. CGB-25345",
-   "lots": 0,
-   "organ": "Infraestructures de la Generalitat de Catalunya, SAU",
-   "phase": "Expedient en avaluació",
-   "title": "Contracte per a la redacció del projecte bàsic, el projecte executiu, i la posterior execució de les obres d'ampliació i redistribució de la Comissaria ABP de Cerdanyola del Vallès, Regió Policial Metropolitana Nord. Clau: CGB-25345",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f35be03a-ae04-40c1-947b-cd56b4534c58/300970314",
-   "winners": []
   },
   {
    "amount": 83600.0,
@@ -1055,19 +1141,6 @@
    "winners": [
     "DESACOMPLET, S.L."
    ]
-  },
-  {
-   "amount": 15200.0,
-   "date": "2026-11-27",
-   "deadline": "2026-12-14T14:00",
-   "id": "100000101/08031757/2026/02",
-   "lots": 0,
-   "organ": "Centres educatius - Serveis Territorials al Vallès Occidental",
-   "phase": "Anunci de licitació",
-   "title": "Servei de Bar-Cantina de l’Institut Forat del Vent",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c3a98f8c-451b-463e-bc0b-e6f6d5eae779/300953944",
-   "winners": []
   },
   {
    "amount": 68894.4,
@@ -1877,19 +1950,6 @@
    "winners": [
     "GMV SOLUCIONES GLOBALES INTERNET SAU"
    ]
-  },
-  {
-   "amount": 805000.0,
-   "date": "2026-10-22",
-   "deadline": "2026-12-03T12:00",
-   "id": "208043/IFAE-2026/20",
-   "lots": 0,
-   "organ": "Consorci Institut de Física d'Altes Energies",
-   "phase": "Anunci de licitació",
-   "title": "Suministro de un equipo avanzado de ensamblaje e integración de circuitos microelectrónicos del institut de física d’altes energies (ifae).",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/00b25962-3a13-48c1-a2ae-c85a26979ab2/300915913",
-   "winners": []
   },
   {
    "amount": 1050000.0,
@@ -5732,64 +5792,6 @@
    ]
   },
   {
-   "amount": 246479.7,
-   "date": "2025-11-17",
-   "deadline": "2025-04-09T14:00",
-   "id": "16138154/154/2025/0004",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Formalització",
-   "title": "Prestació del manteniment preventiu, correctiu i modificatiu de les instal·lacions de protecció contra incendis i les alarmes d’intrusió, dels edificis i equipaments municipals",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/1c033f7f-6a36-4a13-820d-f768da0cba03/300621003",
-   "winners": [
-    "DIGITTECNIC, SL"
-   ]
-  },
-  {
-   "amount": 39400.0,
-   "date": "2025-11-17",
-   "deadline": "2025-06-23T14:00",
-   "id": "16138154/154/2024/0042",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Formalització",
-   "title": "Servei de direcció facultativa obres substitució clavegueram del carrer santa Marcel·lina i entorn",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/daf7dc64-e3c1-48e1-8c0a-7e2596ab178a/300620626",
-   "winners": [
-    "PAYMACOTAS ENGINEERING, SA"
-   ]
-  },
-  {
-   "amount": 461923.76,
-   "date": "2025-11-17",
-   "deadline": "2025-07-08T14:00",
-   "id": "16138154/151/2025/0003",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Formalització",
-   "title": "Obres rehabilitació i adequació interior de Ca n’Ortadó com l'equipament del Museu d’Història",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/233c118f-0b3e-442d-ae49-5f39df0f20bc/300620842",
-   "winners": [
-    "OBRES I CONTRACTES PENTA, SA"
-   ]
-  },
-  {
-   "amount": 1400000.0,
-   "date": "2025-11-17",
-   "deadline": "2025-12-05T13:00",
-   "id": "11061850/CONTR-95/2025",
-   "lots": 11,
-   "organ": "Universitat Autònoma de Barcelona",
-   "phase": "Anunci de licitació",
-   "title": "Acord Marc de Serveis de redacció de projectes, serveis de direcció facultativa, informes tècnics, legalitzacions i altres serveis tècnics per a la Universitat Autònoma de Barcelona",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/821c55b9-2f3b-4e06-9b3d-8f438454a47b/300620050",
-   "winners": []
-  },
-  {
    "amount": 3000000.0,
    "date": "2025-09-02",
    "deadline": "2029-10-01T17:00",
@@ -5816,5 +5818,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-22T21:52:07+01:00"
+ "fetched": "2026-12-23T13:22:28+01:00"
 }
