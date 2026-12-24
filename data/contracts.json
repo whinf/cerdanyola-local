@@ -1,6 +1,90 @@
 {
  "data": [
   {
+   "amount": 338185.32,
+   "date": "2026-12-23",
+   "deadline": "2026-12-22T12:07",
+   "id": "23584847/CUCDCV-2026-22",
+   "lots": 0,
+   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
+   "phase": "Formalització",
+   "title": "Treballs adequació xarxa de distribució elèctrica MT i BT E1",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/420c2554-55b5-4aa7-a774-ccd28df12776/300979862",
+   "winners": [
+    "EDISTRIBUCION Redes Digitales, SL"
+   ]
+  },
+  {
+   "amount": 313710.0,
+   "date": "2026-12-23",
+   "deadline": "2026-12-21T14:00",
+   "id": "208087/2026-20 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Expedient en avaluació",
+   "title": "Suministro instalación y puesta en marcha de sistema de nanolitografía térmica sonda de barrido adaptado para integración en caja de guantes",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/469fd771-e2a2-4f5d-85fe-22d0717ee464/300981186",
+   "winners": []
+  },
+  {
+   "amount": 340240.0,
+   "date": "2026-12-23",
+   "deadline": "2026-12-16T11:00",
+   "id": "208087/2026-18 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Expedient en avaluació",
+   "title": "Suministro, instalación y puesta en marcha de un sistema de microscopía de fuerza atómica con carga automatizada, integrado en una caja de guantes y apto para la medida del potencial de superficie, destinado al institut català de nanociènci",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/4b4055ef-d636-4cdb-8bd8-e6c04a54418d/300981066",
+   "winners": []
+  },
+  {
+   "amount": 2500.0,
+   "date": "2026-12-23",
+   "deadline": "",
+   "id": "16138154/151/2026/0019",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Reparació coberta de la Torre Llopis",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/39126ca4-e94f-4984-8eb7-303edd883e9d/300980867",
+   "winners": [
+    "CONSTRUCCIONES FERTRES, SL"
+   ]
+  },
+  {
+   "amount": 407150.98,
+   "date": "2026-12-23",
+   "deadline": "2026-09-22T14:00",
+   "id": "16138154/151/2026/0006",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Obres enllumenat públic de l’Av Catalunya i entorn, de Cerdanyola del Vallès",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/0c38862f-eeeb-473b-90e9-fcc457d3a5c1/300980464",
+   "winners": []
+  },
+  {
+   "amount": 260158.03,
+   "date": "2026-12-23",
+   "deadline": "2026-09-18T14:00",
+   "id": "11778989/1/2026",
+   "lots": 0,
+   "organ": "Vila Universitària, SL",
+   "phase": "Formalització",
+   "title": "Contracte de serveis de jardineria dels espais de la Vila Universitària",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/84fbcfd3-dea7-4d15-8983-cf95bccde0c5/300977411",
+   "winners": [
+    "AMBIENTALIA WORLD SL"
+   ]
+  },
+  {
    "amount": 17148.69,
    "date": "2026-12-22",
    "deadline": "2026-12-18T23:59",
@@ -43,21 +127,6 @@
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/bbd58b75-28af-4c4c-90f0-68ebe97e2837/300978323",
    "winners": [
     "EDDAB arquitectura SLP"
-   ]
-  },
-  {
-   "amount": 338185.32,
-   "date": "2026-12-22",
-   "deadline": "2026-12-22T12:07",
-   "id": "23584847/CUCDCV-2026-22",
-   "lots": 0,
-   "organ": "Consorci Urbanístic per al Desenvolupament del Centre Direccional de Cerdanyola del Vallès",
-   "phase": "Adjudicació",
-   "title": "Treballs adequació xarxa de distribució elèctrica MT i BT E1",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/420c2554-55b5-4aa7-a774-ccd28df12776/300977951",
-   "winners": [
-    "Oferta EDISTRIBUCIÓN"
    ]
   },
   {
@@ -223,19 +292,6 @@
    "winners": [
     "TECNOLOGÍA MEDIO AMBIENTE, GRUPO F. SÁNCHEZ, S.L."
    ]
-  },
-  {
-   "amount": 313710.0,
-   "date": "2026-12-18",
-   "deadline": "2026-12-21T14:00",
-   "id": "208087/2026-20 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Anunci de licitació",
-   "title": "Suministro instalación y puesta en marcha de sistema de nanolitografía térmica sonda de barrido adaptado para integración en caja de guantes",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/469fd771-e2a2-4f5d-85fe-22d0717ee464/300973054",
-   "winners": []
   },
   {
    "amount": 795000.0,
@@ -1212,34 +1268,6 @@
    "winners": []
   },
   {
-   "amount": 340240.0,
-   "date": "2026-11-25",
-   "deadline": "2026-12-16T11:00",
-   "id": "208087/2026-18 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Anunci de licitació",
-   "title": "Suministro, instalación y puesta en marcha de un sistema de microscopía de fuerza atómica con carga automatizada, integrado en una caja de guantes y apto para la medida del potencial de superficie, destinado al institut català de nanociènci",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/4b4055ef-d636-4cdb-8bd8-e6c04a54418d/300949959",
-   "winners": []
-  },
-  {
-   "amount": 260158.03,
-   "date": "2026-11-25",
-   "deadline": "2026-09-18T14:00",
-   "id": "11778989/1/2026",
-   "lots": 0,
-   "organ": "Vila Universitària, SL",
-   "phase": "Adjudicació",
-   "title": "Contracte de serveis de jardineria dels espais de la Vila Universitària",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/84fbcfd3-dea7-4d15-8983-cf95bccde0c5/300948803",
-   "winners": [
-    "AMBIENTALIA WORLD SL"
-   ]
-  },
-  {
    "amount": 22000.0,
    "date": "2026-11-25",
    "deadline": "2026-12-14T13:00",
@@ -1641,8 +1669,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/153bf142-cdaa-45fc-b3ba-f0c908a9f1e8/300929299",
    "winners": [
-    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8",
-    "GRUP CARLES, GESTIÓ I PROJECTES, SL"
+    "GRUP CARLES, GESTIÓ I PROJECTES, SL",
+    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8"
    ]
   },
   {
@@ -1771,8 +1799,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/35176519-81f9-460d-bfeb-2c3ca22972c2/300927023",
    "winners": [
-    "FUNBRAIN, SL",
-    "ASSOCIACIO PLASTICFREEWARE"
+    "ASSOCIACIO PLASTICFREEWARE",
+    "FUNBRAIN, SL"
    ]
   },
   {
@@ -2321,19 +2349,6 @@
    "winners": [
     "ONE MILLION BOT, SL"
    ]
-  },
-  {
-   "amount": 407150.98,
-   "date": "2026-10-05",
-   "deadline": "2026-09-22T14:00",
-   "id": "16138154/151/2026/0006",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Obres enllumenat públic de l’Av Catalunya i entorn, de Cerdanyola del Vallès",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/0c38862f-eeeb-473b-90e9-fcc457d3a5c1/300899614",
-   "winners": []
   },
   {
    "amount": 300000.0,
@@ -5818,5 +5833,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-24T13:31:23+01:00"
+ "fetched": "2026-12-24T21:40:45+01:00"
 }

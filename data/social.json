@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2608
+    "views": 2609
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2075
+    "views": 2084
    },
    {
     "channel": "propera-parada",
@@ -95,7 +95,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 581
+    "views": 583
    },
    {
     "channel": "ajuntament",
@@ -111,7 +111,7 @@
     "published": "2026-04-16",
     "short": false,
     "title": "Jaume Torres: Autor de 'Julio y el Cubo' | 4x12 | Propera Parada",
-    "views": 431
+    "views": 432
    },
    {
     "channel": "ajuntament",
@@ -167,7 +167,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "A new harmonic RF system for ALBA",
-    "views": 180
+    "views": 182
    },
    {
     "channel": "uab",
@@ -178,20 +178,20 @@
     "views": 177
    },
    {
+    "channel": "ajuntament",
+    "id": "2O4ZXtPBjP4",
+    "published": "2026-12-18",
+    "short": false,
+    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
+    "views": 174
+   },
+   {
     "channel": "uab",
     "id": "JtozSGtnTlU",
     "published": "2026-11-09",
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
     "views": 174
-   },
-   {
-    "channel": "ajuntament",
-    "id": "2O4ZXtPBjP4",
-    "published": "2026-12-18",
-    "short": false,
-    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
-    "views": 173
    },
    {
     "channel": "uab",
@@ -202,20 +202,20 @@
     "views": 163
    },
    {
+    "channel": "alba",
+    "id": "hnfvGIkJmjk",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "ALBA Open Day 2026",
+    "views": 161
+   },
+   {
     "channel": "uab",
     "id": "osaPWSb2EkU",
     "published": "2026-11-09",
     "short": false,
     "title": "Treballar amb les màquines: té alguna conseqüència l’ús de la IA en el nostre cervell? - Veus UAB",
     "views": 158
-   },
-   {
-    "channel": "alba",
-    "id": "hnfvGIkJmjk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "ALBA Open Day 2026",
-    "views": 153
    },
    {
     "channel": "uab",
@@ -335,7 +335,7 @@
     "published": "2026-12-17",
     "short": true,
     "title": "Jornada de Portes Obertes de la UAB 2027!!!🌳📚🙌",
-    "views": 39
+    "views": 41
    },
    {
     "channel": "ajuntament",
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-24T13:31:23+01:00"
+ "fetched": "2026-12-24T21:40:45+01:00"
 }
