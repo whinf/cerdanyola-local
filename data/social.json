@@ -15,7 +15,7 @@
     "published": "2026-04-05",
     "short": true,
     "title": "¿Es verdad que el padre de Omar Montes introdujo el kebab en España? 🤔",
-    "views": 22601
+    "views": 22602
    },
    {
     "channel": "propera-parada",
@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2600
+    "views": 2608
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2070
+    "views": 2075
    },
    {
     "channel": "propera-parada",
@@ -111,7 +111,7 @@
     "published": "2026-04-16",
     "short": false,
     "title": "Jaume Torres: Autor de 'Julio y el Cubo' | 4x12 | Propera Parada",
-    "views": 430
+    "views": 431
    },
    {
     "channel": "ajuntament",
@@ -135,7 +135,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Entendre l’univers mitjançant els neutrins - Veus UAB",
-    "views": 245
+    "views": 246
    },
    {
     "channel": "uab",
@@ -159,7 +159,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 182
+    "views": 183
    },
    {
     "channel": "alba",
@@ -178,20 +178,20 @@
     "views": 177
    },
    {
+    "channel": "uab",
+    "id": "JtozSGtnTlU",
+    "published": "2026-11-09",
+    "short": false,
+    "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
+    "views": 174
+   },
+   {
     "channel": "ajuntament",
     "id": "2O4ZXtPBjP4",
     "published": "2026-12-18",
     "short": false,
     "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
     "views": 173
-   },
-   {
-    "channel": "uab",
-    "id": "JtozSGtnTlU",
-    "published": "2026-11-09",
-    "short": false,
-    "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
-    "views": 172
    },
    {
     "channel": "uab",
@@ -215,7 +215,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "ALBA Open Day 2026",
-    "views": 150
+    "views": 153
    },
    {
     "channel": "uab",
@@ -255,7 +255,7 @@
     "published": "2026-12-11",
     "short": false,
     "title": "Mirades UAB",
-    "views": 122
+    "views": 123
    },
    {
     "channel": "propera-parada",
@@ -335,7 +335,7 @@
     "published": "2026-12-17",
     "short": true,
     "title": "Jornada de Portes Obertes de la UAB 2027!!!🌳📚🙌",
-    "views": 38
+    "views": 39
    },
    {
     "channel": "ajuntament",
@@ -379,6 +379,14 @@
    },
    {
     "channel": "ajuntament",
+    "id": "gMLN5-FBlms",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC46 - 15maig86 - PTV CELES MARAGALL TONI ALVARO CARMEN MARTINEZ ROSER QUIJADA",
+    "views": 10
+   },
+   {
+    "channel": "ajuntament",
     "id": "k1_LNFopLIQ",
     "published": "2026-12-16",
     "short": false,
@@ -391,14 +399,6 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
-    "views": 9
-   },
-   {
-    "channel": "ajuntament",
-    "id": "gMLN5-FBlms",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC46 - 15maig86 - PTV CELES MARAGALL TONI ALVARO CARMEN MARTINEZ ROSER QUIJADA",
     "views": 9
    },
    {
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-23T21:43:45+01:00"
+ "fetched": "2026-12-24T13:31:23+01:00"
 }

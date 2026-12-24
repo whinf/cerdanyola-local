@@ -1,61 +1,62 @@
 {
  "agenda": {
-  "last_ok": "2026-12-23T21:43:45+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "aids": {
-  "last_ok": "2026-12-23T21:43:45+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "air": {
-  "last_ok": "2026-12-23T21:43:45+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "alerts": {
-  "last_ok": "2026-12-23T21:43:45+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "board": {
-  "last_ok": "2026-12-23T21:43:45+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "chargers": {
-  "last_ok": "2026-12-23T13:22:28+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "cido": {
   "last_error": "https://api.diba.cat/dadesobertes/cido/v1/oposicions?filter[idEstat]=3&filter[institucio.comarca]=Vall%C3%A8s%20Occidental&page[limit]=500&sort=-maxDataPublicacioDocument: <urlopen error timed out>",
   "last_ok": "2026-12-23T13:22:28+01:00"
  },
  "companies": {
+  "last_error": "https://www.boe.es/datosabiertos/api/borme/sumario/20261224: <urlopen error timed out>",
   "last_ok": "2026-12-23T21:43:45+01:00"
  },
  "contracts": {
-  "last_ok": "2026-12-23T21:43:45+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "equipments": {
-  "last_ok": "2026-12-23T13:22:28+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "fuel": {
   "last_error": "https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/FiltroMunicipio/931: <urlopen error timed out>",
   "last_ok": "2026-12-02T10:04:23+01:00"
  },
  "leisure": {
-  "last_ok": "2026-12-23T13:22:28+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "light": {
-  "last_ok": "2026-12-23T21:43:45+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "nightlife": {
-  "last_ok": "2026-12-23T13:22:28+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "notices": {
-  "last_ok": "2026-12-23T21:43:45+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "offers": {
-  "last_ok": "2026-12-23T21:43:45+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "pharmacy": {
-  "last_ok": "2026-12-23T21:43:45+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "social": {
-  "last_ok": "2026-12-23T21:43:45+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  },
  "weather": {
-  "last_ok": "2026-12-23T21:43:45+01:00"
+  "last_ok": "2026-12-24T13:31:23+01:00"
  }
 }

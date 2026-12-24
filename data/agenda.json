@@ -82,56 +82,6 @@
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
    },
    {
-    "category": "Infància",
-    "end": "2026-12-23",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-23",
-    "time": "10:00",
-    "title": "Nadal al mercat de Serraparera",
-    "url": "https://www.cerdanyola.cat/agenda/nadal-al-mercat-de-serraparera-2"
-   },
-   {
-    "category": "",
-    "end": "2026-12-24",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-23",
-    "time": "10:30",
-    "title": "Trenet de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-6"
-   },
-   {
-    "category": "",
-    "end": "2026-12-24",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-23",
-    "time": "11:00",
-    "title": "Caga Tió gegant",
-    "url": "https://www.cerdanyola.cat/agenda/caga-tio-gegant"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-23",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-23",
-    "time": "11:00",
-    "title": "Nadal al Mercat de Les Fontetes",
-    "url": "https://www.cerdanyola.cat/agenda/nadal-al-mercat-de-les-fontetes-2"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-23",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-23",
-    "time": "11:00",
-    "title": "Tallers de tions al Domo de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/tallers-de-tions-al-domo-de-nadal"
-   },
-   {
     "category": "Esports",
     "end": "2026-12-27",
     "place": "",
@@ -579,5 +529,5 @@
    }
   ]
  },
- "fetched": "2026-12-23T21:43:45+01:00"
+ "fetched": "2026-12-24T13:31:23+01:00"
 }
