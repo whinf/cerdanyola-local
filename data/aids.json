@@ -3,7 +3,7 @@
   "calls": {
    "874462": {
     "budget": 7016166.15,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "874462",
     "level": "LOCAL",
@@ -23,7 +23,7 @@
    },
    "874975": {
     "budget": 8990000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "874975",
     "level": "AUTONOMICA",
@@ -41,7 +41,7 @@
    },
    "878606": {
     "budget": 47775000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "878606",
     "level": "ESTADO",
@@ -59,7 +59,7 @@
    },
    "882433": {
     "budget": 74804047,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "882433",
     "level": "AUTONOMICA",
@@ -77,7 +77,7 @@
    },
    "882497": {
     "budget": 360000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "882497",
     "level": "AUTONOMICA",
@@ -95,7 +95,7 @@
    },
    "882964": {
     "budget": 8388600,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "882964",
     "level": "ESTADO",
@@ -113,7 +113,7 @@
    },
    "882970": {
     "budget": 5000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "882970",
     "level": "ESTADO",
@@ -131,7 +131,7 @@
    },
    "883044": {
     "budget": 1800000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883044",
     "level": "AUTONOMICA",
@@ -149,7 +149,7 @@
    },
    "883045": {
     "budget": 2300000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883045",
     "level": "AUTONOMICA",
@@ -167,7 +167,7 @@
    },
    "883049": {
     "budget": 717000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883049",
     "level": "AUTONOMICA",
@@ -185,7 +185,7 @@
    },
    "883050": {
     "budget": 3061329.02,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883050",
     "level": "AUTONOMICA",
@@ -203,7 +203,7 @@
    },
    "883051": {
     "budget": 5550000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883051",
     "level": "AUTONOMICA",
@@ -221,7 +221,7 @@
    },
    "883052": {
     "budget": 9500000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883052",
     "level": "AUTONOMICA",
@@ -239,7 +239,7 @@
    },
    "883053": {
     "budget": 1490000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883053",
     "level": "AUTONOMICA",
@@ -257,7 +257,7 @@
    },
    "883055": {
     "budget": 6400000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883055",
     "level": "AUTONOMICA",
@@ -275,7 +275,7 @@
    },
    "883063": {
     "budget": 100000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883063",
     "level": "AUTONOMICA",
@@ -293,7 +293,7 @@
    },
    "883081": {
     "budget": 50000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883081",
     "level": "AUTONOMICA",
@@ -311,7 +311,7 @@
    },
    "883082": {
     "budget": 1450000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883082",
     "level": "AUTONOMICA",
@@ -329,7 +329,7 @@
    },
    "883210": {
     "budget": 141713753.29,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883210",
     "level": "AUTONOMICA",
@@ -347,7 +347,7 @@
    },
    "883212": {
     "budget": 267245789.2,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883212",
     "level": "AUTONOMICA",
@@ -365,7 +365,7 @@
    },
    "883316": {
     "budget": 4275000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2028-04-01",
     "id": "883316",
     "level": "ESTADO",
@@ -383,7 +383,7 @@
    },
    "883323": {
     "budget": 135000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2028-04-01",
     "id": "883323",
     "level": "ESTADO",
@@ -401,7 +401,7 @@
    },
    "883338": {
     "budget": 90000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2028-04-01",
     "id": "883338",
     "level": "ESTADO",
@@ -419,7 +419,7 @@
    },
    "883436": {
     "budget": 76308884.86,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883436",
     "level": "AUTONOMICA",
@@ -437,7 +437,7 @@
    },
    "883439": {
     "budget": 6000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883439",
     "level": "AUTONOMICA",
@@ -455,7 +455,7 @@
    },
    "883463": {
     "budget": 2200000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883463",
     "level": "AUTONOMICA",
@@ -473,7 +473,7 @@
    },
    "883464": {
     "budget": 2276.4,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "883464",
     "level": "AUTONOMICA",
@@ -491,7 +491,7 @@
    },
    "884066": {
     "budget": 6250.4,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "884066",
     "level": "AUTONOMICA",
@@ -509,7 +509,7 @@
    },
    "884068": {
     "budget": 2566714.86,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "884068",
     "level": "AUTONOMICA",
@@ -527,7 +527,7 @@
    },
    "884078": {
     "budget": 273575.2,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "884078",
     "level": "AUTONOMICA",
@@ -545,7 +545,7 @@
    },
    "885902": {
     "budget": 425000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "885902",
     "level": "AUTONOMICA",
@@ -563,7 +563,7 @@
    },
    "886334": {
     "budget": 315000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-07-31",
     "id": "886334",
     "level": "ESTADO",
@@ -581,7 +581,7 @@
    },
    "886525": {
     "budget": 121460245.44,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "886525",
     "level": "AUTONOMICA",
@@ -599,7 +599,7 @@
    },
    "886526": {
     "budget": 11853700.61,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "886526",
     "level": "AUTONOMICA",
@@ -617,7 +617,7 @@
    },
    "887240": {
     "budget": 31992.03,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "887240",
     "level": "LOCAL",
@@ -635,7 +635,7 @@
    },
    "888922": {
     "budget": 280000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2029-04-01",
     "id": "888922",
     "level": "ESTADO",
@@ -653,7 +653,7 @@
    },
    "889337": {
     "budget": 323644.2,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "889337",
     "level": "AUTONOMICA",
@@ -671,7 +671,7 @@
    },
    "889350": {
     "budget": 39251.89,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "889350",
     "level": "AUTONOMICA",
@@ -691,7 +691,7 @@
    },
    "889351": {
     "budget": 2935467.55,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "889351",
     "level": "AUTONOMICA",
@@ -709,7 +709,7 @@
    },
    "889362": {
     "budget": 30451.12,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "889362",
     "level": "AUTONOMICA",
@@ -727,7 +727,7 @@
    },
    "890274": {
     "budget": 300000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "890274",
     "level": "ESTADO",
@@ -745,7 +745,7 @@
    },
    "890279": {
     "budget": 115000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "890279",
     "level": "ESTADO",
@@ -763,7 +763,7 @@
    },
    "890282": {
     "budget": 50000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "890282",
     "level": "ESTADO",
@@ -781,7 +781,7 @@
    },
    "890285": {
     "budget": 5000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "890285",
     "level": "ESTADO",
@@ -799,7 +799,7 @@
    },
    "890291": {
     "budget": 750000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "890291",
     "level": "ESTADO",
@@ -817,7 +817,7 @@
    },
    "890292": {
     "budget": 260000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "890292",
     "level": "ESTADO",
@@ -835,7 +835,7 @@
    },
    "890300": {
     "budget": 900000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "890300",
     "level": "ESTADO",
@@ -853,7 +853,7 @@
    },
    "890304": {
     "budget": 800000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "890304",
     "level": "ESTADO",
@@ -871,7 +871,7 @@
    },
    "891205": {
     "budget": 500000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2029-12-18",
     "id": "891205",
     "level": "AUTONOMICA",
@@ -889,7 +889,7 @@
    },
    "891207": {
     "budget": 500000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2029-12-18",
     "id": "891207",
     "level": "AUTONOMICA",
@@ -907,7 +907,7 @@
    },
    "891856": {
     "budget": 120000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "891856",
     "level": "LOCAL",
@@ -927,7 +927,7 @@
    },
    "891858": {
     "budget": 110000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "891858",
     "level": "LOCAL",
@@ -947,7 +947,7 @@
    },
    "903505": {
     "budget": 2665230291.03,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-30",
     "id": "903505",
     "level": "AUTONOMICA",
@@ -966,7 +966,7 @@
    },
    "904575": {
     "budget": 30000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "904575",
     "level": "AUTONOMICA",
@@ -984,7 +984,7 @@
    },
    "910930": {
     "budget": 65000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "910930",
     "level": "LOCAL",
@@ -1004,7 +1004,7 @@
    },
    "911185": {
     "budget": 140000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-01",
     "id": "911185",
     "level": "AUTONOMICA",
@@ -1022,7 +1022,7 @@
    },
    "911796": {
     "budget": 28986255.24,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "911796",
     "level": "LOCAL",
@@ -1040,7 +1040,7 @@
    },
    "912767": {
     "budget": 2423800,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "912767",
     "level": "AUTONOMICA",
@@ -1058,7 +1058,7 @@
    },
    "915158": {
     "budget": 67500000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2028-09-30",
     "id": "915158",
     "level": "ESTADO",
@@ -1076,7 +1076,7 @@
    },
    "915162": {
     "budget": 3750000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2028-09-30",
     "id": "915162",
     "level": "ESTADO",
@@ -1094,7 +1094,7 @@
    },
    "915163": {
     "budget": 3750000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2028-09-30",
     "id": "915163",
     "level": "ESTADO",
@@ -1112,7 +1112,7 @@
    },
    "915198": {
     "budget": 197943224.4,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2028-09-30",
     "id": "915198",
     "level": "ESTADO",
@@ -1130,7 +1130,7 @@
    },
    "915199": {
     "budget": 10996845.8,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2028-09-30",
     "id": "915199",
     "level": "ESTADO",
@@ -1148,7 +1148,7 @@
    },
    "915204": {
     "budget": 10996845.8,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2028-09-30",
     "id": "915204",
     "level": "ESTADO",
@@ -1166,7 +1166,7 @@
    },
    "916806": {
     "budget": 1046100,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-10-15",
     "id": "916806",
     "level": "AUTONOMICA",
@@ -1184,7 +1184,7 @@
    },
    "917685": {
     "budget": 200000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-26",
     "id": "917685",
     "level": "AUTONOMICA",
@@ -1202,7 +1202,7 @@
    },
    "921964": {
     "budget": 60000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "921964",
     "level": "ESTADO",
@@ -1221,7 +1221,7 @@
    },
    "922053": {
     "budget": 11500,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "922053",
     "level": "AUTONOMICA",
@@ -1240,7 +1240,7 @@
    },
    "922490": {
     "budget": 32000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "922490",
     "level": "AUTONOMICA",
@@ -1258,7 +1258,7 @@
    },
    "922783": {
     "budget": 350000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "922783",
     "level": "ESTADO",
@@ -1276,7 +1276,7 @@
    },
    "928059": {
     "budget": 5000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-10-07",
     "id": "928059",
     "level": "AUTONOMICA",
@@ -1294,7 +1294,7 @@
    },
    "931088": {
     "budget": 50000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "931088",
     "level": "ESTADO",
@@ -1312,7 +1312,7 @@
    },
    "933756": {
     "budget": 1590813.9,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2030-09-26",
     "id": "933756",
     "level": "AUTONOMICA",
@@ -1330,7 +1330,7 @@
    },
    "934800": {
     "budget": 1000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "934800",
     "level": "ESTADO",
@@ -1348,7 +1348,7 @@
    },
    "934857": {
     "budget": 200000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "934857",
     "level": "ESTADO",
@@ -1366,7 +1366,7 @@
    },
    "937289": {
     "budget": 37628660.23,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-02",
     "id": "937289",
     "level": "AUTONOMICA",
@@ -1384,7 +1384,7 @@
    },
    "938077": {
     "budget": 57000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2028-12-31",
     "id": "938077",
     "level": "ESTADO",
@@ -1402,7 +1402,7 @@
    },
    "938086": {
     "budget": 1800000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2028-12-31",
     "id": "938086",
     "level": "ESTADO",
@@ -1420,7 +1420,7 @@
    },
    "938087": {
     "budget": 1200000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2028-12-31",
     "id": "938087",
     "level": "ESTADO",
@@ -1438,7 +1438,7 @@
    },
    "938389": {
     "budget": 80000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-10-04",
     "id": "938389",
     "level": "ESTADO",
@@ -1456,7 +1456,7 @@
    },
    "938391": {
     "budget": 32900,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-19",
     "id": "938391",
     "level": "ESTADO",
@@ -1474,7 +1474,7 @@
    },
    "938394": {
     "budget": 135000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-07-12",
     "id": "938394",
     "level": "ESTADO",
@@ -1492,7 +1492,7 @@
    },
    "938401": {
     "budget": 38700,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-07-09",
     "id": "938401",
     "level": "ESTADO",
@@ -1510,7 +1510,7 @@
    },
    "938404": {
     "budget": 36300,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-15",
     "id": "938404",
     "level": "ESTADO",
@@ -1528,7 +1528,7 @@
    },
    "938414": {
     "budget": 55000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-09-06",
     "id": "938414",
     "level": "ESTADO",
@@ -1546,7 +1546,7 @@
    },
    "938420": {
     "budget": 50000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-12",
     "id": "938420",
     "level": "ESTADO",
@@ -1564,7 +1564,7 @@
    },
    "938422": {
     "budget": 23800,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-04-20",
     "id": "938422",
     "level": "ESTADO",
@@ -1582,7 +1582,7 @@
    },
    "938482": {
     "budget": 60000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-15",
     "id": "938482",
     "level": "ESTADO",
@@ -1600,7 +1600,7 @@
    },
    "938504": {
     "budget": 100000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-15",
     "id": "938504",
     "level": "ESTADO",
@@ -1618,7 +1618,7 @@
    },
    "938566": {
     "budget": 50000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-15",
     "id": "938566",
     "level": "ESTADO",
@@ -1636,7 +1636,7 @@
    },
    "938586": {
     "budget": 35000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-19",
     "id": "938586",
     "level": "ESTADO",
@@ -1654,7 +1654,7 @@
    },
    "938587": {
     "budget": 40000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-06-30",
     "id": "938587",
     "level": "ESTADO",
@@ -1672,7 +1672,7 @@
    },
    "938592": {
     "budget": 42700,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-15",
     "id": "938592",
     "level": "ESTADO",
@@ -1690,7 +1690,7 @@
    },
    "939377": {
     "budget": 379390.9,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-31",
     "id": "939377",
     "level": "AUTONOMICA",
@@ -1762,7 +1762,7 @@
    },
    "941902": {
     "budget": 2349930,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-28",
     "id": "941902",
     "level": "LOCAL",
@@ -1780,7 +1780,7 @@
    },
    "941955": {
     "budget": 1000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-04-16",
     "id": "941955",
     "level": "ESTADO",
@@ -2107,7 +2107,7 @@
    },
    "944949": {
     "budget": 1000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "944949",
     "level": "AUTONOMICA",
@@ -2125,7 +2125,7 @@
    },
    "945017": {
     "budget": 1800000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-07-20",
     "id": "945017",
     "level": "AUTONOMICA",
@@ -2143,7 +2143,7 @@
    },
    "945034": {
     "budget": 12000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-29",
     "id": "945034",
     "level": "AUTONOMICA",
@@ -2209,24 +2209,6 @@
     "term": "",
     "title": "Subvenciones en régimen de concurrencia competitiva a favor de entidades sin finalidad de lucro que gestionan viviendas de inserción social, año 2027.",
     "title_ca": "Subvencions en règim de concurrència competitiva a favor d'entitats sense finalitat de lucre que gestionen habitatges d'inserció social, any 2027.",
-    "who": [
-     "entities"
-    ]
-   },
-   "945229": {
-    "budget": 300000,
-    "checked": "2026-12-19",
-    "end": "",
-    "id": "945229",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
-    "purpose": "Servicios Sociales y Promoción Social",
-    "received": "2026-11-27",
-    "region": "CATALUÑA",
-    "start": "2026-12-03",
-    "term": "15 Dies Hàbils",
-    "title": "Proyectos de inversión en locales destinados al desarrollo de actividades de educación en el ocio por parte de entidades sin afán de lucro. Línea de actuación subvencionable en esta convocatoria: a) Inversiones destinadas a mejorar la seguridad",
-    "title_ca": "Projectes d'inversió en locals destinats al desenvolupament d'activitats d'educació en el lleure per part d'entitats sense afany de lucre. Línia d'actuació subvencionable en aquesta convocatòria: a) Inversions destinades a millorar la seguretat",
     "who": [
      "entities"
     ]
@@ -2418,7 +2400,7 @@
    },
    "946721": {
     "budget": 425000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-28",
     "id": "946721",
     "level": "AUTONOMICA",
@@ -2436,7 +2418,7 @@
    },
    "946945": {
     "budget": 4500,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-05",
     "id": "946945",
     "level": "LOCAL",
@@ -2454,7 +2436,7 @@
    },
    "946956": {
     "budget": 344358,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "946956",
     "level": "ESTADO",
@@ -2472,7 +2454,7 @@
    },
    "947012": {
     "budget": 77446.69,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "947012",
     "level": "AUTONOMICA",
@@ -2508,7 +2490,7 @@
    },
    "947369": {
     "budget": 42000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "947369",
     "level": "ESTADO",
@@ -2563,7 +2545,7 @@
    },
    "947638": {
     "budget": 125000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "947638",
     "level": "AUTONOMICA",
@@ -2581,7 +2563,7 @@
    },
    "947662": {
     "budget": 10137814.8,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-24",
     "id": "947662",
     "level": "AUTONOMICA",
@@ -2601,7 +2583,7 @@
    },
    "948002": {
     "budget": 3000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "948002",
     "level": "ESTADO",
@@ -2857,7 +2839,7 @@
    },
    "949639": {
     "budget": 125000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "949639",
     "level": "AUTONOMICA",
@@ -2875,7 +2857,7 @@
    },
    "949642": {
     "budget": 600000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-18",
     "id": "949642",
     "level": "LOCAL",
@@ -2893,7 +2875,7 @@
    },
    "949651": {
     "budget": 700000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-12",
     "id": "949651",
     "level": "LOCAL",
@@ -2911,7 +2893,7 @@
    },
    "949703": {
     "budget": 475000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-15",
     "id": "949703",
     "level": "LOCAL",
@@ -2929,7 +2911,7 @@
    },
    "949742": {
     "budget": 150000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-15",
     "id": "949742",
     "level": "LOCAL",
@@ -2947,7 +2929,7 @@
    },
    "949743": {
     "budget": 80000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-10-30",
     "id": "949743",
     "level": "AUTONOMICA",
@@ -2955,7 +2937,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-12-18",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-23",
     "term": "",
     "title": "Ayudas a los seguros de invernaderos correspondientes a la campaña 2026-2027",
     "title_ca": "Ajuts a les assegurances d'hivernacles corresponents a la campanya 2026-2027.",
@@ -2965,7 +2947,7 @@
    },
    "949745": {
     "budget": 30000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-26",
     "id": "949745",
     "level": "ESTADO",
@@ -2983,7 +2965,7 @@
    },
    "949755": {
     "budget": 11500,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-14",
     "id": "949755",
     "level": "ESTADO",
@@ -3001,7 +2983,7 @@
    },
    "949795": {
     "budget": 36650,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-04-05",
     "id": "949795",
     "level": "ESTADO",
@@ -3019,7 +3001,7 @@
    },
    "949807": {
     "budget": 28800,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-18",
     "id": "949807",
     "level": "ESTADO",
@@ -3037,7 +3019,7 @@
    },
    "949819": {
     "budget": 20000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-08-01",
     "id": "949819",
     "level": "ESTADO",
@@ -3055,7 +3037,7 @@
    },
    "949841": {
     "budget": 16000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-09-01",
     "id": "949841",
     "level": "ESTADO",
@@ -3073,7 +3055,7 @@
    },
    "949852": {
     "budget": 800000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-04",
     "id": "949852",
     "level": "AUTONOMICA",
@@ -3091,7 +3073,7 @@
    },
    "949864": {
     "budget": 100000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-29",
     "id": "949864",
     "level": "AUTONOMICA",
@@ -3099,7 +3081,7 @@
     "purpose": "Educación",
     "received": "2026-12-18",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-24",
     "term": "",
     "title": "Convocatoria derivada de las ayudas Joan Fuster para la movilidad del estudiantado de máster y doctorado entre las universidades que integran la Red Vives de Universidades",
     "title_ca": "Convocatòria derivada convocatòria dels ajuts Joan Fuster per a la mobilitat de l'estudiantat de màster i doctorat entre les universitats que integren la Xarxa Vives d'Universitats",
@@ -3109,7 +3091,7 @@
    },
    "949868": {
     "budget": 44000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-28",
     "id": "949868",
     "level": "AUTONOMICA",
@@ -3127,7 +3109,7 @@
    },
    "949875": {
     "budget": 20000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-31",
     "id": "949875",
     "level": "ESTADO",
@@ -3145,7 +3127,7 @@
    },
    "949886": {
     "budget": 50000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-19",
     "id": "949886",
     "level": "ESTADO",
@@ -3163,7 +3145,7 @@
    },
    "949892": {
     "budget": 106000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-10",
     "id": "949892",
     "level": "ESTADO",
@@ -3181,7 +3163,7 @@
    },
    "949901": {
     "budget": 39000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-21",
     "id": "949901",
     "level": "ESTADO",
@@ -3199,7 +3181,7 @@
    },
    "949907": {
     "budget": 12000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-11",
     "id": "949907",
     "level": "ESTADO",
@@ -3217,7 +3199,7 @@
    },
    "949921": {
     "budget": 5200,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-26",
     "id": "949921",
     "level": "ESTADO",
@@ -3235,7 +3217,7 @@
    },
    "949940": {
     "budget": 6200,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-26",
     "id": "949940",
     "level": "ESTADO",
@@ -3253,7 +3235,7 @@
    },
    "949964": {
     "budget": 38000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-17",
     "id": "949964",
     "level": "ESTADO",
@@ -3271,7 +3253,7 @@
    },
    "949973": {
     "budget": 21000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-26",
     "id": "949973",
     "level": "ESTADO",
@@ -3289,7 +3271,7 @@
    },
    "950015": {
     "budget": 2557440,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "950015",
     "level": "AUTONOMICA",
@@ -3297,7 +3279,7 @@
     "purpose": "Justicia",
     "received": "2026-12-18",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-23",
     "term": "20 Dies Hàbils",
     "title": "Preparar el acceso, por el turno libre, a las carreras judicial y fiscal",
     "title_ca": "Preparar l'accés, pel torn lliure, a les carreres judicial i fiscal",
@@ -3307,7 +3289,7 @@
    },
    "950066": {
     "budget": 284160,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "950066",
     "level": "AUTONOMICA",
@@ -5484,6 +5466,7 @@
    "944853",
    "945036",
    "945086",
+   "945229",
    "945255",
    "945390",
    "945392",
@@ -5710,5 +5693,5 @@
    "951839"
   ]
  },
- "fetched": "2026-12-24T21:40:45+01:00"
+ "fetched": "2026-12-25T13:16:58+01:00"
 }

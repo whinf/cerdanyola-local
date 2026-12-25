@@ -15,7 +15,7 @@
     "published": "2026-04-05",
     "short": true,
     "title": "¿Es verdad que el padre de Omar Montes introdujo el kebab en España? 🤔",
-    "views": 22602
+    "views": 22603
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2084
+    "views": 2088
    },
    {
     "channel": "propera-parada",
@@ -103,7 +103,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 437
+    "views": 438
    },
    {
     "channel": "propera-parada",
@@ -119,7 +119,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
-    "views": 285
+    "views": 287
    },
    {
     "channel": "alba",
@@ -135,7 +135,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Entendre l’univers mitjançant els neutrins - Veus UAB",
-    "views": 246
+    "views": 247
    },
    {
     "channel": "uab",
@@ -183,7 +183,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
-    "views": 174
+    "views": 176
    },
    {
     "channel": "uab",
@@ -191,7 +191,15 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
-    "views": 174
+    "views": 175
+   },
+   {
+    "channel": "alba",
+    "id": "hnfvGIkJmjk",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "ALBA Open Day 2026",
+    "views": 168
    },
    {
     "channel": "uab",
@@ -202,20 +210,12 @@
     "views": 163
    },
    {
-    "channel": "alba",
-    "id": "hnfvGIkJmjk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "ALBA Open Day 2026",
-    "views": 161
-   },
-   {
     "channel": "uab",
     "id": "osaPWSb2EkU",
     "published": "2026-11-09",
     "short": false,
     "title": "Treballar amb les màquines: té alguna conseqüència l’ús de la IA en el nostre cervell? - Veus UAB",
-    "views": 158
+    "views": 160
    },
    {
     "channel": "uab",
@@ -283,18 +283,18 @@
    },
    {
     "channel": "uab",
-    "id": "7itq-hEWZ-0",
-    "published": "2026-11-09",
-    "short": false,
-    "title": "Bacteris adormits sobre el metall. Per què algunes infeccions són tan difícils de curar? - Veus UAB",
-    "views": 61
-   },
-   {
-    "channel": "uab",
     "id": "ad59-RAi28A",
     "published": "2026-11-24",
     "short": true,
     "title": "Resum dels Jocs Esportius de la UAB 2026!! 💪🤩",
+    "views": 62
+   },
+   {
+    "channel": "uab",
+    "id": "7itq-hEWZ-0",
+    "published": "2026-11-09",
+    "short": false,
+    "title": "Bacteris adormits sobre el metall. Per què algunes infeccions són tan difícils de curar? - Veus UAB",
     "views": 61
    },
    {
@@ -335,7 +335,7 @@
     "published": "2026-12-17",
     "short": true,
     "title": "Jornada de Portes Obertes de la UAB 2027!!!🌳📚🙌",
-    "views": 41
+    "views": 42
    },
    {
     "channel": "ajuntament",
@@ -343,7 +343,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC43 - Esports Eleccions",
-    "views": 21
+    "views": 22
    },
    {
     "channel": "ajuntament",
@@ -403,18 +403,18 @@
    },
    {
     "channel": "ajuntament",
-    "id": "F8Vf6Y6o-t4",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
-    "views": 8
-   },
-   {
-    "channel": "ajuntament",
     "id": "oRz3aXuZibg",
     "published": "2026-12-17",
     "short": false,
     "title": "TVC45 - Roser de Maig 86 FLAMENCO",
+    "views": 9
+   },
+   {
+    "channel": "ajuntament",
+    "id": "F8Vf6Y6o-t4",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
     "views": 8
    },
    {
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-24T21:40:45+01:00"
+ "fetched": "2026-12-25T13:16:58+01:00"
 }
