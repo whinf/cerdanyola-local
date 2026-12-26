@@ -2067,24 +2067,6 @@
      "business"
     ]
    },
-   "944819": {
-    "budget": 665000000,
-    "checked": "2026-12-24",
-    "end": "",
-    "id": "944819",
-    "level": "ESTADO",
-    "organ": "FONDO ESPAÑOL DE GARANTÍA AGRARIA",
-    "purpose": "Agricultura, Pesca y Alimentación",
-    "received": "2026-11-25",
-    "region": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
-    "start": "",
-    "term": "NO APLICA",
-    "title": "Ayuda extraordinaria por el incremento de los costes de los agricultores por el uso de productos fertilizantes.",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "944854": {
     "budget": 3000000,
     "checked": "2026-12-24",
@@ -2161,7 +2143,7 @@
    },
    "945161": {
     "budget": 140000,
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "end": "2027-01-20",
     "id": "945161",
     "level": "LOCAL",
@@ -2179,7 +2161,7 @@
    },
    "945164": {
     "budget": 4000000,
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "end": "",
     "id": "945164",
     "level": "ESTADO",
@@ -2197,7 +2179,7 @@
    },
    "945201": {
     "budget": 1000000,
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "end": "2027-01-18",
     "id": "945201",
     "level": "LOCAL",
@@ -2215,7 +2197,7 @@
    },
    "945238": {
     "budget": 200000,
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "end": "2027-01-29",
     "id": "945238",
     "level": "LOCAL",
@@ -2231,28 +2213,9 @@
      "entities"
     ]
    },
-   "945340": {
-    "budget": 2194800,
-    "checked": "2026-12-19",
-    "end": "",
-    "id": "945340",
-    "level": "ESTADO",
-    "organ": "DIRECCIÓN GENERAL DEL LIBRO, DEL CÓMIC Y DE LA LECTURA",
-    "purpose": "Cultura",
-    "received": "2026-11-27",
-    "region": "MINISTERIO DE CULTURA",
-    "start": "",
-    "term": "Quince días hábiles contados a partir del día siguiente al de la publicación en el BOE",
-    "title": "Resolución de 27 de noviembre de 2026 de la Secretaría de Estado de Cultura por la que se convocan subvenciones, en régimen de concurrencia competitiva, para la promoción de la lectura y las letras españolas, correspondientes al año 2027",
-    "title_ca": "",
-    "who": [
-     "business",
-     "entities"
-    ]
-   },
    "945376": {
     "budget": 2300000,
-    "checked": "2026-12-19",
+    "checked": "2026-12-26",
     "end": "2027-01-18",
     "id": "945376",
     "level": "AUTONOMICA",
@@ -5463,11 +5426,13 @@
    "944743",
    "944809",
    "944814",
+   "944819",
    "944853",
    "945036",
    "945086",
    "945229",
    "945255",
+   "945340",
    "945390",
    "945392",
    "945397",
@@ -5693,5 +5658,5 @@
    "951839"
   ]
  },
- "fetched": "2026-12-25T21:35:22+01:00"
+ "fetched": "2026-12-26T12:43:16+01:00"
 }

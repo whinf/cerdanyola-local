@@ -928,19 +928,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327680"
   },
   {
-   "company": "Estudi 6 Gestió Socioeducativa",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-26",
-   "hours": "Jornada parcial tarda (2 hores - jornada setmanal)",
-   "salary": [
-    100,
-    500
-   ],
-   "title": "Tallerista per impartir taller de \"risoteràpia\" a un casal cívic de barcelona (montcada i reixac)",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327631"
-  },
-  {
    "company": "Nascor Formación SLU",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-15",
@@ -1921,33 +1908,7 @@
    "title": "Dependiente/a de carnicería y charcutería",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327850"
-  },
-  {
-   "company": "SANED",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-26",
-   "hours": "Jornada completa",
-   "salary": [
-    1708,
-    2200
-   ],
-   "title": "Cuiner/a col·lectivitat per a escola vallès (jornada complerta, fixe discontinu).",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327627"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-26",
-   "hours": "Jornada completa",
-   "salary": [
-    1803,
-    1803
-   ],
-   "title": "Cuiner/a_30981",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630981"
   }
  ],
- "fetched": "2026-12-25T21:35:22+01:00"
+ "fetched": "2026-12-26T12:43:16+01:00"
 }
