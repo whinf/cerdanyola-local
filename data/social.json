@@ -15,7 +15,7 @@
     "published": "2026-04-05",
     "short": true,
     "title": "¿Es verdad que el padre de Omar Montes introdujo el kebab en España? 🤔",
-    "views": 22606
+    "views": 22608
    },
    {
     "channel": "propera-parada",
@@ -95,7 +95,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 584
+    "views": 585
    },
    {
     "channel": "ajuntament",
@@ -199,7 +199,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "ALBA Open Day 2026",
-    "views": 168
+    "views": 171
    },
    {
     "channel": "uab",
@@ -263,7 +263,7 @@
     "published": "2026-06-29",
     "short": false,
     "title": "THE LAST SHOW: Se acabó | 4x16 | Propera Parada",
-    "views": 90
+    "views": 91
    },
    {
     "channel": "propera-parada",
@@ -379,6 +379,14 @@
    },
    {
     "channel": "ajuntament",
+    "id": "oRz3aXuZibg",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC45 - Roser de Maig 86 FLAMENCO",
+    "views": 11
+   },
+   {
+    "channel": "ajuntament",
     "id": "gMLN5-FBlms",
     "published": "2026-12-17",
     "short": false,
@@ -391,14 +399,6 @@
     "published": "2026-12-16",
     "short": false,
     "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
-    "views": 10
-   },
-   {
-    "channel": "ajuntament",
-    "id": "oRz3aXuZibg",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC45 - Roser de Maig 86 FLAMENCO",
     "views": 10
    },
    {
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-26T12:43:16+01:00"
+ "fetched": "2026-12-26T20:25:57+01:00"
 }
