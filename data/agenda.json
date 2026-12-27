@@ -102,7 +102,7 @@
     "url": "https://www.cerdanyola.cat/agenda/contacontes-al-domo-del-parc-de-nadal-0"
    },
    {
-    "category": "",
+    "category": "Altres activitats",
     "end": "2026-12-27",
     "place": "",
     "source": "ajuntament",
@@ -112,8 +112,8 @@
     "url": "https://www.cerdanyola.cat/agenda/campanades-cal-pintxo"
    },
    {
-    "category": "Infància",
-    "end": "2026-12-27",
+    "category": "",
+    "end": "2026-12-30",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-27",
@@ -529,5 +529,5 @@
    }
   ]
  },
- "fetched": "2026-12-27T12:50:29+01:00"
+ "fetched": "2026-12-27T20:50:05+01:00"
 }
