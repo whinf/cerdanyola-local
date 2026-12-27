@@ -5747,51 +5747,6 @@
    ]
   },
   {
-   "amount": 17997.6,
-   "date": "2025-11-21",
-   "deadline": "2025-11-18T14:00",
-   "id": "5443212/IEEC/245/2025",
-   "lots": 0,
-   "organ": "Institut d'Estudis Espacials de Catalunya",
-   "phase": "Adjudicació",
-   "title": "Contracte menor de subministrament de components electrònics qualificats per al seu ús espacial, necessaris per l’entrega dels sensors de platí com a part dels models d’enginyeria compromesos pel SDS (Science Diagnostic Subsystem) per la mi",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/e5ceb299-1ccc-48f9-b46f-024dd9939b69/300623745",
-   "winners": [
-    "ALTER Technology TÜV Nord SAU"
-   ]
-  },
-  {
-   "amount": 85000.0,
-   "date": "2025-11-21",
-   "deadline": "2025-07-15T12:00",
-   "id": "208087/2025-24 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Execució",
-   "title": "Servicio de consultoría para la definición de los requerimientos técnicos y diseño de la sala blanca del proyecto innofab",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/37ec2218-f6c6-4193-9c32-caf5baa957af/300705123",
-   "winners": [
-    "Industry Consulting Strobl GmbH & Co. KG"
-   ]
-  },
-  {
-   "amount": 881790.0,
-   "date": "2025-11-21",
-   "deadline": "2025-01-30T14:00",
-   "id": "16138154/151/2024/0006",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Formalització",
-   "title": "Millora de la urbanització i clavegueram als carrers Francolí-Gonzalez, separata àmbit 01 carrer Francolí, tram Sant Casimir – Cordelles",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/227b814b-8ed9-46d0-95d5-485d4beb2b51/300625640",
-   "winners": [
-    "SERXAR, SAU"
-   ]
-  },
-  {
    "amount": 3000000.0,
    "date": "2025-09-02",
    "deadline": "2029-10-01T17:00",
@@ -5818,5 +5773,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-26T12:43:16+01:00"
+ "fetched": "2026-12-27T12:50:29+01:00"
 }

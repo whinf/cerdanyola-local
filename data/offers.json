@@ -336,19 +336,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631155"
   },
   {
-   "company": "Empresa de neteja",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-10-27",
-   "hours": "Jornada intensiva",
-   "salary": [
-    1173,
-    1173
-   ],
-   "title": "Operaris/àries de recollides de voluminosos",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327703"
-  },
-  {
    "company": "Activatic Invest s.l",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-16",
@@ -915,19 +902,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327774"
   },
   {
-   "company": "Empresa de montaje e instalaciones",
-   "contract": "Contracte laboral temporal (5 mesos)",
-   "date": "2026-10-27",
-   "hours": "Jornada completa",
-   "salary": [
-    2400,
-    2400
-   ],
-   "title": "Oficial/a 1 cerrajeria estructuras metálicas",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327680"
-  },
-  {
    "company": "Nascor Formación SLU",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-15",
@@ -1273,19 +1247,6 @@
    "title": "Ajudants/antes de botiga joguines ( campaña nadal) - barbera del valles (cc comercial baricentro)",
    "town": "BARBERÀ DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327819"
-  },
-  {
-   "company": "Empresa de Barberà del Vallès",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-27",
-   "hours": "Jornada completa",
-   "salary": [
-    1600,
-    1800
-   ],
-   "title": "Técnico/a coordinador/a de tráfico empresa autocares",
-   "town": "BARBERÀ DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327702"
   },
   {
    "company": "Grup Mutuam",
@@ -1910,5 +1871,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327850"
   }
  ],
- "fetched": "2026-12-26T12:43:16+01:00"
+ "fetched": "2026-12-27T12:50:29+01:00"
 }

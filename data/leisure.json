@@ -276,21 +276,6 @@
    "group": "culture",
    "hours": "",
    "km": "",
-   "lat": 41.4861903,
-   "lon": 2.1462823,
-   "name": "La bassa. info",
-   "osm": "node/14405412201",
-   "phone": "",
-   "ref": "",
-   "type": "attraction",
-   "web": ""
-  },
-  {
-   "address": "",
-   "cuisine": "",
-   "group": "culture",
-   "hours": "",
-   "km": "",
    "lat": 41.4913014,
    "lon": 2.1389512,
    "name": "MAC Museu d'art de Cerdanyola",
@@ -381,25 +366,10 @@
    "group": "culture",
    "hours": "",
    "km": "",
-   "lat": 41.4910711,
-   "lon": 2.147952,
-   "name": "Pont",
-   "osm": "node/14405383603",
-   "phone": "",
-   "ref": "",
-   "type": "attraction",
-   "web": ""
-  },
-  {
-   "address": "",
-   "cuisine": "",
-   "group": "culture",
-   "hours": "",
-   "km": "",
-   "lat": 41.4909848,
-   "lon": 2.1477718,
+   "lat": 41.4913379,
+   "lon": 2.1476111,
    "name": "Rampa",
-   "osm": "node/14405383604",
+   "osm": "node/14405383801",
    "phone": "",
    "ref": "",
    "type": "attraction",
@@ -3766,5 +3736,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-26T12:43:16+01:00"
+ "fetched": "2026-12-27T12:50:29+01:00"
 }

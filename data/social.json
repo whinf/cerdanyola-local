@@ -15,7 +15,7 @@
     "published": "2026-04-05",
     "short": true,
     "title": "¿Es verdad que el padre de Omar Montes introdujo el kebab en España? 🤔",
-    "views": 22608
+    "views": 22610
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2090
+    "views": 2093
    },
    {
     "channel": "propera-parada",
@@ -159,7 +159,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 184
+    "views": 185
    },
    {
     "channel": "alba",
@@ -175,6 +175,14 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
+    "views": 179
+   },
+   {
+    "channel": "uab",
+    "id": "JtozSGtnTlU",
+    "published": "2026-11-09",
+    "short": false,
+    "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
     "views": 178
    },
    {
@@ -186,20 +194,12 @@
     "views": 177
    },
    {
-    "channel": "uab",
-    "id": "JtozSGtnTlU",
-    "published": "2026-11-09",
-    "short": false,
-    "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
-    "views": 175
-   },
-   {
     "channel": "alba",
     "id": "hnfvGIkJmjk",
     "published": "2026-12-14",
     "short": false,
     "title": "ALBA Open Day 2026",
-    "views": 171
+    "views": 173
    },
    {
     "channel": "uab",
@@ -223,7 +223,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "Cor Comunitari Art i Benestar - Documental",
-    "views": 150
+    "views": 151
    },
    {
     "channel": "alba",
@@ -255,7 +255,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "De l’euro al joule. Alfabetització energètica - Veus UAB",
-    "views": 127
+    "views": 128
    },
    {
     "channel": "propera-parada",
@@ -351,7 +351,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC44",
-    "views": 19
+    "views": 20
    },
    {
     "channel": "ajuntament",
@@ -451,5 +451,5 @@
    }
   ]
  },
- "fetched": "2026-12-26T20:25:57+01:00"
+ "fetched": "2026-12-27T12:50:29+01:00"
 }
