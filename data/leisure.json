@@ -3487,7 +3487,7 @@
    "hours": "",
    "km": "13.6",
    "lat": 41.479619,
-   "lon": 2.117026,
+   "lon": 2.1170392,
    "name": "Sant Cugat-Cerdanyola per les rieres",
    "osm": "relation/10328631",
    "phone": "",
@@ -3736,5 +3736,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-27T12:50:29+01:00"
+ "fetched": "2026-12-28T15:23:40+01:00"
 }

@@ -504,6 +504,18 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329219"
   },
   {
+   "company": "FUNDACIO ENGRUNES",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-28",
+   "hours": "Jornada completa",
+   "salary": [
+    2110
+   ],
+   "title": "Personal de albañilería",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331288"
+  },
+  {
    "company": "Associació Educativa Tropezando con Suerte",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-21",
@@ -876,32 +888,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328601"
   },
   {
-   "company": "Klousner",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-11-03",
-   "hours": "Jornada parcial (35 hores - jornada setmanal)",
-   "salary": [
-    1488,
-    1488
-   ],
-   "title": "Informador/a - auditori municipal de montcada i reixac",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328116"
-  },
-  {
-   "company": "FUNDACIÓ TRINIJOVE",
-   "contract": "Contracte laboral temporal (2 mesos)",
-   "date": "2026-10-28",
-   "hours": "Jornada completa",
-   "salary": [
-    1800,
-    1800
-   ],
-   "title": "Conductor/a c+ cap recollida selectiva discapacitat - raes (substitució per vacances/baixa mèdica)",
-   "town": "MONTCADA I REIXAC",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327774"
-  },
-  {
    "company": "Nascor Formación SLU",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-15",
@@ -1223,32 +1209,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327963"
   },
   {
-   "company": "",
-   "contract": "Contracte laboral temporal (7 mesos)",
-   "date": "2026-10-28",
-   "hours": "Jornada parcial (19 hores - jornada setmanal)",
-   "salary": [
-    920,
-    921
-   ],
-   "title": "Educador/a social barberà-19 hr/semana-",
-   "town": "BARBERÀ DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327808"
-  },
-  {
-   "company": "TOYS CENTRE SL",
-   "contract": "Contracte laboral temporal (2 mesos)",
-   "date": "2026-10-28",
-   "hours": "Jornada parcial (20 hores - jornada setmanal)",
-   "salary": [
-    757,
-    757
-   ],
-   "title": "Ajudants/antes de botiga joguines ( campaña nadal) - barbera del valles (cc comercial baricentro)",
-   "town": "BARBERÀ DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327819"
-  },
-  {
    "company": "Grup Mutuam",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-23",
@@ -1493,19 +1453,6 @@
    "title": "Enginyer/a de planificació i producció_34579",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634579"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-11",
-   "hours": "Jornada completa",
-   "salary": [
-    1900,
-    1900
-   ],
-   "title": "Tècnic/a superior en organització i administració d'empreses, en general_34516",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634516"
   },
   {
    "company": "TENO CATERING",
@@ -1871,5 +1818,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327850"
   }
  ],
- "fetched": "2026-12-27T12:50:29+01:00"
+ "fetched": "2026-12-28T15:23:40+01:00"
 }

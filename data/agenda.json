@@ -82,36 +82,6 @@
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
    },
    {
-    "category": "Esports",
-    "end": "2026-12-27",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-27",
-    "time": "10:00",
-    "title": "Espectacle de Nadal del Club Gimnàstica Rítmica Cerdanyola",
-    "url": "https://www.cerdanyola.cat/agenda/espectacle-de-nadal-del-club-gimnastica-ritmica-cerdanyola"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-27",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-27",
-    "time": "10:30",
-    "title": "Contacontes al Domo del Parc de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/contacontes-al-domo-del-parc-de-nadal-0"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-27",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-27",
-    "time": "11:00",
-    "title": "Campanades a Cal Pintxo",
-    "url": "https://www.cerdanyola.cat/agenda/campanades-cal-pintxo"
-   },
-   {
     "category": "",
     "end": "2026-12-30",
     "place": "",
@@ -132,8 +102,8 @@
     "url": "https://www.cerdanyola.cat/agenda/esmorzar-i-berenar-solidari-la-food-truck-de-creu-roja"
    },
    {
-    "category": "Infància",
-    "end": "2026-12-28",
+    "category": "",
+    "end": "2026-12-29",
     "place": "",
     "source": "ajuntament",
     "start": "2026-12-28",
@@ -506,10 +476,10 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu d'Art de Cerdanyola",
+    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
     "source": "gencat",
-    "title": "Relats compartits. Diàlegs d'art",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
+    "title": "Cerdanyola, terra d’Ibers",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
    },
    {
     "category": "Exposicions",
@@ -522,12 +492,12 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
+    "place": "Museu d'Art de Cerdanyola",
     "source": "gencat",
-    "title": "Cerdanyola, terra d’Ibers",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
+    "title": "Relats compartits. Diàlegs d'art",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
    }
   ]
  },
- "fetched": "2026-12-27T20:50:05+01:00"
+ "fetched": "2026-12-28T15:23:40+01:00"
 }
