@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "COOPERATIVA DOBLE VIA SCCL",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-29",
+   "hours": "Jornada parcial (7 hores - jornada setmanal)",
+   "salary": [
+    300,
+    400
+   ],
+   "title": "Psicòleg/òloga infantojuvenil siad (cerdanyola del vallès)",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331358"
+  },
+  {
    "company": "David Fdez. Ttes. S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-23",
@@ -448,35 +461,9 @@
     1554,
     1554
    ],
-   "title": "Mosso/a de magatzem (picking i packing)",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634027"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (2 mesos)",
-   "date": "2026-12-07",
-   "hours": "Jornada completa",
-   "salary": [
-    1554,
-    1554
-   ],
    "title": "Operari/ària de producció",
    "town": "RIPOLLET",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634298"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-01",
-   "hours": "Jornada completa",
-   "salary": [
-    1250,
-    1250
-   ],
-   "title": "Cuidadors/es de persones amb discapacitat i/o dependència, en institucio social",
-   "town": "RIPOLLET",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633464"
   },
   {
    "company": "Pollería Román",
@@ -502,6 +489,19 @@
    "title": "Administrativo/a contabilidad",
    "town": "RIPOLLET",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329219"
+  },
+  {
+   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
+   "contract": "Contracte laboral temporal (4 mesos)",
+   "date": "2026-12-29",
+   "hours": "Jornada completa",
+   "salary": [
+    1800,
+    2100
+   ],
+   "title": "Administrativo/a departamento de compras",
+   "town": "MONTCADA I REIXAC",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331332"
   },
   {
    "company": "FUNDACIO ENGRUNES",
@@ -925,6 +925,18 @@
    "title": "Enfermero/a centro de día (gent gran) - badia y terrassa",
    "town": "BADIA DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328256"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral temporal (3 mesos)",
+   "date": "2026-12-29",
+   "hours": "Jornada intensiva",
+   "salary": [
+    1277
+   ],
+   "title": "Pintor/a - decorador/a de vidre",
+   "town": "BARBERÀ DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635771"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -1805,5 +1817,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328316"
   }
  ],
- "fetched": "2026-12-29T01:12:40+01:00"
+ "fetched": "2026-12-29T14:35:35+01:00"
 }

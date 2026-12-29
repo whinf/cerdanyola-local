@@ -386,6 +386,17 @@
    "url": "https://cido.diba.cat/oposicions/20690271"
   },
   {
+   "end": "2027-01-18",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 17.1,
+   "org": "Ajuntament de Viladecavalls",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic d'administració general (TAG) de Territori",
+   "url": "https://cido.diba.cat/oposicions/19940105"
+  },
+  {
    "end": "2027-01-19",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -406,6 +417,17 @@
    "pool": false,
    "title": "1 plaça de Metge especialista en angiologia i cirurgia vascular",
    "url": "https://cido.diba.cat/oposicions/22705215"
+  },
+  {
+   "end": "2027-01-19",
+   "group": "C2",
+   "kind": "Laboral",
+   "km": 6.7,
+   "org": "Coordinació Logística Sanitària, AIE",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Mosso de magatzem",
+   "url": "https://cido.diba.cat/oposicions/22728166"
   },
   {
    "end": "2027-01-20",
@@ -1002,5 +1024,5 @@
    "url": "https://cido.diba.cat/oposicions/17499447"
   }
  ],
- "fetched": "2026-12-29T01:12:40+01:00"
+ "fetched": "2026-12-29T14:35:35+01:00"
 }

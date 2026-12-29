@@ -1,6 +1,45 @@
 {
  "data": [
   {
+   "amount": 313710.0,
+   "date": "2026-12-28",
+   "deadline": "2026-12-21T14:00",
+   "id": "208087/2026-20 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Expedient en avaluació",
+   "title": "Suministro instalación y puesta en marcha de sistema de nanolitografía térmica sonda de barrido adaptado para integración en caja de guantes",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/469fd771-e2a2-4f5d-85fe-22d0717ee464/300983588",
+   "winners": []
+  },
+  {
+   "amount": 795000.0,
+   "date": "2026-12-28",
+   "deadline": "2026-12-22T11:00",
+   "id": "208087/2026-17 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Expedient en avaluació",
+   "title": "Suministro, instalación y puesta en marcha de un difractómetro de rayos X de ultra-alto brillo y gran sensibilidad.",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2e1d560c-2384-42b2-a448-214b50dae4b9/300983593",
+   "winners": []
+  },
+  {
+   "amount": 49536.0,
+   "date": "2026-12-28",
+   "deadline": "2026-05-26T14:00",
+   "id": "16138154/153/2026/0007",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Expedient en avaluació",
+   "title": "Arrendament de 30 desfibril·ladors",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/ad2f162d-0776-43eb-9d55-0be285477d21/300983135",
+   "winners": []
+  },
+  {
    "amount": 338185.32,
    "date": "2026-12-23",
    "deadline": "2026-12-22T12:07",
@@ -14,19 +53,6 @@
    "winners": [
     "EDISTRIBUCION Redes Digitales, SL"
    ]
-  },
-  {
-   "amount": 313710.0,
-   "date": "2026-12-23",
-   "deadline": "2026-12-21T14:00",
-   "id": "208087/2026-20 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Expedient en avaluació",
-   "title": "Suministro instalación y puesta en marcha de sistema de nanolitografía térmica sonda de barrido adaptado para integración en caja de guantes",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/469fd771-e2a2-4f5d-85fe-22d0717ee464/300981186",
-   "winners": []
   },
   {
    "amount": 340240.0,
@@ -292,19 +318,6 @@
    "winners": [
     "TECNOLOGÍA MEDIO AMBIENTE, GRUPO F. SÁNCHEZ, S.L."
    ]
-  },
-  {
-   "amount": 795000.0,
-   "date": "2026-12-18",
-   "deadline": "2026-12-22T11:00",
-   "id": "208087/2026-17 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Anunci de licitació",
-   "title": "Suministro, instalación y puesta en marcha de un difractómetro de rayos X de ultra-alto brillo y gran sensibilidad.",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/2e1d560c-2384-42b2-a448-214b50dae4b9/300973049",
-   "winners": []
   },
   {
    "amount": 46793.0,
@@ -1669,8 +1682,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/153bf142-cdaa-45fc-b3ba-f0c908a9f1e8/300929299",
    "winners": [
-    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8",
-    "GRUP CARLES, GESTIÓ I PROJECTES, SL"
+    "GRUP CARLES, GESTIÓ I PROJECTES, SL",
+    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8"
    ]
   },
   {
@@ -1799,8 +1812,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/35176519-81f9-460d-bfeb-2c3ca22972c2/300927023",
    "winners": [
-    "FUNBRAIN, SL",
-    "ASSOCIACIO PLASTICFREEWARE"
+    "ASSOCIACIO PLASTICFREEWARE",
+    "FUNBRAIN, SL"
    ]
   },
   {
@@ -3758,19 +3771,6 @@
    "winners": [
     "SISTEMAS AVANZADOS DE TECNOLOGÍA, S.A."
    ]
-  },
-  {
-   "amount": 49536.0,
-   "date": "2026-06-02",
-   "deadline": "2026-05-26T14:00",
-   "id": "16138154/153/2026/0007",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Arrendament de 30 desfibril·ladors",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/ad2f162d-0776-43eb-9d55-0be285477d21/300792370",
-   "winners": []
   },
   {
    "amount": 100250.4,
@@ -5773,5 +5773,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-29T01:12:40+01:00"
+ "fetched": "2026-12-29T14:35:35+01:00"
 }

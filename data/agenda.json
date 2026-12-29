@@ -92,16 +92,6 @@
     "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-4"
    },
    {
-    "category": "",
-    "end": "2026-12-29",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-28",
-    "time": "10:00",
-    "title": "Tallers científics al Domo de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/tallers-cientifics-al-domo-de-nadal"
-   },
-   {
     "category": "Altres activitats",
     "end": "2026-12-29",
     "place": "",
@@ -192,6 +182,26 @@
     "url": "https://www.cerdanyola.cat/agenda/ambaixada-reial-6"
    },
    {
+    "category": "Música",
+    "end": "2027-01-02",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-02",
+    "time": "20:00",
+    "title": "Concert 'Sinfonia de Nadal' amb Llibert Fortuny i Marta Farrés",
+    "url": "https://www.cerdanyola.cat/agenda/concert-sinfonia-de-nadal-amb-llibert-fortuny-i-marta-farres"
+   },
+   {
+    "category": "Esports",
+    "end": "2027-01-03",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-03",
+    "time": "10:00",
+    "title": "Festival d'Hivern de Gimnàstica Rítmica",
+    "url": "https://www.cerdanyola.cat/agenda/festival-dhivern-de-gimnastica-ritmica"
+   },
+   {
     "category": "Joventut",
     "end": "2027-01-03",
     "place": "",
@@ -210,6 +220,16 @@
     "time": "17:00",
     "title": "Especial Nit de Reis i Cavalcada 2027",
     "url": "https://www.cerdanyola.cat/agenda/especial-nit-de-reis-i-cavalcada-2027"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2027-01-11",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-11",
+    "time": "09:30",
+    "title": "Donació de sang i plasma",
+    "url": "https://www.cerdanyola.cat/agenda/donacio-de-sang-i-plasma-40"
    },
    {
     "category": "",
@@ -260,6 +280,16 @@
     "time": "09:00",
     "title": "Oficina mòbil d'Aigües de Barcelona",
     "url": "https://www.cerdanyola.cat/agenda/oficina-mobil-daigues-de-barcelona-32"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2027-01-18",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-18",
+    "time": "09:30",
+    "title": "Donació de sang i plasma",
+    "url": "https://www.cerdanyola.cat/agenda/donacio-de-sang-i-plasma-42"
    },
    {
     "category": "Actes literaris",
@@ -489,5 +519,5 @@
    }
   ]
  },
- "fetched": "2026-12-29T01:12:40+01:00"
+ "fetched": "2026-12-29T14:35:35+01:00"
 }

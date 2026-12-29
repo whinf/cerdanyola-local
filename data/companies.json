@@ -2,6 +2,24 @@
  "data": {
   "events": [
    {
+    "activity": "Adquisicion, tenencia, administracion, gestion y enajenacion de acciones y participaciones representativas del…",
+    "capital": 3000.0,
+    "date": "2026-12-29",
+    "id": "2026-12-29-587040-new",
+    "kind": "new",
+    "name": "BRIFER GESTION S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-247-08"
+   },
+   {
+    "activity": "Comercio al por menor de otros productos nuevos",
+    "capital": 3000.0,
+    "date": "2026-12-29",
+    "id": "2026-12-29-586773-new",
+    "kind": "new",
+    "name": "LR TRENDIER S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-247-08"
+   },
+   {
     "date": "2026-12-23",
     "id": "2026-12-23-579533-moved_in",
     "kind": "moved_in",
@@ -788,13 +806,15 @@
    "B 668336": "HABITAT PROJECTS & ENERGY S.L.",
    "B 668405": "FITNESS DONA CERDANYOLA S.L.",
    "B 668610": "ARATELOGESTIONO S.L.",
+   "B 668695": "BRIFER GESTION S.L.",
+   "B 668783": "LR TRENDIER S.L.",
    "B 69842": "TORRAGABE SA",
    "B 7054": "XR 66 SA",
    "B 9475": "ESTRUCTURAS Y OBRAS CERDANYOLA SA",
    "B 96163": "OLIMPIC CHUS SL"
   },
-  "last": "2026-12-28",
+  "last": "2026-12-29",
   "since": "2025-10-25"
  },
- "fetched": "2026-12-29T01:12:40+01:00"
+ "fetched": "2026-12-29T14:35:35+01:00"
 }
