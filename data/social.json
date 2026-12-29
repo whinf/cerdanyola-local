@@ -95,7 +95,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 585
+    "views": 586
    },
    {
     "channel": "ajuntament",
@@ -119,15 +119,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
-    "views": 289
-   },
-   {
-    "channel": "alba",
-    "id": "69wkjCvphmI",
-    "published": "2025-11-23",
-    "short": false,
-    "title": "InCAEM In Situ Correlative Facility for Advanced Energy Materials",
-    "views": 281
+    "views": 290
    },
    {
     "channel": "uab",
@@ -159,7 +151,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 185
+    "views": 186
    },
    {
     "channel": "alba",
@@ -199,7 +191,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "ALBA Open Day 2026",
-    "views": 175
+    "views": 176
    },
    {
     "channel": "uab",
@@ -343,7 +335,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC44",
-    "views": 24
+    "views": 25
    },
    {
     "channel": "ajuntament",
@@ -351,7 +343,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC43 - Esports Eleccions",
-    "views": 23
+    "views": 24
    },
    {
     "channel": "ajuntament",
@@ -359,7 +351,7 @@
     "published": "2026-12-16",
     "short": false,
     "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
-    "views": 19
+    "views": 23
    },
    {
     "channel": "ajuntament",
@@ -367,15 +359,7 @@
     "published": "2026-12-16",
     "short": false,
     "title": "TVC38 - ESPORTS HOQUEI RAFA CELES",
-    "views": 18
-   },
-   {
-    "channel": "ajuntament",
-    "id": "54gSE95ilzw",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC39 - CULTURA INFANTIL COLLADO HISTORIA TVC",
-    "views": 11
+    "views": 19
    },
    {
     "channel": "ajuntament",
@@ -383,6 +367,30 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC45 - Roser de Maig 86 FLAMENCO",
+    "views": 13
+   },
+   {
+    "channel": "ajuntament",
+    "id": "54gSE95ilzw",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC39 - CULTURA INFANTIL COLLADO HISTORIA TVC",
+    "views": 12
+   },
+   {
+    "channel": "ajuntament",
+    "id": "F8Vf6Y6o-t4",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
+    "views": 11
+   },
+   {
+    "channel": "ajuntament",
+    "id": "VDLRMxxsEag",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
     "views": 11
    },
    {
@@ -391,7 +399,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC46 - 15maig86 - PTV CELES MARAGALL TONI ALVARO CARMEN MARTINEZ ROSER QUIJADA",
-    "views": 10
+    "views": 11
    },
    {
     "channel": "ajuntament",
@@ -399,23 +407,7 @@
     "published": "2026-12-16",
     "short": false,
     "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
-    "views": 10
-   },
-   {
-    "channel": "ajuntament",
-    "id": "VDLRMxxsEag",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
-    "views": 9
-   },
-   {
-    "channel": "ajuntament",
-    "id": "F8Vf6Y6o-t4",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
-    "views": 8
+    "views": 11
    },
    {
     "channel": "ajuntament",
@@ -423,7 +415,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC42 - Esports Antonio Lopez",
-    "views": 6
+    "views": 7
    },
    {
     "channel": "ajuntament",
@@ -451,5 +443,5 @@
    }
   ]
  },
- "fetched": "2026-12-28T15:23:40+01:00"
+ "fetched": "2026-12-29T01:12:40+01:00"
 }
