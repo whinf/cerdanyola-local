@@ -196,21 +196,6 @@
    "web": ""
   },
   {
-   "address": "",
-   "cuisine": "",
-   "group": "culture",
-   "hours": "",
-   "km": "",
-   "lat": 41.4862629,
-   "lon": 2.1463299,
-   "name": "El jardí de les papallones. info",
-   "osm": "node/14405412101",
-   "phone": "",
-   "ref": "",
-   "type": "attraction",
-   "web": ""
-  },
-  {
    "address": "Carrer de Sant Antoni 16",
    "cuisine": "",
    "group": "culture",
@@ -231,40 +216,10 @@
    "group": "culture",
    "hours": "",
    "km": "",
-   "lat": 41.4912409,
-   "lon": 2.1479341,
-   "name": "Escales",
-   "osm": "node/14405383602",
-   "phone": "",
-   "ref": "",
-   "type": "attraction",
-   "web": ""
-  },
-  {
-   "address": "",
-   "cuisine": "",
-   "group": "culture",
-   "hours": "",
-   "km": "",
-   "lat": 41.4861099,
-   "lon": 2.1463754,
+   "lat": 41.4861215,
+   "lon": 2.1463657,
    "name": "Generalitat Catalunya. Institut Cartogràfic. Senyal geodèsic",
    "osm": "node/14405412102",
-   "phone": "",
-   "ref": "",
-   "type": "attraction",
-   "web": ""
-  },
-  {
-   "address": "",
-   "cuisine": "",
-   "group": "culture",
-   "hours": "",
-   "km": "",
-   "lat": 41.4862516,
-   "lon": 2.1463738,
-   "name": "Jardí de les papallones",
-   "osm": "node/14405412001",
    "phone": "",
    "ref": "",
    "type": "attraction",
@@ -328,51 +283,6 @@
    "phone": "",
    "ref": "",
    "type": "museum",
-   "web": ""
-  },
-  {
-   "address": "",
-   "cuisine": "",
-   "group": "culture",
-   "hours": "",
-   "km": "",
-   "lat": 41.4916533,
-   "lon": 2.1474261,
-   "name": "Pisos",
-   "osm": "node/14405383701",
-   "phone": "",
-   "ref": "",
-   "type": "attraction",
-   "web": ""
-  },
-  {
-   "address": "",
-   "cuisine": "",
-   "group": "culture",
-   "hours": "",
-   "km": "",
-   "lat": 41.4921484,
-   "lon": 2.1476615,
-   "name": "Plaça",
-   "osm": "node/14405383601",
-   "phone": "",
-   "ref": "",
-   "type": "attraction",
-   "web": ""
-  },
-  {
-   "address": "",
-   "cuisine": "",
-   "group": "culture",
-   "hours": "",
-   "km": "",
-   "lat": 41.4913379,
-   "lon": 2.1476111,
-   "name": "Rampa",
-   "osm": "node/14405383801",
-   "phone": "",
-   "ref": "",
-   "type": "attraction",
    "web": ""
   },
   {
@@ -3736,5 +3646,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-29T14:35:35+01:00"
+ "fetched": "2026-12-30T13:53:11+01:00"
 }

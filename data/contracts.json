@@ -1,6 +1,75 @@
 {
  "data": [
   {
+   "amount": 7036.34,
+   "date": "2026-12-29",
+   "deadline": "2027-01-18T12:00",
+   "id": "208087/2026-03 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Anunci de licitació",
+   "title": "Contractació del portal d’ocupació de l'institut català de nanociència i nanotecnologia (icn2)",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f1dc1dc9-6ffa-4eea-8806-e72e412b65e6/300984654",
+   "winners": []
+  },
+  {
+   "amount": 35072.07,
+   "date": "2026-12-29",
+   "deadline": "2026-07-22T14:00",
+   "id": "16138154/154/2026/0021",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "Servei manteniment parallamps",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/daa23bed-ea57-4542-a547-f781c07bf133/300984005",
+   "winners": [
+    "INSTALACIONES TECNICAS AUBACH, SL"
+   ]
+  },
+  {
+   "amount": 25506.58,
+   "date": "2026-12-29",
+   "deadline": "2027-01-13T14:00",
+   "id": "16138154/153/2026/0029.",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Anunci de licitació",
+   "title": "Subministrament bidons i ampolles d'aigua",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/eee618b2-cfe1-46e5-b9b4-2bea22edfd17/300983074",
+   "winners": []
+  },
+  {
+   "amount": 25506.58,
+   "date": "2026-12-29",
+   "deadline": "2026-12-09T14:00",
+   "id": "16138154/153/2026/0029",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Anul·lació",
+   "title": "Subministrament de bidons i ampolles d'aigua",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c5392f90-47f6-4c44-aa7e-caa790d40a92/300983918",
+   "winners": []
+  },
+  {
+   "amount": 46088.58,
+   "date": "2026-12-29",
+   "deadline": "2026-06-19T14:00",
+   "id": "16138154/153/2026/0002",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Formalització",
+   "title": "Tast de Cuina Mediterrània",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/03d0ceda-7368-4ed5-b66c-e170e83761e8/300984532",
+   "winners": [
+    "RUSTIC XERINOLA, SL"
+   ]
+  },
+  {
    "amount": 313710.0,
    "date": "2026-12-28",
    "deadline": "2026-12-21T14:00",
@@ -195,19 +264,6 @@
    "winners": [
     "ENDESA ENERGIA, SA"
    ]
-  },
-  {
-   "amount": 25506.58,
-   "date": "2026-12-22",
-   "deadline": "2026-12-09T14:00",
-   "id": "16138154/153/2026/0029",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Expedient en avaluació",
-   "title": "Subministrament de bidons i ampolles d'aigua",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/c5392f90-47f6-4c44-aa7e-caa790d40a92/300979071",
-   "winners": []
   },
   {
    "amount": 344284.32,
@@ -2481,21 +2537,6 @@
    "winners": []
   },
   {
-   "amount": 46088.58,
-   "date": "2026-09-22",
-   "deadline": "2026-06-19T14:00",
-   "id": "16138154/153/2026/0002",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Adjudicació",
-   "title": "Tast de Cuina Mediterrània",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/03d0ceda-7368-4ed5-b66c-e170e83761e8/300888537",
-   "winners": [
-    "RUSTIC XERINOLA, SL"
-   ]
-  },
-  {
    "amount": 2108188.3,
    "date": "2026-09-22",
    "deadline": "2026-02-03T14:00",
@@ -3323,19 +3364,6 @@
    "winners": [
     "NATUR SYSTEM, SLU"
    ]
-  },
-  {
-   "amount": 37352.07,
-   "date": "2026-07-08",
-   "deadline": "2026-07-22T14:00",
-   "id": "16138154/154/2026/0021",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Anunci de licitació",
-   "title": "Servei manteniment parallamps",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/daa23bed-ea57-4542-a547-f781c07bf133/300825845",
-   "winners": []
   },
   {
    "amount": 4430610.66,
@@ -5773,5 +5801,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-29T22:50:40+01:00"
+ "fetched": "2026-12-30T13:53:11+01:00"
 }

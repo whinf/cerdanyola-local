@@ -1708,7 +1708,7 @@
    },
    "941145": {
     "budget": 14400000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2028-12-31",
     "id": "941145",
     "level": "ESTADO",
@@ -1726,7 +1726,7 @@
    },
    "941154": {
     "budget": 600000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2028-12-31",
     "id": "941154",
     "level": "ESTADO",
@@ -1798,7 +1798,7 @@
    },
    "942437": {
     "budget": 4375000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-10-28",
     "id": "942437",
     "level": "AUTONOMICA",
@@ -1816,7 +1816,7 @@
    },
    "942531": {
     "budget": 5600000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-03-31",
     "id": "942531",
     "level": "AUTONOMICA",
@@ -2123,24 +2123,6 @@
      "business"
     ]
    },
-   "945034": {
-    "budget": 12000,
-    "checked": "2026-12-25",
-    "end": "2026-12-29",
-    "id": "945034",
-    "level": "AUTONOMICA",
-    "organ": "AGÈNCIA CATALANA DE LA JOVENTUT",
-    "purpose": "Educación",
-    "received": "2026-11-26",
-    "region": "CATALUÑA",
-    "start": "2026-12-02",
-    "term": "25 d'octubre de 2021",
-    "title": "El objetivo de la ayuda Carnet Jove de Còmic es fomentar y promover el acceso profesional de los jóvenes dibujantes y guionistas de viñetas.",
-    "title_ca": "L'objecte de l'ajut Carnet Jove de Còmic és fomentar i promoure l'accés al món professional dels joves dibuixants i guionistes de vinyetes.",
-    "who": [
-     "people"
-    ]
-   },
    "945161": {
     "budget": 140000,
     "checked": "2026-12-26",
@@ -2253,7 +2235,7 @@
    },
    "945863": {
     "budget": 2600000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "",
     "id": "945863",
     "level": "AUTONOMICA",
@@ -2271,7 +2253,7 @@
    },
    "945966": {
     "budget": 700000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-12-09",
     "id": "945966",
     "level": "AUTONOMICA",
@@ -2435,7 +2417,7 @@
    },
    "947333": {
     "budget": 26636.4,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-25",
     "id": "947333",
     "level": "AUTONOMICA",
@@ -2471,7 +2453,7 @@
    },
    "947503": {
     "budget": 8300000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-02-01",
     "id": "947503",
     "level": "AUTONOMICA",
@@ -2489,7 +2471,7 @@
    },
    "947520": {
     "budget": 9077623.89,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "",
     "id": "947520",
     "level": "AUTONOMICA",
@@ -2656,7 +2638,7 @@
    },
    "948813": {
     "budget": 24000000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-04-15",
     "id": "948813",
     "level": "AUTONOMICA",
@@ -2674,7 +2656,7 @@
    },
    "948819": {
     "budget": 132000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "",
     "id": "948819",
     "level": "AUTONOMICA",
@@ -2692,7 +2674,7 @@
    },
    "948939": {
     "budget": 198000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "",
     "id": "948939",
     "level": "ESTADO",
@@ -2710,7 +2692,7 @@
    },
    "949030": {
     "budget": 14625000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-02-19",
     "id": "949030",
     "level": "AUTONOMICA",
@@ -2729,7 +2711,7 @@
    },
    "949031": {
     "budget": 8000000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2026-12-30",
     "id": "949031",
     "level": "AUTONOMICA",
@@ -2747,7 +2729,7 @@
    },
    "949134": {
     "budget": 21000000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-08-02",
     "id": "949134",
     "level": "AUTONOMICA",
@@ -3509,7 +3491,7 @@
    },
    "951170": {
     "budget": 1200000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-04-30",
     "id": "951170",
     "level": "AUTONOMICA",
@@ -3527,7 +3509,7 @@
    },
    "951187": {
     "budget": 6700000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "",
     "id": "951187",
     "level": "AUTONOMICA",
@@ -3546,7 +3528,7 @@
    },
    "951216": {
     "budget": 1800000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-02-05",
     "id": "951216",
     "level": "AUTONOMICA",
@@ -3564,7 +3546,7 @@
    },
    "951272": {
     "budget": 12000000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-10-29",
     "id": "951272",
     "level": "AUTONOMICA",
@@ -3583,7 +3565,7 @@
    },
    "951470": {
     "budget": 2110000,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "end": "2027-01-20",
     "id": "951470",
     "level": "AUTONOMICA",
@@ -3673,16 +3655,6 @@
    }
   },
   "closed": [
-   "878094",
-   "878106",
-   "878112",
-   "878139",
-   "878154",
-   "878158",
-   "878229",
-   "878378",
-   "878412",
-   "878413",
    "878514",
    "878516",
    "878517",
@@ -5478,6 +5450,7 @@
    "944814",
    "944819",
    "944853",
+   "945034",
    "945036",
    "945086",
    "945229",
@@ -5756,5 +5729,5 @@
    "952721"
   ]
  },
- "fetched": "2026-12-29T22:50:40+01:00"
+ "fetched": "2026-12-30T13:53:11+01:00"
 }

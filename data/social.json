@@ -7,7 +7,7 @@
     "published": "2026-04-09",
     "short": true,
     "title": "El KEBAB ORIGINAL: ¿qué lleva? #kebab #original #recetas #podcast",
-    "views": 37857
+    "views": 37858
    },
    {
     "channel": "propera-parada",
@@ -31,7 +31,7 @@
     "published": "2025-12-10",
     "short": false,
     "title": "Presentació Cerdanyola FC 2025/2026",
-    "views": 2610
+    "views": 2611
    },
    {
     "channel": "propera-parada",
@@ -39,7 +39,7 @@
     "published": "2026-04-03",
     "short": true,
     "title": "¿KEBAB = FAST FOOD? #kebab #fastfood #burgerking #mcdonalds",
-    "views": 2527
+    "views": 2528
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2101
+    "views": 2103
    },
    {
     "channel": "propera-parada",
@@ -71,7 +71,7 @@
     "published": "2026-07-09",
     "short": true,
     "title": "La canción para NO PAGAR a medias 🎤🎶",
-    "views": 1376
+    "views": 1378
    },
    {
     "channel": "alba",
@@ -103,7 +103,7 @@
     "published": "2026-11-27",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 26 de Novembre del 2026",
-    "views": 439
+    "views": 440
    },
    {
     "channel": "propera-parada",
@@ -119,7 +119,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
-    "views": 291
+    "views": 296
    },
    {
     "channel": "uab",
@@ -167,7 +167,15 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
-    "views": 181
+    "views": 183
+   },
+   {
+    "channel": "alba",
+    "id": "hnfvGIkJmjk",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "ALBA Open Day 2026",
+    "views": 183
    },
    {
     "channel": "uab",
@@ -183,14 +191,6 @@
     "published": "2026-11-09",
     "short": false,
     "title": "La vida secreta d’una bossa de sang - Veus UAB",
-    "views": 178
-   },
-   {
-    "channel": "alba",
-    "id": "hnfvGIkJmjk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "ALBA Open Day 2026",
     "views": 178
    },
    {
@@ -279,7 +279,7 @@
     "published": "2026-11-24",
     "short": true,
     "title": "Resum dels Jocs Esportius de la UAB 2026!! 💪🤩",
-    "views": 63
+    "views": 66
    },
    {
     "channel": "uab",
@@ -327,7 +327,7 @@
     "published": "2026-12-17",
     "short": true,
     "title": "Jornada de Portes Obertes de la UAB 2027!!!🌳📚🙌",
-    "views": 44
+    "views": 48
    },
    {
     "channel": "ajuntament",
@@ -443,5 +443,5 @@
    }
   ]
  },
- "fetched": "2026-12-29T22:50:40+01:00"
+ "fetched": "2026-12-30T13:53:11+01:00"
 }

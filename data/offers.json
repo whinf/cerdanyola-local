@@ -1,9 +1,22 @@
 {
  "data": [
   {
+   "company": "CENTRE METAL.LÚRGIC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-30",
+   "hours": "Jornada completa",
+   "salary": [
+    1500,
+    1700
+   ],
+   "title": "Mosso/a magatzem i aprovisionament de materials 26.120",
+   "town": "CERDANYOLA DEL VALLÈS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331400"
+  },
+  {
    "company": "COOPERATIVA DOBLE VIA SCCL",
    "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "hours": "Jornada parcial (7 hores - jornada setmanal)",
    "salary": [
     300,
@@ -11,7 +24,7 @@
    ],
    "title": "Psicòleg/òloga infantojuvenil siad (cerdanyola del vallès)",
    "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331358"
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331412"
   },
   {
    "company": "David Fdez. Ttes. S.L.",
@@ -321,32 +334,6 @@
    "title": "Conductor/a adr cisterna",
    "town": "CERDANYOLA DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328538"
-  },
-  {
-   "company": "Empresa de manteniment i reparació",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1800,
-    2000
-   ],
-   "title": "Técnico/a de inspecciones eléctricas y termografía",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327943"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1700,
-    1700
-   ],
-   "title": "Auxiliar administratiu/iva (ref. 31155)",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631155"
   },
   {
    "company": "Activatic Invest s.l",
@@ -1221,19 +1208,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328164"
   },
   {
-   "company": "INDUSTRIA DIGITAL ESPAÑOLA ARGENTINA GRAFICA SL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1221,
-    1600
-   ],
-   "title": "Impresor/a",
-   "town": "BARBERÀ DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327963"
-  },
-  {
    "company": "Grup Mutuam",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-23",
@@ -1713,19 +1687,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633104"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-24",
-   "hours": "Jornada completa",
-   "salary": [
-    1592,
-    1592
-   ],
-   "title": "Auxiliar administratiu/va_32982",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632982"
-  },
-  {
    "company": "iGuzzini",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-23",
@@ -1830,5 +1791,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328316"
   }
  ],
- "fetched": "2026-12-29T22:50:40+01:00"
+ "fetched": "2026-12-30T13:53:11+01:00"
 }

@@ -600,15 +600,6 @@
     "name": "LACRUX STUDIO S.L.",
     "town": "SANT CUGAT DEL VALLES",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-171-08"
-   },
-   {
-    "activity": "Construccion de edificios residenciales, que nos habilita para la ejecucion de obra nueva, reformas integrales,…",
-    "capital": 70000.0,
-    "date": "2026-08-31",
-    "id": "2026-08-31-397391-new",
-    "kind": "new",
-    "name": "KELLER AND HELMUT GROUP S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-167-08"
    }
   ],
   "known": {
@@ -813,8 +804,8 @@
    "B 9475": "ESTRUCTURAS Y OBRAS CERDANYOLA SA",
    "B 96163": "OLIMPIC CHUS SL"
   },
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "since": "2025-10-25"
  },
- "fetched": "2026-12-29T22:50:40+01:00"
+ "fetched": "2026-12-30T13:53:11+01:00"
 }
