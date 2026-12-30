@@ -64,19 +64,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331028"
   },
   {
-   "company": "Empresa Sector Empresarial",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-17",
-   "hours": "Jornada completa",
-   "salary": [
-    1800,
-    2000
-   ],
-   "title": "Tècnic/a d'administració",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330867"
-  },
-  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral temporal (3 mesos)",
    "date": "2026-12-16",
@@ -1791,5 +1778,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328316"
   }
  ],
- "fetched": "2026-12-30T13:53:11+01:00"
+ "fetched": "2026-12-30T22:26:35+01:00"
 }

@@ -3,16 +3,6 @@
   "events": [
    {
     "category": "",
-    "end": "2026-12-30",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-09-30",
-    "time": "18:30",
-    "title": "Tardor Solidària 2026",
-    "url": "https://www.cerdanyola.cat/agenda/tardor-solidaria-2026"
-   },
-   {
-    "category": "",
     "end": "2027-06-30",
     "place": "",
     "source": "ajuntament",
@@ -80,16 +70,6 @@
     "time": "17:46",
     "title": "3a Ruta de pessebres a Cerdanyola",
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
-   },
-   {
-    "category": "",
-    "end": "2026-12-30",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-27",
-    "time": "17:00",
-    "title": "El Laboratori de la Fada Alba",
-    "url": "https://www.cerdanyola.cat/agenda/el-laboratori-de-la-fada-alba-4"
    },
    {
     "category": "Infància",
@@ -222,6 +202,16 @@
     "url": "https://www.uab.cat/web/agenda/detall-de-l-activitat/concert-d-any-nou-de-les-facultats-i-l-escola-de-la-uab-1345828727816.html?detid=1346011480468"
    },
    {
+    "category": "Altres activitats",
+    "end": "2027-01-12",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-12",
+    "time": "18:30",
+    "title": "Grup de conversa en anglès",
+    "url": "https://www.cerdanyola.cat/agenda/grup-de-conversa-en-angles-7"
+   },
+   {
     "category": "Conferències",
     "end": "2027-01-13",
     "place": "",
@@ -262,6 +252,16 @@
     "url": "https://www.cerdanyola.cat/agenda/oficina-mobil-daigues-de-barcelona-32"
    },
    {
+    "category": "Infància",
+    "end": "2027-01-15",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-15",
+    "time": "17:30",
+    "title": "Hora del conte menuts",
+    "url": "https://www.cerdanyola.cat/agenda/hora-del-conte-menuts-46"
+   },
+   {
     "category": "Altres activitats",
     "end": "2027-01-18",
     "place": "",
@@ -280,6 +280,26 @@
     "time": "19:00",
     "title": "Cafè amb lletres amb Agnès Marquès",
     "url": "https://www.cerdanyola.cat/agenda/cafe-amb-lletres-amb-agnes-marques"
+   },
+   {
+    "category": "Infància",
+    "end": "2027-01-22",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-22",
+    "time": "17:30",
+    "title": "Hora dels nadons",
+    "url": "https://www.cerdanyola.cat/agenda/hora-dels-nadons-1"
+   },
+   {
+    "category": "Altres activitats",
+    "end": "2027-01-28",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-28",
+    "time": "18:30",
+    "title": "Tertúlia filosòfica",
+    "url": "https://www.cerdanyola.cat/agenda/tertulia-filosofica-32"
    },
    {
     "category": "",
@@ -476,10 +496,10 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu d'Art de Cerdanyola",
+    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
     "source": "gencat",
-    "title": "Relats compartits. Diàlegs d'art",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
+    "title": "Cerdanyola, terra d’Ibers",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
    },
    {
     "category": "Exposicions",
@@ -492,12 +512,12 @@
    {
     "category": "Exposicions",
     "free": false,
-    "place": "Museu i Poblat Ibèric de Ca n'Oliver",
+    "place": "Museu d'Art de Cerdanyola",
     "source": "gencat",
-    "title": "Cerdanyola, terra d’Ibers",
-    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6IiIsInBvYmxhY2lvIjoiY2VyZGFueW9sYSIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__&page=0"
+    "title": "Relats compartits. Diàlegs d'art",
+    "url": "https://agenda.cultura.gencat.cat/content/agenda/ca/results.html?c=eyJrZXl3b3JkcyI6IiIsImRhdGFPcHRpb24iOiIiLCJkYXRhRGVzZGUiOiIiLCJkYXRhRmluc2EiOiIiLCJlc3BhaSI6Im11c2V1IGQnYXJ0IGRlIGNlcmRhbnlvbGEiLCJwb2JsYWNpbyI6IiIsImFtYml0cyI6W10sImNhdGVnb3JpZXMiOltdfQ__"
    }
   ]
  },
- "fetched": "2026-12-30T13:53:11+01:00"
+ "fetched": "2026-12-30T22:26:35+01:00"
 }
