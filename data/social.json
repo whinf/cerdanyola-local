@@ -71,7 +71,7 @@
     "published": "2026-07-09",
     "short": true,
     "title": "La canción para NO PAGAR a medias 🎤🎶",
-    "views": 1378
+    "views": 1379
    },
    {
     "channel": "alba",
@@ -95,7 +95,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 596
+    "views": 597
    },
    {
     "channel": "ajuntament",
@@ -138,6 +138,14 @@
     "views": 215
    },
    {
+    "channel": "alba",
+    "id": "hnfvGIkJmjk",
+    "published": "2026-12-14",
+    "short": false,
+    "title": "ALBA Open Day 2026",
+    "views": 191
+   },
+   {
     "channel": "uab",
     "id": "xPXPQbHy5RI",
     "published": "2026-11-09",
@@ -154,28 +162,20 @@
     "views": 189
    },
    {
+    "channel": "ajuntament",
+    "id": "2O4ZXtPBjP4",
+    "published": "2026-12-18",
+    "short": false,
+    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
+    "views": 184
+   },
+   {
     "channel": "alba",
     "id": "Vp2_77aHc40",
     "published": "2026-12-14",
     "short": false,
     "title": "A new harmonic RF system for ALBA",
     "views": 184
-   },
-   {
-    "channel": "ajuntament",
-    "id": "2O4ZXtPBjP4",
-    "published": "2026-12-18",
-    "short": false,
-    "title": "Audiència Ciutadana en directe Aj. Cerdanyola del Vallès 17- Desembre- 2026",
-    "views": 183
-   },
-   {
-    "channel": "alba",
-    "id": "hnfvGIkJmjk",
-    "published": "2026-12-14",
-    "short": false,
-    "title": "ALBA Open Day 2026",
-    "views": 183
    },
    {
     "channel": "uab",
@@ -215,7 +215,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "Cor Comunitari Art i Benestar - Documental",
-    "views": 158
+    "views": 159
    },
    {
     "channel": "alba",
@@ -443,5 +443,5 @@
    }
   ]
  },
- "fetched": "2026-12-30T22:26:35+01:00"
+ "fetched": "2026-12-31T14:11:01+01:00"
 }

@@ -945,25 +945,6 @@
      "people"
     ]
    },
-   "903505": {
-    "budget": 2665230291.03,
-    "checked": "2026-12-25",
-    "end": "2026-12-30",
-    "id": "903505",
-    "level": "AUTONOMICA",
-    "organ": "AGENCIA DE LA VIVIENDA DE CATALUÑA",
-    "purpose": "Acceso a la vivienda y fomento de la edificación",
-    "received": "2026-05-05",
-    "region": "CATALUÑA",
-    "start": "",
-    "term": "",
-    "title": "Resolución TER//2026, de 28 de abril, por la que se abre la convocatoria para la concesión de ayudas, en régimen de concurrencia pública no competitiva, para la promoción de viviendas con protección oficial en suelos inscritos en reserva pública solares",
-    "title_ca": "Resolució TER//2026, de 28 d’abril, per la qual s'obre la convocatòria per a la concessió d’ajuts, en règim de concurrència pública no competitiva, per a la promoció d’habitatges amb protecció oficial en sòls inscrits a la reserva pública de solars",
-    "who": [
-     "business",
-     "entities"
-    ]
-   },
    "904575": {
     "budget": 30000,
     "checked": "2026-12-25",
@@ -1744,7 +1725,7 @@
    },
    "941791": {
     "budget": 30000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "",
     "id": "941791",
     "level": "ESTADO",
@@ -1853,7 +1834,7 @@
    },
    "944551": {
     "budget": 40000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-02-04",
     "id": "944551",
     "level": "ESTADO",
@@ -1871,7 +1852,7 @@
    },
    "944562": {
     "budget": 39000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-01-04",
     "id": "944562",
     "level": "ESTADO",
@@ -1889,7 +1870,7 @@
    },
    "944613": {
     "budget": 18000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-01-15",
     "id": "944613",
     "level": "ESTADO",
@@ -1907,7 +1888,7 @@
    },
    "944624": {
     "budget": 45000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-01-15",
     "id": "944624",
     "level": "ESTADO",
@@ -1925,7 +1906,7 @@
    },
    "944626": {
     "budget": 70000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-01-08",
     "id": "944626",
     "level": "ESTADO",
@@ -1943,7 +1924,7 @@
    },
    "944631": {
     "budget": 30000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-04-23",
     "id": "944631",
     "level": "ESTADO",
@@ -1961,7 +1942,7 @@
    },
    "944636": {
     "budget": 21540,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-01-25",
     "id": "944636",
     "level": "ESTADO",
@@ -1979,7 +1960,7 @@
    },
    "944644": {
     "budget": 39400,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-01-29",
     "id": "944644",
     "level": "ESTADO",
@@ -1997,7 +1978,7 @@
    },
    "944669": {
     "budget": 20000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-01-31",
     "id": "944669",
     "level": "ESTADO",
@@ -2015,7 +1996,7 @@
    },
    "944671": {
     "budget": 30000000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-03-18",
     "id": "944671",
     "level": "ESTADO",
@@ -2033,7 +2014,7 @@
    },
    "944673": {
     "budget": 20872,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2026-12-31",
     "id": "944673",
     "level": "ESTADO",
@@ -2051,7 +2032,7 @@
    },
    "944683": {
     "budget": 30000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-01-15",
     "id": "944683",
     "level": "ESTADO",
@@ -2069,7 +2050,7 @@
    },
    "944854": {
     "budget": 3000000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-01-29",
     "id": "944854",
     "level": "ESTADO",
@@ -2272,7 +2253,7 @@
    },
    "946362": {
     "budget": 500000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-01-20",
     "id": "946362",
     "level": "AUTONOMICA",
@@ -2290,7 +2271,7 @@
    },
    "946400": {
     "budget": 98000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-01-25",
     "id": "946400",
     "level": "AUTONOMICA",
@@ -2308,7 +2289,7 @@
    },
    "946404": {
     "budget": 3000000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-03-01",
     "id": "946404",
     "level": "AUTONOMICA",
@@ -2326,7 +2307,7 @@
    },
    "946472": {
     "budget": 1948487.2,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-01-20",
     "id": "946472",
     "level": "AUTONOMICA",
@@ -2467,25 +2448,6 @@
     "title_ca": "Resolució per la qual s'aprova la convocatòria anticipada de l'any 2027, per a la concessió de subvencions de la línia 2 a les empreses d'inserció per a la realització d'accions per a la millora de l'ocupació i la inserció laboral",
     "who": [
      "business"
-    ]
-   },
-   "947520": {
-    "budget": 9077623.89,
-    "checked": "2026-12-30",
-    "end": "",
-    "id": "947520",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT D'EDUCACIÓ I FORMACIÓ PROFESSIONAL",
-    "purpose": "Educación",
-    "received": "2026-12-09",
-    "region": "CATALUÑA",
-    "start": "",
-    "term": "10 Dies Hàbils",
-    "title": "Financiación de gastos de personal de los monitores de comedor, recreo y transporte de los centros educativos privados concertados de educación especial.",
-    "title_ca": "Finançament de despeses de personal dels monitors de menjador, esbarjo i transport dels centres educatius privats concertats d'educació especial.",
-    "who": [
-     "business",
-     "entities"
     ]
    },
    "947638": {
@@ -2709,24 +2671,6 @@
      "entities"
     ]
    },
-   "949031": {
-    "budget": 8000000,
-    "checked": "2026-12-30",
-    "end": "2026-12-30",
-    "id": "949031",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
-    "purpose": "Agricultura, Pesca y Alimentación",
-    "received": "2026-12-16",
-    "region": "CATALUÑA",
-    "start": "2026-12-19",
-    "term": "",
-    "title": "Ayudas de la medida de promoción de productos vinícolas en los mercados de terceros países",
-    "title_ca": "Ajuts de la mesura de promoció de productes vinícoles en els mercats de països tercers",
-    "who": [
-     "business"
-    ]
-   },
    "949134": {
     "budget": 21000000,
     "checked": "2026-12-30",
@@ -2766,7 +2710,7 @@
    },
    "949435": {
     "budget": 3000000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-07-30",
     "id": "949435",
     "level": "AUTONOMICA",
@@ -2784,7 +2728,7 @@
    },
    "949439": {
     "budget": 180000,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "end": "2027-08-31",
     "id": "949439",
     "level": "AUTONOMICA",
@@ -3745,40 +3689,6 @@
    }
   },
   "closed": [
-   "878514",
-   "878516",
-   "878517",
-   "878519",
-   "878520",
-   "878521",
-   "878779",
-   "878780",
-   "878781",
-   "878782",
-   "878783",
-   "878784",
-   "878785",
-   "878786",
-   "878787",
-   "878788",
-   "878789",
-   "878790",
-   "878791",
-   "878797",
-   "878802",
-   "878808",
-   "878810",
-   "878841",
-   "878959",
-   "879043",
-   "879052",
-   "879053",
-   "879054",
-   "879055",
-   "879056",
-   "879057",
-   "879113",
-   "879115",
    "879526",
    "879550",
    "879620",
@@ -4328,6 +4238,7 @@
    "903054",
    "903153",
    "903168",
+   "903505",
    "903544",
    "903610",
    "903615",
@@ -5629,6 +5540,7 @@
    "947363",
    "947484",
    "947508",
+   "947520",
    "947539",
    "947540",
    "947765",
@@ -5661,6 +5573,7 @@
    "948739",
    "948829",
    "948893",
+   "949031",
    "949053",
    "949071",
    "949121",
@@ -5829,5 +5742,5 @@
    "953148"
   ]
  },
- "fetched": "2026-12-30T22:26:35+01:00"
+ "fetched": "2026-12-31T14:11:01+01:00"
 }

@@ -1,6 +1,47 @@
 {
  "data": [
   {
+   "amount": 470000.0,
+   "date": "2026-12-30",
+   "deadline": "2026-12-22T14:00",
+   "id": "208087/2026-24 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Anunci de licitació",
+   "title": "Suministro, instalación y puesta en marcha de un sistema de deposición térmica en alto/ultraalto vacío de materiales orgánicos y metales, con load-lock en caja de guantes",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3258b0a6-ae2c-4233-9a2a-c293d99304fd/300986339",
+   "winners": []
+  },
+  {
+   "amount": 313710.0,
+   "date": "2026-12-30",
+   "deadline": "2026-12-21T14:00",
+   "id": "208087/2026-20 ICN2",
+   "lots": 0,
+   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
+   "phase": "Expedient en avaluació",
+   "title": "Suministro instalación y puesta en marcha de sistema de nanolitografía térmica sonda de barrido adaptado para integración en caja de guantes",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/469fd771-e2a2-4f5d-85fe-22d0717ee464/300986340",
+   "winners": []
+  },
+  {
+   "amount": 51151.0,
+   "date": "2026-12-30",
+   "deadline": "",
+   "id": "16138154/154/2026/0025",
+   "lots": 0,
+   "organ": "Ajuntament de Cerdanyola del Vallès",
+   "phase": "Adjudicació",
+   "title": "ACM_Redacció de projectes_Lot 1 Centre Cívic Canaletes",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/064f3fef-0c39-424e-b951-bc4e913b9a73/300985413",
+   "winners": [
+    "FEU I GODOY ARQUITECTES, SLP"
+   ]
+  },
+  {
    "amount": 7036.34,
    "date": "2026-12-29",
    "deadline": "2027-01-18T12:00",
@@ -68,19 +109,6 @@
    "winners": [
     "RUSTIC XERINOLA, SL"
    ]
-  },
-  {
-   "amount": 313710.0,
-   "date": "2026-12-28",
-   "deadline": "2026-12-21T14:00",
-   "id": "208087/2026-20 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Expedient en avaluació",
-   "title": "Suministro instalación y puesta en marcha de sistema de nanolitografía térmica sonda de barrido adaptado para integración en caja de guantes",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/469fd771-e2a2-4f5d-85fe-22d0717ee464/300983588",
-   "winners": []
   },
   {
    "amount": 795000.0,
@@ -1447,19 +1475,6 @@
    "winners": []
   },
   {
-   "amount": 470000.0,
-   "date": "2026-11-19",
-   "deadline": "2026-12-22T14:00",
-   "id": "208087/2026-24 ICN2",
-   "lots": 0,
-   "organ": "Fundació Institut Català de Nanociència i Nanotecnologia (ICN2)",
-   "phase": "Anunci de licitació",
-   "title": "Suministro, instalación y puesta en marcha de un sistema de deposición térmica en alto/ultraalto vacío de materiales orgánicos y metales, con load-lock en caja de guantes",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3258b0a6-ae2c-4233-9a2a-c293d99304fd/300942633",
-   "winners": []
-  },
-  {
    "amount": 11000.0,
    "date": "2026-11-18",
    "deadline": "2026-11-16T14:00",
@@ -1738,8 +1753,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/153bf142-cdaa-45fc-b3ba-f0c908a9f1e8/300929299",
    "winners": [
-    "GRUP CARLES, GESTIÓ I PROJECTES, SL",
-    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8"
+    "LLEAL I TULSÀ & ASSOCIATS, SOCIETAT LIMITADA I ASSESSORIA JURÍDICA LLEAL TULSA, SOCIETAT LIMITADA PROFESSIONAL, UTE LLEI 18/1982 NÚMERO 8",
+    "GRUP CARLES, GESTIÓ I PROJECTES, SL"
    ]
   },
   {
@@ -1868,8 +1883,8 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/35176519-81f9-460d-bfeb-2c3ca22972c2/300927023",
    "winners": [
-    "ASSOCIACIO PLASTICFREEWARE",
-    "FUNBRAIN, SL"
+    "FUNBRAIN, SL",
+    "ASSOCIACIO PLASTICFREEWARE"
    ]
   },
   {
@@ -5760,21 +5775,6 @@
    ]
   },
   {
-   "amount": 18226.0,
-   "date": "2025-11-25",
-   "deadline": "2025-10-06T14:00",
-   "id": "16138154/153/2025/0020",
-   "lots": 0,
-   "organ": "Ajuntament de Cerdanyola del Vallès",
-   "phase": "Adjudicació",
-   "title": "Subministrament i servei de manteniment de dues màquines fregadores per als mercats del municipi de Cerdanyola del Vallès",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/fe2f55cb-47a8-4bfb-81df-a8a928287295/300628602",
-   "winners": [
-    "DIBOSCH, SLU"
-   ]
-  },
-  {
    "amount": 3000000.0,
    "date": "2025-09-02",
    "deadline": "2029-10-01T17:00",
@@ -5801,5 +5801,5 @@
    "winners": []
   }
  ],
- "fetched": "2026-12-30T22:26:35+01:00"
+ "fetched": "2026-12-31T14:11:01+01:00"
 }

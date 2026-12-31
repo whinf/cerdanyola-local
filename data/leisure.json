@@ -3471,8 +3471,8 @@
    "group": "routes",
    "hours": "",
    "km": "",
-   "lat": 41.4568335,
-   "lon": 2.1535304,
+   "lat": 41.4568379,
+   "lon": 2.1535252,
    "name": "Vallès Natural. Variant Can Canaletes - Barcelona",
    "osm": "relation/5611347",
    "phone": "",
@@ -3646,5 +3646,5 @@
    "web": ""
   }
  ],
- "fetched": "2026-12-30T13:53:11+01:00"
+ "fetched": "2026-12-31T14:11:01+01:00"
 }

@@ -271,19 +271,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328892"
   },
   {
-   "company": "Tenstalent",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-12",
-   "hours": "Jornada completa",
-   "salary": [
-    2500,
-    3333
-   ],
-   "title": "Comercial externo/a – suministro industrial y ferretería | de lu a vi de 8am a 6pm (horario adaptable para que puedas conciliar)",
-   "town": "CERDANYOLA DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328776"
-  },
-  {
    "company": "CALAF GRUP",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-11",
@@ -1700,19 +1687,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329019"
   },
   {
-   "company": "ramcon empresa de servicios, sa",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-16",
-   "hours": "Jornada parcial (22 hores - jornada mensual)",
-   "salary": [
-    741,
-    1318
-   ],
-   "title": "Oerari/ària de neteja sant cugat del vallès",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328982"
-  },
-  {
    "company": "AEDEA Contact center",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-11",
@@ -1737,19 +1711,6 @@
    "title": "Agente de atención al cliente (con gallego)",
    "town": "SANT CUGAT DEL VALLÈS",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328662"
-  },
-  {
-   "company": "ramcon empresa de servicios, sa",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-09",
-   "hours": "Jornada parcial (22 hores - jornada mensual)",
-   "salary": [
-    741,
-    1318
-   ],
-   "title": "Oerari/ària de neteja",
-   "town": "SANT CUGAT DEL VALLÈS",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328478"
   },
   {
    "company": "EMPRESA SECTOR TIC",
@@ -1778,5 +1739,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328316"
   }
  ],
- "fetched": "2026-12-30T22:26:35+01:00"
+ "fetched": "2026-12-31T14:11:01+01:00"
 }
