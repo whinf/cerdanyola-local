@@ -3543,6 +3543,24 @@
      "entities"
     ]
    },
+   "951847": {
+    "budget": 55524.86,
+    "checked": "2026-12-31",
+    "end": "",
+    "id": "951847",
+    "level": "LOCAL",
+    "organ": "ÀREA METROPOLITANA DE BARCELONA",
+    "purpose": "Fomento del Empleo",
+    "received": "2026-12-24",
+    "region": "AREA METROPOLITANA DE BARCELONA",
+    "start": "",
+    "term": "Transcurridos 20 días hábiles desde el inicio",
+    "title": "Convocatoria para la concesión de subvenciones del Área Metropolitana de Barcelona (AMB) a las organizaciones sindicales con representación en el ámbito territorial del Área Metropolitana de Barcelona. Exp. 914930/26",
+    "title_ca": "Convocatòria per a la concessió de subvencions de l’Àrea Metropolitana de Barcelona (AMB) a les organitzacions sindicals amb representació dins l’àmbit territorial de l’Àrea Metropolitana de Barcelona. Exp. 914930/26",
+    "who": [
+     "entities"
+    ]
+   },
    "951887": {
     "budget": 500000,
     "checked": "2026-12-29",
@@ -5739,8 +5757,9 @@
    "953022",
    "953024",
    "953071",
-   "953148"
+   "953148",
+   "953372"
   ]
  },
- "fetched": "2026-12-31T14:11:01+01:00"
+ "fetched": "2026-12-31T22:25:14+01:00"
 }

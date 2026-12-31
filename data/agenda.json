@@ -102,6 +102,26 @@
     "url": "https://www.cerdanyola.cat/agenda/festa-de-cap-dany-amb-dj-0"
    },
    {
+    "category": "Altres activitats",
+    "end": "2027-01-02",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-02",
+    "time": "10:30",
+    "title": "Trenet de Nadal",
+    "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-8"
+   },
+   {
+    "category": "Infància",
+    "end": "2027-01-02",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-02",
+    "time": "11:00",
+    "title": "Ludoteca musical al Parc de Nadal del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/ludoteca-musical-al-parc-de-nadal-del-turonet"
+   },
+   {
     "category": "Infància",
     "end": "2027-01-02",
     "place": "",
@@ -140,6 +160,26 @@
     "time": "10:30",
     "title": "Ca n'Oliver, un poblat ibèric laietà",
     "url": "https://www.cerdanyola.cat/agenda/ca-noliver-un-poblat-iberic-laieta-22"
+   },
+   {
+    "category": "Infància",
+    "end": "2027-01-03",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-03",
+    "time": "11:00",
+    "title": "Espectacle familiar 'El gran misteri de la ciència'",
+    "url": "https://www.cerdanyola.cat/agenda/espectacle-familiar-el-gran-misteri-de-la-ciencia"
+   },
+   {
+    "category": "Infància",
+    "end": "2027-01-03",
+    "place": "",
+    "source": "ajuntament",
+    "start": "2027-01-03",
+    "time": "11:00",
+    "title": "Taller de Reciclatge al Parc de Nadal del Turonet",
+    "url": "https://www.cerdanyola.cat/agenda/taller-de-reciclatge-al-parc-de-nadal-del-turonet"
    },
    {
     "category": "Joventut",
@@ -499,5 +539,5 @@
    }
   ]
  },
- "fetched": "2026-12-31T14:11:01+01:00"
+ "fetched": "2026-12-31T22:25:14+01:00"
 }

@@ -2,6 +2,49 @@
  "data": {
   "events": [
    {
+    "activity": "La comercializacion, distribucion, importacion, exportacion, fabricacion, instalacion, mantenimiento y reparacion de…",
+    "capital": 3000.0,
+    "date": "2026-12-31",
+    "id": "2026-12-31-593660-new",
+    "kind": "new",
+    "name": "ACQUABROS WATER SOLUTIONS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "activity": "Objeto principal: consultoria general, asesoramiento, planificacion estrategica y apoyo a empresas o particulares en…",
+    "capital": 3000.0,
+    "date": "2026-12-31",
+    "id": "2026-12-31-593390-new",
+    "kind": "new",
+    "name": "2027 CORDELLAS CONSULTING EMPRESARIAL S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "activity": "La actividad de desarrollo de soluciones tecnologicas y de software aplicadas al sector sanitario, especialmente en…",
+    "capital": 3000.0,
+    "date": "2026-12-31",
+    "id": "2026-12-31-593369-new",
+    "kind": "new",
+    "name": "BRAINMAPP SOFTWARE SOLUTIONS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "date": "2026-12-31",
+    "id": "2026-12-31-593340-moved_in",
+    "kind": "moved_in",
+    "name": "GRUP CUGAT SALUT S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
+    "activity": "Cnae actividad principal 6210 actividades de programacion informatica. otras actividades: 5829 modulos de prestashop…",
+    "capital": 3000.0,
+    "date": "2026-12-31",
+    "id": "2026-12-31-592842-new",
+    "kind": "new",
+    "name": "MAXLABSTUDIO IO S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-249-08"
+   },
+   {
     "activity": "Adquisicion, tenencia, administracion, gestion y enajenacion de acciones y participaciones representativas del…",
     "capital": 3000.0,
     "date": "2026-12-29",
@@ -629,6 +672,7 @@
    "B 550361": "KOR DISTRIBUCIONES TECNOLOGICAS S.L.",
    "B 550397": "MZA BARCINO MEAT S.L.",
    "B 550776": "DEEP DETECTION S.L.",
+   "B 552542": "GRUP CUGAT SALUT S.L.",
    "B 554601": "JARDINERIA BOSCH MEDIAMBIENTAL S.L.",
    "B 565119": "ONALABS INVESTMENT S.L.",
    "B 576024": "LORKA BCN ADVICE & SERVICE S.L.",
@@ -799,13 +843,17 @@
    "B 668610": "ARATELOGESTIONO S.L.",
    "B 668695": "BRIFER GESTION S.L.",
    "B 668783": "LR TRENDIER S.L.",
+   "B 668970": "MAXLABSTUDIO IO S.L.",
+   "B 669099": "ACQUABROS WATER SOLUTIONS S.L.",
+   "B 669130": "2027 CORDELLAS CONSULTING EMPRESARIAL S.L.",
+   "B 669131": "BRAINMAPP SOFTWARE SOLUTIONS S.L.",
    "B 69842": "TORRAGABE SA",
    "B 7054": "XR 66 SA",
    "B 9475": "ESTRUCTURAS Y OBRAS CERDANYOLA SA",
    "B 96163": "OLIMPIC CHUS SL"
   },
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "since": "2025-10-25"
  },
- "fetched": "2026-12-30T22:26:35+01:00"
+ "fetched": "2026-12-31T22:25:14+01:00"
 }

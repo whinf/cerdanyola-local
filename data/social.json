@@ -71,7 +71,7 @@
     "published": "2026-07-09",
     "short": true,
     "title": "La canción para NO PAGAR a medias 🎤🎶",
-    "views": 1379
+    "views": 1380
    },
    {
     "channel": "alba",
@@ -119,7 +119,7 @@
     "published": "2026-12-18",
     "short": false,
     "title": "Ple en directe Aj. Cerdanyola del Vallès 17 de Desembre del 2026",
-    "views": 296
+    "views": 298
    },
    {
     "channel": "uab",
@@ -143,7 +143,15 @@
     "published": "2026-12-14",
     "short": false,
     "title": "ALBA Open Day 2026",
-    "views": 191
+    "views": 196
+   },
+   {
+    "channel": "uab",
+    "id": "5GWHT7uI0dY",
+    "published": "2026-11-19",
+    "short": false,
+    "title": "La videomemoria de la UAB 2025/2026",
+    "views": 190
    },
    {
     "channel": "uab",
@@ -152,14 +160,6 @@
     "short": false,
     "title": "Noves formes de radioteràpia: més enllà de la dosi - Veus UAB",
     "views": 190
-   },
-   {
-    "channel": "uab",
-    "id": "5GWHT7uI0dY",
-    "published": "2026-11-19",
-    "short": false,
-    "title": "La videomemoria de la UAB 2025/2026",
-    "views": 189
    },
    {
     "channel": "ajuntament",
@@ -279,7 +279,7 @@
     "published": "2026-11-24",
     "short": true,
     "title": "Resum dels Jocs Esportius de la UAB 2026!! 💪🤩",
-    "views": 66
+    "views": 67
    },
    {
     "channel": "uab",
@@ -331,19 +331,19 @@
    },
    {
     "channel": "ajuntament",
-    "id": "ek9VqJUZ984",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC44",
-    "views": 25
-   },
-   {
-    "channel": "ajuntament",
     "id": "tZ_YvEIpyG4",
     "published": "2026-12-17",
     "short": false,
     "title": "TVC43 - Esports Eleccions",
-    "views": 24
+    "views": 32
+   },
+   {
+    "channel": "ajuntament",
+    "id": "ek9VqJUZ984",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC44",
+    "views": 27
    },
    {
     "channel": "ajuntament",
@@ -351,7 +351,15 @@
     "published": "2026-12-16",
     "short": false,
     "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
-    "views": 23
+    "views": 27
+   },
+   {
+    "channel": "ajuntament",
+    "id": "VDLRMxxsEag",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
+    "views": 22
    },
    {
     "channel": "ajuntament",
@@ -359,7 +367,15 @@
     "published": "2026-12-16",
     "short": false,
     "title": "TVC38 - ESPORTS HOQUEI RAFA CELES",
-    "views": 19
+    "views": 22
+   },
+   {
+    "channel": "ajuntament",
+    "id": "gMLN5-FBlms",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC46 - 15maig86 - PTV CELES MARAGALL TONI ALVARO CARMEN MARTINEZ ROSER QUIJADA",
+    "views": 17
    },
    {
     "channel": "ajuntament",
@@ -367,7 +383,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC45 - Roser de Maig 86 FLAMENCO",
-    "views": 13
+    "views": 17
    },
    {
     "channel": "ajuntament",
@@ -375,7 +391,23 @@
     "published": "2026-12-16",
     "short": false,
     "title": "TVC39 - CULTURA INFANTIL COLLADO HISTORIA TVC",
-    "views": 12
+    "views": 14
+   },
+   {
+    "channel": "ajuntament",
+    "id": "atLdod5t5E8",
+    "published": "2026-12-17",
+    "short": false,
+    "title": "TVC42 - Esports Antonio Lopez",
+    "views": 13
+   },
+   {
+    "channel": "ajuntament",
+    "id": "k1_LNFopLIQ",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
+    "views": 13
    },
    {
     "channel": "ajuntament",
@@ -384,38 +416,6 @@
     "short": false,
     "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
     "views": 11
-   },
-   {
-    "channel": "ajuntament",
-    "id": "VDLRMxxsEag",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC47 - Nit de TVC - 22Mayo86 - CAÑETE XANE BIGOTI COLLADO ESPORTS",
-    "views": 11
-   },
-   {
-    "channel": "ajuntament",
-    "id": "gMLN5-FBlms",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC46 - 15maig86 - PTV CELES MARAGALL TONI ALVARO CARMEN MARTINEZ ROSER QUIJADA",
-    "views": 11
-   },
-   {
-    "channel": "ajuntament",
-    "id": "k1_LNFopLIQ",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
-    "views": 11
-   },
-   {
-    "channel": "ajuntament",
-    "id": "atLdod5t5E8",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "TVC42 - Esports Antonio Lopez",
-    "views": 7
    },
    {
     "channel": "ajuntament",
@@ -443,5 +443,5 @@
    }
   ]
  },
- "fetched": "2026-12-31T14:11:01+01:00"
+ "fetched": "2026-12-31T22:25:14+01:00"
 }
