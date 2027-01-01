@@ -63,46 +63,6 @@
    },
    {
     "category": "Altres activitats",
-    "end": "2026-12-31",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-31",
-    "time": "09:30",
-    "title": "Donació de sang i plasma",
-    "url": "https://www.cerdanyola.cat/agenda/donacio-de-sang-i-plasma-41"
-   },
-   {
-    "category": "Altres activitats",
-    "end": "2026-12-31",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-31",
-    "time": "10:30",
-    "title": "Trenet de Nadal",
-    "url": "https://www.cerdanyola.cat/agenda/trenet-de-nadal-7"
-   },
-   {
-    "category": "Infància",
-    "end": "2026-12-31",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-31",
-    "time": "11:30",
-    "title": "Cap d'Any infantil amb Els Atrapasomnis",
-    "url": "https://www.cerdanyola.cat/agenda/cap-dany-infantil-amb-els-atrapasomnis"
-   },
-   {
-    "category": "Joventut",
-    "end": "2026-12-31",
-    "place": "",
-    "source": "ajuntament",
-    "start": "2026-12-31",
-    "time": "23:44",
-    "title": "Festa de Cap d'Any amb DJ",
-    "url": "https://www.cerdanyola.cat/agenda/festa-de-cap-dany-amb-dj-0"
-   },
-   {
-    "category": "Altres activitats",
     "end": "2027-01-02",
     "place": "",
     "source": "ajuntament",
@@ -539,5 +499,5 @@
    }
   ]
  },
- "fetched": "2026-12-31T22:25:14+01:00"
+ "fetched": "2027-01-01T14:42:43+01:00"
 }
