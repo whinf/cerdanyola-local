@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2111
+    "views": 2113
    },
    {
     "channel": "propera-parada",
@@ -143,7 +143,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "ALBA Open Day 2026",
-    "views": 197
+    "views": 192
    },
    {
     "channel": "uab",
@@ -183,7 +183,7 @@
     "published": "2026-11-09",
     "short": false,
     "title": "Igualtat de gènere en els usos del temps: canvis, resistències i continuïtats - Veus UAB",
-    "views": 181
+    "views": 182
    },
    {
     "channel": "uab",
@@ -335,7 +335,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC43 - Esports Eleccions",
-    "views": 32
+    "views": 33
    },
    {
     "channel": "ajuntament",
@@ -343,7 +343,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC44",
-    "views": 31
+    "views": 32
    },
    {
     "channel": "ajuntament",
@@ -351,7 +351,7 @@
     "published": "2026-12-16",
     "short": false,
     "title": "TVC35 - ESPORTS - PARTIT HOQUEI",
-    "views": 29
+    "views": 30
    },
    {
     "channel": "ajuntament",
@@ -367,7 +367,7 @@
     "published": "2026-12-16",
     "short": false,
     "title": "TVC38 - ESPORTS HOQUEI RAFA CELES",
-    "views": 22
+    "views": 23
    },
    {
     "channel": "ajuntament",
@@ -379,6 +379,22 @@
    },
    {
     "channel": "ajuntament",
+    "id": "F8Vf6Y6o-t4",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
+    "views": 20
+   },
+   {
+    "channel": "ajuntament",
+    "id": "k1_LNFopLIQ",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
+    "views": 18
+   },
+   {
+    "channel": "ajuntament",
     "id": "oRz3aXuZibg",
     "published": "2026-12-17",
     "short": false,
@@ -387,19 +403,11 @@
    },
    {
     "channel": "ajuntament",
-    "id": "k1_LNFopLIQ",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC40 - RAFA CRISTINA REAL PEPE COLLADO FESTIVAL TEATRE",
-    "views": 17
-   },
-   {
-    "channel": "ajuntament",
     "id": "54gSE95ilzw",
     "published": "2026-12-16",
     "short": false,
     "title": "TVC39 - CULTURA INFANTIL COLLADO HISTORIA TVC",
-    "views": 16
+    "views": 17
    },
    {
     "channel": "ajuntament",
@@ -407,15 +415,7 @@
     "published": "2026-12-17",
     "short": false,
     "title": "TVC42 - Esports Antonio Lopez",
-    "views": 15
-   },
-   {
-    "channel": "ajuntament",
-    "id": "F8Vf6Y6o-t4",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
-    "views": 13
+    "views": 16
    },
    {
     "channel": "ajuntament",
@@ -443,5 +443,5 @@
    }
   ]
  },
- "fetched": "2027-01-01T14:42:43+01:00"
+ "fetched": "2027-01-01T22:42:38+01:00"
 }
