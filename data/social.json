@@ -7,7 +7,7 @@
     "published": "2026-04-09",
     "short": true,
     "title": "El KEBAB ORIGINAL: ¿qué lleva? #kebab #original #recetas #podcast",
-    "views": 37858
+    "views": 37859
    },
    {
     "channel": "propera-parada",
@@ -55,7 +55,7 @@
     "published": "2026-12-09",
     "short": false,
     "title": "PRESENTACIÓ CERDANYOLA FC 2026-27",
-    "views": 2113
+    "views": 2116
    },
    {
     "channel": "propera-parada",
@@ -95,7 +95,7 @@
     "published": "2026-03-26",
     "short": false,
     "title": "Anees Jilanis: Kebab casero, orígenes y tradición | 4x10 | Propera Parada",
-    "views": 601
+    "views": 602
    },
    {
     "channel": "ajuntament",
@@ -143,7 +143,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "ALBA Open Day 2026",
-    "views": 192
+    "views": 193
    },
    {
     "channel": "uab",
@@ -151,7 +151,7 @@
     "published": "2026-11-19",
     "short": false,
     "title": "La videomemoria de la UAB 2025/2026",
-    "views": 190
+    "views": 191
    },
    {
     "channel": "uab",
@@ -215,7 +215,7 @@
     "published": "2026-12-14",
     "short": false,
     "title": "Cor Comunitari Art i Benestar - Documental",
-    "views": 159
+    "views": 160
    },
    {
     "channel": "alba",
@@ -231,7 +231,7 @@
     "published": "2026-12-11",
     "short": false,
     "title": "Mirades UAB",
-    "views": 135
+    "views": 136
    },
    {
     "channel": "alba",
@@ -319,7 +319,7 @@
     "published": "2026-05-28",
     "short": false,
     "title": "Último show en la 'Cervecería 134' | 4x14 | Propera Parada",
-    "views": 49
+    "views": 51
    },
    {
     "channel": "uab",
@@ -327,7 +327,7 @@
     "published": "2026-12-17",
     "short": true,
     "title": "Jornada de Portes Obertes de la UAB 2027!!!🌳📚🙌",
-    "views": 48
+    "views": 51
    },
    {
     "channel": "ajuntament",
@@ -363,6 +363,14 @@
    },
    {
     "channel": "ajuntament",
+    "id": "F8Vf6Y6o-t4",
+    "published": "2026-12-16",
+    "short": false,
+    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
+    "views": 23
+   },
+   {
+    "channel": "ajuntament",
     "id": "oPDgGbda_O8",
     "published": "2026-12-16",
     "short": false,
@@ -376,14 +384,6 @@
     "short": false,
     "title": "TVC46 - 15maig86 - PTV CELES MARAGALL TONI ALVARO CARMEN MARTINEZ ROSER QUIJADA",
     "views": 21
-   },
-   {
-    "channel": "ajuntament",
-    "id": "F8Vf6Y6o-t4",
-    "published": "2026-12-16",
-    "short": false,
-    "title": "TVC36 - 10 JULIO 1986 - LUMBRERAS MIQUEL RIVERO SALILLAS HOQUEI GONZALEZ MOMENTOS ESTELARES CELES",
-    "views": 20
    },
    {
     "channel": "ajuntament",
@@ -443,5 +443,5 @@
    }
   ]
  },
- "fetched": "2027-01-01T22:42:38+01:00"
+ "fetched": "2027-01-02T13:18:20+01:00"
 }

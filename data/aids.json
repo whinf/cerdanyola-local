@@ -1142,7 +1142,7 @@
    },
    "945161": {
     "budget": 140000,
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "end": "2027-01-20",
     "id": "945161",
     "level": "LOCAL",
@@ -1160,7 +1160,7 @@
    },
    "945164": {
     "budget": 4000000,
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "end": "",
     "id": "945164",
     "level": "ESTADO",
@@ -1178,7 +1178,7 @@
    },
    "945201": {
     "budget": 1000000,
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "end": "2027-01-18",
     "id": "945201",
     "level": "LOCAL",
@@ -1196,7 +1196,7 @@
    },
    "945238": {
     "budget": 200000,
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "end": "2027-01-29",
     "id": "945238",
     "level": "LOCAL",
@@ -1214,7 +1214,7 @@
    },
    "945376": {
     "budget": 2300000,
-    "checked": "2026-12-26",
+    "checked": "2027-01-02",
     "end": "2027-01-18",
     "id": "945376",
     "level": "AUTONOMICA",
@@ -1391,24 +1391,6 @@
     "start": "2026-12-11",
     "term": "",
     "title": "Convocatoria para los premios literarios ciudad de cerdanyola 2027",
-    "title_ca": "",
-    "who": [
-     "people"
-    ]
-   },
-   "946956": {
-    "budget": 344358,
-    "checked": "2027-01-01",
-    "end": "",
-    "id": "946956",
-    "level": "ESTADO",
-    "organ": "SUBSECRETARÍA DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-    "purpose": "Educación",
-    "received": "2026-12-04",
-    "region": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-    "start": "",
-    "term": "15 días hábiles a partir de la publicación del extracto de convocatoria en el BOE",
-    "title": "Orden de 3 de diciembre de 2026, por la que se aprueba la convocatoria del programa de becas de prácticas 2027 para nacionales españoles Másteres ED y CEI",
     "title_ca": "",
     "who": [
      "people"
@@ -4599,6 +4581,7 @@
    "946870",
    "946871",
    "946952",
+   "946956",
    "946980",
    "947299",
    "947344",
@@ -4813,5 +4796,5 @@
    "953372"
   ]
  },
- "fetched": "2027-01-01T22:42:38+01:00"
+ "fetched": "2027-01-02T13:18:20+01:00"
 }

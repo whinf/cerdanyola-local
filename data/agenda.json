@@ -62,8 +62,8 @@
     "url": "https://www.cerdanyola.cat/agenda/3a-ruta-de-pessebres-cerdanyola"
    },
    {
-    "category": "Altres activitats",
-    "end": "2027-01-02",
+    "category": "",
+    "end": "2027-01-04",
     "place": "",
     "source": "ajuntament",
     "start": "2027-01-02",
@@ -499,5 +499,5 @@
    }
   ]
  },
- "fetched": "2027-01-01T22:42:38+01:00"
+ "fetched": "2027-01-02T13:18:20+01:00"
 }
